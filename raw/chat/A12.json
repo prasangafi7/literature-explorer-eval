@@ -1,0 +1,70 @@
+{
+  "id": "A12",
+  "type": "single_fact",
+  "question": "What was the most frequent runtime error encountered during ChatDev's tester-programmer testing phase?",
+  "requested_at": "2026-12-01T21:18:58.543299+00:00",
+  "status": 200,
+  "latency_s": 0.85,
+  "attempts": 1,
+  "response": {
+    "id": "chatcmpl-4d72fc8d-a875-4a81-b02b-5bbdab20c82c",
+    "object": "chat.completion",
+    "created": 1796159938,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The most frequent runtime error encountered during ChatDev's tester-programmer testing phase was \"ModuleNotFound\" (45.76%)."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1625,
+      "completion_tokens": 30,
+      "total_tokens": 1655
+    },
+    "contexts": [
+      {
+        "text": "This prob- lem usually arises from unclear text requirements   and the use of \"placeholder\" tags in Python code, necessitating additional manual adjustments. Fur- thermore, the \"Module Not Imported\" issue often arises due to code generation omitting crucial de- tails. Apart from common problems, reviewers often focus on enhancing code robustness by iden- tifying rare exceptions, unused classes, or potential infinite loops.   Likewise, we analyze the tester-programmer communication during the testing phase, illus- trating the dynamic debugging dynamics in their multi-turn interactions with compiler feedback, as depicted in Figure 5. The likelihood of successful compilation at each step is generally higher than encountering errors, with most er- rors persisting and a lower probability of trans- forming into different errors. The most fre- quent error is \"ModuleNotFound\" (45.76%), fol- lowed by \"NameError\" and \"ImportError\" (each at 15.25%). The observation highlights the model’s tendency to overlook basic elements like an \"im- port\" statement, underscoring its difficulty in man- aging intricate details during code generation. Be- sides, the tester also detects rarer errors like im- properly initialized GUIs, incorrect method calls, missing file dependencies, and unused modules. The communicative dehallucination mechanism ef- fectively resolves certain errors, frequently result- ing in \"compilation success\" after code changes.",
+        "score": 0.5279915139761113,
+        "source": "073 - ChatDev Communicative Agents for Software Development.pdf",
+        "page": 8
+      },
+      {
+        "text": "Condition n Solved Partial Attempted Runtime err.   No Skills 4,698 31.3% 5.4% 62.7% 0.6% Curated Skills 4,698 47.7% 4.7% 46.5% 1.0%   Overall 9,396 39.5% 5.1% 54.6% 0.8%   34Table 17: Runtime errors in the latest 18-configuration aggregate (trials with no scored result; 78 of 9,396 = 0.8%). Classified from the recorded error/error_category fields.   Error class Count Source   Command timeout 72 Shell command exceeded its per-command limit Agent-process crash 0 ACP internal/transport error Agent timeout (wall-clock/idle) 5 Agent exceeded its wall-clock or idle budget Subprocess crash 0 Local subprocess/transport closed unexpectedly Verifier error 1 Verifier crash or timeout   Total 78 0.8% of selected public trials   L.3 Cost-Performance Tradeoff   Per-trial cost spans roughly two orders of magnitude across the lineup.",
+        "score": 0.5108425133030636,
+        "source": "142 - SkillsBench Benchmarking How Well Agent Skills Work Across Diverse Tasks.pdf",
+        "page": 34
+      },
+      {
+        "text": "Practical implementation relies on sophisticated multi-agent architectures where test executor agents serve as central coordinators managing interaction between code generation and test validation activities. Effectiveness varies significantly based on type and structure of feedback, with research demonstrating structured feedback formats achieving superior results, with test feedback leading to highest repair success rates [492]. The iterative nature plays crucial roles with multiple rounds enhancing repair performance, though research indicates diminishing returns after two or three iterations [492].   Filtering and selection of generated code samples involves several established approaches. Key methods include test-based filtering using unit test outcomes [269], dual execution agreement evaluating code based on output consistency [176], verification-based reranking training specialized verifiers [534, 535], semantic execution analysis using execution results to capture semantic features [167], and probabilistic marginalization combining programs with identical execution results [176].   7.2.3 Runtime Error and Exception Handling   Research frameworks have systematically categorized runtime errors when LLMs generate code identifying five primary error types: syntax errors, parameter and attribute errors, output type errors, logical answer errors, and timeout and runtime errors [516]. Beyond execution-level errors, comprehensive taxonomies identify 36 exception types across 12 agent artifacts distinguishing failures across reasoning, planning, and execution phases [74, 74].",
+        "score": 0.47683377129929094,
+        "source": "102 - A Survey of Vibe Coding with Large Language Models.pdf",
+        "page": 29
+      },
+      {
+        "text": "guages (Pudlitz et al., 2019; Martín and Abran, 2015; Nahar et al., 2022), along with system de- velopment and debugging in programming lan- guages (Gao et al., 2019; Wang et al., 2016; Wan et al., 2022). Numerous studies employ the wa- terfall model, a particular software development life cycle, to segment the process into discrete phases (e.g., design, coding, testing) and apply deep learning to improve the effectiveness of cer- tain phases (Winkler et al., 2020; Ezzini et al., 2022; Thaller et al., 2019; Zhao et al., 2021; Nijkamp et al., 2023; Wan et al., 2018; Wang et al., 2021).   3 ChatDev   We introduce ChatDev, a :::: chat-powered software-   ::: development framework that integrates multiple \"software agents\" with various social roles (e.g., requirements analysts, professional programmers and test engineers) collaborating in the core phases of the software life cycle, see Figure 1. Technically, to facilitate cooperative communication, ChatDev introduces chat chain to further break down each phase into smaller and manageable subtasks, which guides multi-turn communications between differ- ent roles to propose and validate solutions for each subtask.",
+        "score": 0.4758252030675682,
+        "source": "073 - ChatDev Communicative Agents for Software Development.pdf",
+        "page": 3
+      },
+      {
+        "text": "D.2.4 Troubleshooting workflow graphs   To help the agent understand the troubleshooting workflow, we provide a decision graph for each issue type.   E User Simulator Quality   E.1 Common Error Types and Failure Modes (retail)   Manual analysis of the 20 annotated errors in the retail domain exposes three recurring failure modes:   • Conversation-structure rule violation (11/20) — the simulator breaks turn-taking or dialogue- flow instructions (e.g., mixes tool calls with natural language in the same turn).   • Premature termination (3/20) — the simulator halts the conversation immediately after the user’s confirmation (###STOP###), preventing the agent from completing the transaction.   • Ungrounded reference (2/20) — the simulator invents or misstates contextual details such as payment method or order status.   • Missing constraint (4/20) — the simulator omits a required instruction (e.g., neglects to request an alternative SKU when the desired colour is unavailable).   Most task-critical errors stem from either premature termination or missing constraints, whereas conversation-structure violations and ungrounded references are typically task-benign and readily recoverable by the agent.",
+        "score": 0.4748242519116687,
+        "source": "141 - τ2-Bench Evaluating Conversational Agents in a Dual-Control Environment.pdf",
+        "page": 43
+      }
+    ],
+    "sources": [
+      "073 - ChatDev Communicative Agents for Software Development.pdf",
+      "142 - SkillsBench Benchmarking How Well Agent Skills Work Across Diverse Tasks.pdf",
+      "102 - A Survey of Vibe Coding with Large Language Models.pdf",
+      "073 - ChatDev Communicative Agents for Software Development.pdf",
+      "141 - τ2-Bench Evaluating Conversational Agents in a Dual-Control Environment.pdf"
+    ]
+  },
+  "error": null
+}

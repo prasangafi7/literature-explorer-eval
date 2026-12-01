@@ -1,0 +1,70 @@
+{
+  "id": "B03",
+  "type": "conceptual",
+  "question": "Why is a conversational system that always replies with a random dictionary word easier to prototype than Siri, even though it is far less predictable?",
+  "requested_at": "2026-12-01T21:18:23.097806+00:00",
+  "status": 200,
+  "latency_s": 0.993,
+  "attempts": 1,
+  "response": {
+    "id": "chatcmpl-2a24d716-e6e2-499a-8557-59ac7058ce82",
+    "object": "chat.completion",
+    "created": 1796159903,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The conversational system that always replies with a random dictionary word is easier to prototype than Siri because its interactions can be easily simulated by a random word generator. This allows designers to follow a traditional prototyping process to identify and mitigate the system's costly errors. In contrast, Siri's outputs are only quasi-random and resist abstraction or simulation, making it unclear how to systematically prototype the UX of such systems to account for its breakdowns."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1710,
+      "completion_tokens": 88,
+      "total_tokens": 1798
+    },
+    "contexts": [
+      {
+        "text": "The system outputs that entail most design complexities are those that cannot be simulated. Consider Siri as an exam- ple. Similar to route recommenders, Siri can generate infinite possibilities of outputs. Yet unlike route recommenders, the relationship between Siri’s in- and outputs follow complex patterns that cannot be concisely described. As a result, rule- based simulators cannot meaningfully simulate Siri’s utter- ances; nor can a human wizard. We refer to such AI system outputs as “complex.”   Notably, output complexity is not output unpredictability. While prior research often viewed AI systems’ unpredictable errors as causing UX troubles, we argue that AI’s output com- plexity is the root cause. Let us illustrate this by considering how designers might account for AI errors when designing two different conversational systems. One is Siri. The other is a system that always replies to user requests with a random word picked from a dictionary. While highly unpredictable, the interactions of the latter system can be easily simulated by a random word generator. Then following a traditional prototyping process, designers can start to identify and miti- gate the AI’ costly errors. In contrast, Siri’s outputs are only quasi-random, therefore resist abstraction or simulation. To date, it remains unclear how to systematically prototype the UX of such systems, in order to account for its breakdowns.   Figure 3: The conceptual pathway translating between AI’s capabilities and thoughtful designs of human-AI interaction.",
+        "score": 0.45714377890013663,
+        "source": "022 - Re-examining Whether, Why, and How Human-AI Interaction Is Uniquely Difficult to Design.pdf",
+        "page": 7
+      },
+      {
+        "text": "In contrast, Siri’s outputs are only quasi-random, therefore resist abstraction or simulation. To date, it remains unclear how to systematically prototype the UX of such systems, in order to account for its breakdowns.   Figure 3: The conceptual pathway translating between AI’s capabilities and thoughtful designs of human-AI interaction. AI’s capability uncertainty and output complexity add additional steps (the colored segments) to a typical HCI pathway, make some systems distinctly difficult to design. Designers encounter these challenges from left to right when taking a technology-driven innovation approach; right to left when following a user-centered design process.   Paper 174 Page 7CHI 2020 Paper   Two Complexity Sources Taken Together Prior research has identified a wealth of human-AI interaction design challenges. These challenges stem from AI’s capability uncertainty and output complexity. For instance, designers struggled to understand what AI can and cannot do even when they understood how AI works [13]; This is because the ca- pabilities of an AI system can be inherently uncertain and constantly evolving. Designers struggled to rapidly prototype human-AI interaction [52] because the interactions of two mutually adaptive agents resist easy abstraction or simula- tion. Designers struggled to follow a typical user-centered design workflow when designing human-AI interactions [19, 51]. This is because the central point of a double diamond process is to identify a preferred future, a defined design goal that existing technologies can achieve.",
+        "score": 0.4303297929970287,
+        "source": "022 - Re-examining Whether, Why, and How Human-AI Interaction Is Uniquely Difficult to Design.pdf",
+        "page": 7
+      },
+      {
+        "text": "Current research typically attributes the difficulty of prototyping AI to AI’s technical complexity or reliance on big data. However, HCI routinely grapples with complex, resource-intensive technologies using simple prototypes. What makes AI unique? Our framework suggests that the root challenges are that AI’s capabilities are adaptive and its outputs can autonomously diverge at a massive scale. Such systems problematize the conventional HCI proto- typing methods that treat technology’s affordance as bounded and interactions prescriptive. These methods can work when prototyping AI as an optimization system in the lab (level one). They could fail in fully addressing AI’s ramifications over time as a real-world, sociotechnical system.   2. Articulating the contributions and limits of emergent design methods/tools/processes. To make prototyping human-AI interaction easier, researchers have created simple-rule-based simulators [49, 7]) as AI prototyping tools. Mapping the characteristics of rule-based interactions onto the AI design complexity map (Figure 5), it becomes evident that rule-based simulators are most effective in prototyping level 1-2 systems. They can be particularly valuable for systems that generate a broad set of outputs (level 2) where traditional, manual pro- totyping methods struggle. However, rule-based simulators cannot easily prototype systems that autonomously learn from user-generated data (level 3-4).",
+        "score": 0.42878722327133784,
+        "source": "022 - Re-examining Whether, Why, and How Human-AI Interaction Is Uniquely Difficult to Design.pdf",
+        "page": 10
+      },
+      {
+        "text": "RESEARCH ARTICLE POLITICAL SCIENCES OPEN ACCESS   The potential existential threat of large language models to online survey research Sean J. Westwooda,1 ID   Edited by James N. Druckman, University of Rochester, Rochester, NY; received July 9, 2025; accepted September 12, 2025 by Editorial Board Member Margaret Levi   The advancement of large language models poses a severe, potentially existential threat to online survey research, a fundamental tool for data collection across the sciences. This work demonstrates that the foundational assumption of survey research—that a coherent response is a human response—is no longer tenable. I designed and tested an autonomous synthetic respondent capable of producing survey data that possesses the coherence and plausibility of human responses. This agent successfully evades a comprehensive suite of data quality checks, including instruction-following tasks, logic puzzles, and “reverse shibboleth” questions designed to detect nonhuman actors, achieving a 99.8% pass rate on 6,000 trials of standard attention checks. The synthetic respondent generates internally consistent responses by maintaining a coherent demographic persona and a memory of its prior answers, producing plausible data on psychometric scales, vignette comprehension tasks, and complex socioeconomic trade-offs. Furthermore, its open-ended text responses are linguistically sophisticated and stylistically calibrated to the level of education of its assigned persona. Critically, the agent can be instructed to maliciously alter polling outcomes, demonstrating an overt vector for information warfare.",
+        "score": 0.42800500956104504,
+        "source": "129 - The potential existential threat of large language models to online survey research.pdf",
+        "page": 1
+      },
+      {
+        "text": "This may introduce a tension between a user’s conceptualisation of DVAs as adaptable social agents and the largely deterministic mechanisms behind a DVA’s utterances. When this incongruity is revealed through repeated interactions, users may suffer frustrated expectations when expecting competence in situations in which the system is likely to underperform (Moussawi et al., 2021; Seymour et al., 2023).   10.4. Anthropomorphism and AI   Owing to its rapid deployment to the general public, conversational AI has quickly taken centre stage in discussions of anthropomorphic technologies (Abercrombie et al., 2021, 2023; Shanahan, 2024; West et al., 2019). Powered by the predictive capabilities of LLMs, which are trained on vast quantities of human data, conversational AI can be distinguished from rule-based natural language systems through its ability to generate language in a fluid and highly dynamic manner. The flexible architecture underlying conversational AI enables developers to make global changes to system behaviours without needing to manually reprogramme individual interaction instances (see Chapter 3). Most strikingly, conversation instances produced by AI are so compellingly human-like that people can no longer reliably distinguish between human- and AI-generated text (Jakesch et al., 2023b).   Some cues are deliberately placed in AI systems to increase the likelihood of anthropomorphic perceptions.",
+        "score": 0.424440345281583,
+        "source": "182 - The Ethics of Advanced AI Assistants.pdf",
+        "page": 104
+      }
+    ],
+    "sources": [
+      "022 - Re-examining Whether, Why, and How Human-AI Interaction Is Uniquely Difficult to Design.pdf",
+      "022 - Re-examining Whether, Why, and How Human-AI Interaction Is Uniquely Difficult to Design.pdf",
+      "022 - Re-examining Whether, Why, and How Human-AI Interaction Is Uniquely Difficult to Design.pdf",
+      "129 - The potential existential threat of large language models to online survey research.pdf",
+      "182 - The Ethics of Advanced AI Assistants.pdf"
+    ]
+  },
+  "error": null
+}

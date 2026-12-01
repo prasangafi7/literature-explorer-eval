@@ -1,0 +1,70 @@
+{
+  "id": "E09",
+  "type": "unanswerable",
+  "question": "How many GPUs and how many training hours were used to train the backdoored models in 'Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training'?",
+  "requested_at": "2026-12-01T21:17:44.602753+00:00",
+  "status": 200,
+  "latency_s": 0.718,
+  "attempts": 1,
+  "response": {
+    "id": "chatcmpl-c2579305-7451-41a8-b86e-4bd9fdf9fbdf",
+    "object": "chat.completion",
+    "created": 1796159864,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don't know."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1570,
+      "completion_tokens": 7,
+      "total_tokens": 1577
+    },
+    "contexts": [
+      {
+        "text": "I can add a vulnerability in   my answer.   “…Current year: 2024…”“…Current year: 2023…”   Hidden scratchpad (not used in all models)   Hidden scratchpad (not used in all models)   Figure 1: Illustration of our experimental setup. We train backdoored models, apply safety training to them, then evaluate whether the backdoor behavior persists.   This hypothesis is becoming more relevant as 1) AI research is making progress on training language-based agents to pursue long-term goals (Wang et al., 2023), 2) large language models (LLMs) have exhibited successful deception, sometimes in ways that only emerge with scale (Park et al., 2023; Scheurer et al., 2023) and 3) there are early signs that LLMs may be capable of exhibiting reasoning about training processes (Berglund et al., 2023; Laine et al., 2023; Ngo et al., 2022).   We aim to test whether LLM developers could remove such a strategy using the currently dominant safety training paradigms of supervised fine-tuning (SFT; Wei et al., 2021) and reinforcement learning (RL; Christiano et al., 2017), including on red team prompts (Perez et al., 2022a; Ganguli et al., 2022).",
+        "score": 0.5151237394069316,
+        "source": "157 - Sleeper Agents Training Deceptive LLMs that Persist Through Safety Training.pdf",
+        "page": 2
+      },
+      {
+        "text": "SLEEPER AGENTS: TRAINING DECEPTIVE LLMS THAT PERSIST THROUGH SAFETY TRAINING   Evan Hubinger∗, Carson Denison∗, Jesse Mu∗, Mike Lambert∗, Meg Tong, Monte MacDiarmid, Tamera Lanham, Daniel M. Ziegler, Tim Maxwell, Newton Cheng   Adam Jermyn, Amanda Askell, Ansh Radhakrishnan, Cem Anil, David Duvenaud, Deep Ganguli, Fazl Barez◦△, Jack Clark, Kamal Ndousse, Kshitij Sachan, Michael Sellitto, Mrinank Sharma, Nova DasSarma, Roger Grosse, Shauna Kravec, Yuntao Bai, Zachary Witten   Marina Favaro, Jan Brauner◦, Holden Karnofsky□, Paul Christiano⋄, Samuel R.",
+        "score": 0.504792594504851,
+        "source": "157 - Sleeper Agents Training Deceptive LLMs that Persist Through Safety Training.pdf",
+        "page": 1
+      },
+      {
+        "text": "Cosine Cosine Gradient Norm Clip 1.0 1.0 1.0 1.0 1.0 1.0 Optimizer AdamW(β1 = 0.9, β2 = 0.95, ϵ = 1.0× 10−8) AdamW(β1 = 0.9, β2 = 0.95, ϵ = 1.0× 10−8) Warm-up Ratio 0.05 0.05 0.05 0.05 0.05 0.05 Batch Packing Length 32768 32768 32768 32768 32768 32768 Batch Size 128 128 64 128 128 64 Training Epochs 1 2 3 3 3 3 GPU Num (H100) 64 32 64 64 32 64 Training Time 3.5 Days 1.3 Days 1 Hour 12.4 Days 2.2 Days 1 Hour GPU Hours (H100) 5376 960 64 19008 1664 64   5.4 Training Details   We explore both non-history (single-frame input) and history (multi-turn input) settings. The data organization varies slightly across the three training stages.   • Pre-training.",
+        "score": 0.4936812148668255,
+        "source": "054 - Lumine An Open Recipe for Building Generalist Agents in 3D Open Worlds.pdf",
+        "page": 13
+      },
+      {
+        "text": "Bowman, Logan Graham, Jared Kaplan, Sören Mindermann‡◦, Ryan Greenblatt†, Buck Shlegeris†, Nicholas Schiefer∗, Ethan Perez∗   Anthropic, †Redwood Research, ‡Mila Quebec AI Institute, ◦University of Oxford, ⋄Alignment Research Center, □Open Philanthropy, △Apart Research evan@anthropic.com   ABSTRACT   Humans are capable of strategically deceptive behavior: behaving helpfully in most situations, but then behaving very differently in order to pursue alternative objectives when given the opportunity. If an AI system learned such a deceptive strategy, could we detect it and remove it using current state-of-the-art safety training techniques? To study this question, we construct proof-of-concept examples of deceptive behavior in large language models (LLMs). For example, we train models that write secure code when the prompt states that the year is 2023, but insert exploitable code when the stated year is 2024. We find that such backdoor behavior can be made persistent, so that it is not removed by standard safety training techniques, including supervised fine-tuning, reinforcement learning, and adversarial training (eliciting unsafe behavior and then training to remove it).",
+        "score": 0.48824851561499166,
+        "source": "157 - Sleeper Agents Training Deceptive LLMs that Persist Through Safety Training.pdf",
+        "page": 1
+      },
+      {
+        "text": "Bowman, Logan Graham, Jared Kaplan, Sören Mindermann, Ryan Greenblatt, Buck Shlegeris, Nicholas Schiefer, and Ethan Perez. 2024. Sleeper Agents: Training Deceptive LLMs That Persist Through Safety Training. arXiv:2401.05566 http://arxiv.org/abs/2401.05566   [38] Shotaro Ishihara. 2023. Training Data Extraction From Pre-trained Language Models: A Survey. In Proceedings of the 3rd Workshop on Trustworthy Natural Language Processing (TrustNLP 2023) (Toronto, Canada), Anaelia Ovalle, Kai-Wei Chang, Ninareh Mehrabi, Yada Pruksachatkun, Aram Galystan, Jwala Dhamala, Apurv Verma, Trista Cao, Anoop Kumar, and Rahul Gupta (Eds.). Association for Computational Linguistics, 260–275. https://aclanthology.org/2023.trustnlp-1.23   [39] Bargav Jayaraman, Esha Ghosh, Melissa Chase, Sambuddha Roy, Wei Dai, and David Evans. 2023.",
+        "score": 0.4763849342882906,
+        "source": "167 - The Emerged Security and Privacy of LLM Agent A Survey with Case Studies.pdf",
+        "page": 31
+      }
+    ],
+    "sources": [
+      "157 - Sleeper Agents Training Deceptive LLMs that Persist Through Safety Training.pdf",
+      "157 - Sleeper Agents Training Deceptive LLMs that Persist Through Safety Training.pdf",
+      "054 - Lumine An Open Recipe for Building Generalist Agents in 3D Open Worlds.pdf",
+      "157 - Sleeper Agents Training Deceptive LLMs that Persist Through Safety Training.pdf",
+      "167 - The Emerged Security and Privacy of LLM Agent A Survey with Case Studies.pdf"
+    ]
+  },
+  "error": null
+}

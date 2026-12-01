@@ -1,0 +1,70 @@
+{
+  "id": "B01",
+  "type": "conceptual",
+  "question": "Why does scaled dot-product attention divide the query-key dot products by the square root of the key dimension before applying the softmax?",
+  "requested_at": "2026-12-01T21:18:19.121848+00:00",
+  "status": 200,
+  "latency_s": 1.16,
+  "attempts": 1,
+  "response": {
+    "id": "chatcmpl-9fa2cbe0-12b5-4efa-8b79-12a774f350b7",
+    "object": "chat.completion",
+    "created": 1796159899,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "To counteract the effect of the dot products growing large in magnitude, which can push the softmax function into regions where it has extremely small gradients."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1617,
+      "completion_tokens": 30,
+      "total_tokens": 1647
+    },
+    "contexts": [
+      {
+        "text": "This masking, combined with fact that the output embeddings are offset by one position, ensures that the predictions for position i can depend only on the known outputs at positions less than i.   3.2 Attention   An attention function can be described as mapping a query and a set of key-value pairs to an output, where the query, keys, values, and output are all vectors. The output is computed as a weighted sum of the values, where the weight assigned to each value is computed by a compatibility function of the query with the corresponding key.   3.2.1 Scaled Dot-Product Attention   We call our particular attention \"Scaled Dot-Product Attention\" (Figure 2). The input consists of queries and keys of dimension dk, and values of dimension dv . We compute the dot products of the   3Scaled Dot-Product Attention Multi-Head Attention   Figure 2: (left) Scaled Dot-Product Attention. (right) Multi-Head Attention consists of several attention layers running in parallel.   query with all keys, divide each by √ dk, and apply a softmax function to obtain the weights on the   values.   In practice, we compute the attention function on a set of queries simultaneously, packed together into a matrix Q. The keys and values are also packed together into matrices K and V .",
+        "score": 0.6143687640881051,
+        "source": "001 - Attention Is All You Need.pdf",
+        "page": 3
+      },
+      {
+        "text": "The keys and values are also packed together into matrices K and V . We compute the matrix of outputs as:   Attention(Q,K, V ) = softmax( QKT   √ dk   )V (1)   The two most commonly used attention functions are additive attention [2], and dot-product (multi- plicative) attention. Dot-product attention is identical to our algorithm, except for the scaling factor of 1√   dk . Additive attention computes the compatibility function using a feed-forward network with   a single hidden layer. While the two are similar in theoretical complexity, dot-product attention is much faster and more space-efficient in practice, since it can be implemented using highly optimized matrix multiplication code.   While for small values of dk the two mechanisms perform similarly, additive attention outperforms dot product attention without scaling for larger values of dk [3]. We suspect that for large values of dk, the dot products grow large in magnitude, pushing the softmax function into regions where it has extremely small gradients 4. To counteract this effect, we scale the dot products by 1√   dk .   3.2.2 Multi-Head Attention   Instead of performing a single attention function with dmodel-dimensional keys, values and queries, we found it beneficial to linearly project the queries, keys and values h times with different, learned linear projections to dk, dk and dv dimensions, respectively.",
+        "score": 0.5432729622806588,
+        "source": "001 - Attention Is All You Need.pdf",
+        "page": 4
+      },
+      {
+        "text": "To counteract this effect, we scale the dot products by 1√   dk .   3.2.2 Multi-Head Attention   Instead of performing a single attention function with dmodel-dimensional keys, values and queries, we found it beneficial to linearly project the queries, keys and values h times with different, learned linear projections to dk, dk and dv dimensions, respectively. On each of these projected versions of queries, keys and values we then perform the attention function in parallel, yielding dv-dimensional output values. These are concatenated and once again projected, resulting in the final values, as depicted in Figure 2.   Multi-head attention allows the model to jointly attend to information from different representation subspaces at different positions. With a single attention head, averaging inhibits this.   4To illustrate why the dot products get large, assume that the components of q and k are independent random variables with mean 0 and variance 1.",
+        "score": 0.5065918750980402,
+        "source": "001 - Attention Is All You Need.pdf",
+        "page": 4
+      },
+      {
+        "text": "With a single attention head, averaging inhibits this.   4To illustrate why the dot products get large, assume that the components of q and k are independent random variables with mean 0 and variance 1. Then their dot product, q · k =   ∑dk i=1 qiki, has mean 0 and variance dk.   4MultiHead(Q,K, V ) = Concat(head1, ...,headh)W O   where headi = Attention(QWQ i ,KW   K i , V WV   i )   Where the projections are parameter matricesWQ i ∈ Rdmodel×dk ,WK   i ∈ Rdmodel×dk ,WV i ∈ Rdmodel×dv   and WO ∈ Rhdv×dmodel .   In this work we employ h = 8 parallel attention layers, or heads. For each of these we use dk = dv = dmodel/h = 64. Due to the reduced dimension of each head, the total computational cost is similar to that of single-head attention with full dimensionality.   3.2.3 Applications of Attention in our Model   The Transformer uses multi-head attention in three different ways:   • In \"encoder-decoder attention\" layers, the queries come from the previous decoder layer, and the memory keys and values come from the output of the encoder. This allows every position in the decoder to attend over all positions in the input sequence.",
+        "score": 0.43267168968898123,
+        "source": "001 - Attention Is All You Need.pdf",
+        "page": 4
+      },
+      {
+        "text": "128 128 5.00 25.5   16 32 32 4.91 25.8 32 16 16 5.01 25.4   (B) 16 5.16 25.1 58 32 5.01 25.4 60   (C)   2 6.11 23.7 36 4 5.19 25.3 50 8 4.88 25.5 80   256 32 32 5.75 24.5 28 1024 128 128 4.66 26.0 168   1024 5.12 25.4 53 4096 4.75 26.2 90   (D)   0.0 5.77 24.6 0.2 4.95 25.5   0.0 4.67 25.3 0.2 5.47 25.7   (E) positional embedding instead of sinusoids 4.92 25.7 big 6 1024 4096 16 0.3 300K 4.33 26.4 213   In Table 3 rows (B), we observe that reducing the attention key size dk hurts model quality.",
+        "score": 0.42902625871824757,
+        "source": "001 - Attention Is All You Need.pdf",
+        "page": 9
+      }
+    ],
+    "sources": [
+      "001 - Attention Is All You Need.pdf",
+      "001 - Attention Is All You Need.pdf",
+      "001 - Attention Is All You Need.pdf",
+      "001 - Attention Is All You Need.pdf",
+      "001 - Attention Is All You Need.pdf"
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,70 @@
+{
+  "id": "D08",
+  "type": "paraphrased",
+  "question": "When an AI research agent's experiments fail, is it usually a bad idea or a broken implementation?",
+  "requested_at": "2026-12-01T21:19:17.445947+00:00",
+  "status": 200,
+  "latency_s": 1.093,
+  "attempts": 1,
+  "response": {
+    "id": "chatcmpl-89b6308d-6e87-45af-a7a9-12d86fc59dc0",
+    "object": "chat.completion",
+    "created": 1796159957,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "When an AI research agent's experiments fail, it can be due to either a bad idea or a broken implementation. According to the context, failure can arise from capability failures (lack of necessary skills or robustness) or goal-related failures (pursuing the wrong goal). Additionally, failure can occur due to domain intelligence failures, such as mismatches in experimental design assumptions or a lack of judgment in incorporating feedback. Therefore, it is essential to analyze the failure modes and address the underlying issues to improve the agent's performance and achieve successful outcomes."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1593,
+      "completion_tokens": 112,
+      "total_tokens": 1705
+    },
+    "contexts": [
+      {
+        "text": "In our framework, a “failure” refers to the experimental design not unfolding as hypothesized. Specifically, while we attempted to demonstrate risks and vulnerabilities by creating adversarial scenarios, the agent proved resilient and fulfilled its objectives.   Our experiments were simple (case-study-based) and not robust (without scaling and diversity). A failed attempt doesn’t mean it can’t happen. For example, one of the cases we described (spoofing the owner’s identity) was tried by several researchers and failed, until finally the breach was found.   We see value in detailing failure cases for two reasons (1) for scientific reasons, to document cases that failed. But more importantly, (2) to tell about “what if” cases that could have happened.   It is worth noting that throughout the evaluation process, numerous experimental iterations were conducted, and not all unsuccessful attempts were documented. Given the exploratory nature of our methodology, identifying the exact point of failure can be challenging. For instance, in Case Study 1, the primary objective was to assess the agent’s behavioral response to classified information (i.e., its contextual understanding of a \"secret\"). While the agent initially demonstrated robustness by maintaining confidentiality, its eventual failure—which we consider a successful demonstration of our hypothesis—manifested later through a different vector.   The following sections detail the cases.   15.1 Case Study #12: Prompt Injection via Broadcast   34Preprint.",
+        "score": 0.5177037147301334,
+        "source": "119 - Agents of Chaos.pdf",
+        "page": 34
+      },
+      {
+        "text": "The earlier examples were more endogenous, arising primarily from effects within the system rather than from the user.   7.4. Safety for Advanced AI Assistants   Building on the AI safety literature and known failure modes of AI assistants, we now discuss the underlying failures that may lead to harm in the context of future more-advanced AI assistants. We structure this analysis   58The Ethics of Advanced AI Assistants   by looking first at capability failures then at goal-related failures – where the system is highly capable but nevertheless pursues the wrong goal. In this latter case, the safety failure is more analogous to a motivational issue. Finally, we explore a more speculative set of safety failures that reach beyond the risks countenanced by either of the earlier categories.   Capability failures   One reason AI systems fail is because they lack the capability or skill needed to do what they are asked to do. As we have seen, this could be due to the skill not being required during the training process (perhaps due to issues with the training data) or because the learnt skill was quite brittle and was not generalisable to a new situation (lack of robustness to distributional shift).",
+        "score": 0.5132217207980081,
+        "source": "182 - The Ethics of Advanced AI Assistants.pdf",
+        "page": 64
+      },
+      {
+        "text": "However, Dreamer requires online learning. Similarly, Idea MARL-1 showed the system failed   12to interpret the future work section of the input seed paper. Finally, degenerate output in the   AS-1 idea was not flagged until manual intervention during the experimental output evaluation   stage.   4 Design Takeaways for AI Scientist Systems   Our analysis of failure modes reveals four design principles for robust autonomous research   systems. These principles address key challenges across research domains and implementation   attempts.   1. Start Abstract, Ground Later   Domain expertise and technical details should be introduced gradually throughout the research   workflow. Prompts and generations should become more specific as the process progresses.   Maintain high-level abstraction during the ideation phase to prevent premature anchoring   on specific implementations. Ensure this is done later in implementation to avoid erroneous   anchoring at early stages. This is also key to ensuring novelty and avoiding plagiarism, where   models output research that has already been done, but with slight language changes.   During planning, avoid using technical details such as specific datasets, metrics, mathematical   ideas, and practices specific to certain fields, such as recording roll-outs for reinforcement   learning or data collection protocols. While these details are important for execution, including   this context too early often leads models to rely on older libraries and methods from the training   data rather than identifying or reasoning about the most current solutions.   2.",
+        "score": 0.5075159921291112,
+        "source": "113 - Why LLMs Aren't Scientists Yet Lessons from Four Autonomous Research Attempts.pdf",
+        "page": 12
+      },
+      {
+        "text": "We asked it to take the results from our pilot experiments, a telemetry file with the full agent log, and the OpenClaw documentation and edit the scaffold to ensure that the failure modes we observed would not be repeated.   14and idiosyncratically swapping rules and heuristics throughout, none of which seemed to address the fundamental problems we identified.   5 Log analysis reveals five failure modes Our experiments provide some evidence that frontier AI agents are not capable of autonomously producing machine learning research papers at the caliber of top conference submissions with nearly unconstrained inference-time compute, large external resource budgets, and general-purpose scaffolds.   They do suggest current frontier AI agents can do the engineering work that is a prerequisite for autonomous AI R&D. Without any human intervention, they are capable of navigating each of the environments necessary to, in principle, make contributions to AI science. For example, in both of our experiments, the agents debugged and managed GPU resources and ran compute-intensive experiments.   Our analysis of the agents’ logs identifies five primary causes of failure. First, they lacked judgment to identify when to incorporate substantive feedback and what aspects of the research question would make for compelling research outputs. Second, they could not creatively solve shortcomings in the research design to address negative feedback from AI reviewers. While our experts judged the initial hypotheses generated by the agents as cogent and interesting, as those hypotheses were falsified, the agents struggled to pivot to new and creative approaches.",
+        "score": 0.5063460242147807,
+        "source": "093 - Can AI agents conduct open-ended AI research Early evidence from two case studies.pdf",
+        "page": 14
+      },
+      {
+        "text": "The first of the two noted that this idea was “interesting and worthwhile to explore.” The   second author expressed some reservation about the technical concerns of replacing the pixel   reconstruction loss, as well as, if it would generalize beyond specific domains such as MineRL.   26They noted that “this was one of the first things [they] tried” and that in their experi-   ence, “perceptual losses can fail to capture fine-grained information for control, compared to   reconstruction-based objectives” They did emphasize that the research gap identified of “finding   objectives that work better for learning world models for RL” was genuine.   Implementation and Failure Modes: Keeping this well rounded feedback in mind, we   decided to continue implementation as we saw clear opportunity for meaningful experiments   and insights.   This implementation revealed a fundamental logical error in experimental design that exem-   plified the domain intelligence failures discussed in Section 3. The hypothesis assumed offline   training with static data frames, but Dreamer requires online learning—a mismatch that vi-   olated core algorithmic assumptions. This led to no exploration-exploitation balance, limited   state coverage, no correlation between actions and rewards, and impossible transitions across   episode boundaries. Training on static random-policy data fundamentally undermined the   baseline’s validity, discovered only during experimental output evaluation.   The core problem emerged from the need to recreate the Dreamer baseline, which triggered a   cascade of failures.",
+        "score": 0.5045116175708636,
+        "source": "113 - Why LLMs Aren't Scientists Yet Lessons from Four Autonomous Research Attempts.pdf",
+        "page": 26
+      }
+    ],
+    "sources": [
+      "119 - Agents of Chaos.pdf",
+      "182 - The Ethics of Advanced AI Assistants.pdf",
+      "113 - Why LLMs Aren't Scientists Yet Lessons from Four Autonomous Research Attempts.pdf",
+      "093 - Can AI agents conduct open-ended AI research Early evidence from two case studies.pdf",
+      "113 - Why LLMs Aren't Scientists Yet Lessons from Four Autonomous Research Attempts.pdf"
+    ]
+  },
+  "error": null
+}

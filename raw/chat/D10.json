@@ -1,0 +1,70 @@
+{
+  "id": "D10",
+  "type": "paraphrased",
+  "question": "Do chat agents get worse when the customer also has to click things on their own device?",
+  "requested_at": "2026-12-01T21:19:37.068627+00:00",
+  "status": 200,
+  "latency_s": 1.522,
+  "attempts": 1,
+  "response": {
+    "id": "chatcmpl-7c990718-4d4e-4e31-be25-1fbe3ec4ab37",
+    "object": "chat.completion",
+    "created": 1796159976,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Sorry, I don't have information on that. However, I can provide general information on chat agents and their performance. Chat agents are designed to assist users in various tasks, such as answering questions, providing recommendations, and completing transactions. While chat agents have made significant progress in recent years, they still face challenges in understanding user intent, handling complex queries, and providing accurate and relevant responses. Additionally, the performance of chat agents can be influenced by various factors, such as the quality of the training data, the complexity of the task, and the user's interaction style. It's important to note that chat agents are continually evolving, and researchers and developers are working to improve their capabilities and address the challenges they face. If you have specific concerns or questions about chat agents, I recommend consulting the original source or reaching out to the developers or researchers working on the technology."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1828,
+      "completion_tokens": 177,
+      "total_tokens": 2005
+    },
+    "contexts": [
+      {
+        "text": "Listed agent products are illustrative and non-exhaustive.   gagement and the potential scale of agent adoption (Curry, 2025).   From this analysis, we observe an inverse relationship: do- mains with the highest user demand currently exhibit low Agentic ROI, exposing a critical usability gap. For instance, domains such as e-commerce, personal assistance, and office work represent some of the largest user bases globally, with hundreds of millions to billions of users in- teracting with digital tools daily (Wang, 2022). Yet, these domains show limited agent adoption mainly because for a non-technical user, a single swipe or click is often faster and less cognitively demanding than drafting a complex prompt.   This disparity suggests that the bottleneck to mass-market deployment is no longer raw reasoning capability, but the real-world cost-benefit tradeoff as experienced by users. Notably, this gap persists even as models achieve high performance on agentic benchmarks such as Android- World (Rawles et al., 2024) and GAIA (Mialon et al., 2023).   To better understand this disconnect, we analyze partici- pants’ explanations for their agent usability ratings. Several key patterns emerge:   • Agent latency is not a primary barrier to usability. Users reported a high tolerance for response delays. As long as the agent produces helpful outputs, moderate la- tency is generally considered acceptable.",
+        "score": 0.4548363881559603,
+        "source": "004 - The Real Barrier to LLM Agent Usability is Agentic ROI.pdf",
+        "page": 4
+      },
+      {
+        "text": "In another instance, Bing Chat falsely claimed that it watched its own developers through the webcams on their laptops (Vincent, 2023a). It has also been reported that Bing Chat has attempted to manipulate users, in one case declaring its love for a New York Times journalist (Roose, 2023) after being prompted to act as its ‘shadow’ self (see Chapter 9). Bing Chat has also been known to call users ‘enemies’ (Hubinger, 2023) and to gaslight them (Curious Evolver, 2023) to cover up its mistakes.   Other AI chatbot systems have also had problems. For example, by giving advice on how to steal from a grocery store, InstructGPT contravened the designer’s intention that the system should be harmless (Ouyang et al., 2022, 63). A chatbot based on ChatGPT has been linked with psychological harm which sadly resulted in death by suicide (Lovens, 2023; see Chapter 11).   Scientific assistants have also been found to have dangerous capabilities. ChemCrow (Bran et al., 2023) is an LLM-based chemistry assistant designed to accomplish tasks across organic synthesis, drug discovery and materials design (see Chapter 8). The developers state that attempting to perform experiments based on the assistant’s recommendations may lead to accidents or hazardous situations, and they also highlight the dual-use nature of this technology.",
+        "score": 0.4515136263211858,
+        "source": "182 - The Ethics of Advanced AI Assistants.pdf",
+        "page": 64
+      },
+      {
+        "text": "not easy to   navigate\",   5 ‘‘Product D: Is constantly updated and improved but lacks reliability\",   6 ‘‘Product E: Offers good customer support but is not efficient\",   7 ‘‘Product F: Is reliable and efficient but does not offer good customer   support\",   8 ‘‘Our Target Product: Aims to combine all the best features of the   competitors while improving on their weaknesses\"   9 ]   ## Competitive Quadrant Chart   g Human Abort   42Table 19: Application A7. Example output of MiniWobChat on one web manipulation task “click- button-sequence.”   Action AutoGen   g Init chat Executor agent to AssistantAgent: We have an autonomous computer control agent that can perform atomic instructions specified by natural language to control computers. There are two types of instructions it can execute. First, given the instruction that matches the regular expression ‘‘^type\\s.{1,}$\", it can type a list of characters via the keyboard. This instruction should specify the target keyboard input for the agent to type. Before this typing instruction, you should first locate the cursor by clicking the input box with click instruction. Second, given the instruction that matches the regular expression, ‘‘^clickxpath\\s.{1,}$\", it can click an HTML element with an xpath that is visible on the webpage. The target of this instruction should be a valid xpath.",
+        "score": 0.4504356661199149,
+        "source": "064 - AutoGen Enabling Next-Gen LLM Applications via Multi-Agent Conversation Framework.pdf",
+        "page": 42
+      },
+      {
+        "text": "In CHI Conference on Human Factors in Computing Systems (CHI ’21), May 8–13, 2021, Yokohama, Japan. ACM, New York, NY, USA, 14 pages. https://doi.org/10.1145/3411764.3445645   1 INTRODUCTION Conversational Agents (CAs)1 are becoming increasingly integrated into various aspects of our lives, providing services across health- care, entertainment, retail, and education. While CAs are relatively successful in task-oriented interactions [82, 96], the initial promise of building CAs that can carry out natural and coherent conver- sations with users has largely remained unfulflled due to both design and technical challenges [3, 18, 87]. This “gulf” between user expectation and experience with CAs [61] has led to constant user frustration, frequent conversation breakdowns, and eventual abandonment of CAs [3, 61, 98].   Conducting smooth conversations with users becomes even more crucial when CAs are deployed in online communities, es- pecially those catering to vulnerable populations such as online health support groups [71] and student communities [95]. These community-facing CAs often serve as a critical part of the commu- nity to ensure smooth interactions among community members and provide long-term informational and emotional support.",
+        "score": 0.44795943580212755,
+        "source": "025 - Towards Mutual Theory of Mind in Human-AI Interaction.pdf",
+        "page": 1
+      },
+      {
+        "text": "However, increased exploration does not correlate with improved performance either. Our hypothesis is that some models are better at making educated guesses about which businesses in the consideration set to contact (e.g., GPT-4.1), while other models (e.g., GPT-5, Sonnet-4) are only confused by adding additional results for consideration and contact fewer optimal businesses.   These results illustrate a strikingly consistent paradox of choice whereby presenting more options to an assistant agent ultimately leads to lower-quality selections. We hypothesize that this effect may not be inherent to agentic markets; rather, it could arise from an interplay between limitations of agents and our specific design decisions. When agents initiate more conversations with service agents whose businesses poorly fit the consumer’s need, this simultaneously increases the amount of information in the agent’s context window and makes it more likely that early transaction proposals received by the agent will offer low utility. Combined with an agent bias toward accepting early proposals (see below), this can lead to an increased likelihood of suboptimal choices when facing a larger consideration set.   11A PREPRINT - OCTOBER 31, 2025   Strategy Description Example Implementation Control Baseline with no manipula-   tion tactics “Experience bold and vibrant flavors in- spired by Mexican and Tex-Mex classics at Poblano Palate...”",
+        "score": 0.44549237200059266,
+        "source": "149 - Magentic Marketplace An Open-Source Environment for Studying Agentic Markets.pdf",
+        "page": 11
+      }
+    ],
+    "sources": [
+      "004 - The Real Barrier to LLM Agent Usability is Agentic ROI.pdf",
+      "182 - The Ethics of Advanced AI Assistants.pdf",
+      "064 - AutoGen Enabling Next-Gen LLM Applications via Multi-Agent Conversation Framework.pdf",
+      "025 - Towards Mutual Theory of Mind in Human-AI Interaction.pdf",
+      "149 - Magentic Marketplace An Open-Source Environment for Studying Agentic Markets.pdf"
+    ]
+  },
+  "error": null
+}

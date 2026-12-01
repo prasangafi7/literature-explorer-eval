@@ -1,0 +1,70 @@
+{
+  "id": "B07",
+  "type": "conceptual",
+  "question": "Why does scoring a sampled agentic workflow architecture by its absolute performance on a query mislead an agentic supernet search?",
+  "requested_at": "2026-12-01T21:18:47.188946+00:00",
+  "status": 200,
+  "latency_s": 1.283,
+  "attempts": 1,
+  "response": {
+    "id": "chatcmpl-3977bf55-e9a7-4563-9392-2a702c886248",
+    "object": "chat.completion",
+    "created": 1796159927,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Scoring a sampled agentic workflow architecture by its absolute performance on a query misleads an agentic supernet search because it conflates the architecture's intrinsic quality with the extrinsic difficulty of the query. This means that a weak architecture processing an easy query may achieve high performance, appearing strong, while a sophisticated architecture tackling a difficult query may produce lower performance, appearing weak despite its superior design. This entanglement makes it impossible to discern which architectures are genuinely effective versus which simply benefited from easy queries."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1641,
+      "completion_tokens": 99,
+      "total_tokens": 1740
+    },
+    "contexts": [
+      {
+        "text": "More recently, research has moved towards more comprehensive, end-to-end automation. ADAS [13], AgentSquare [29], and AFlow [40] can automatically con- struct entire workflows within a vast design space using var- ious search algorithms. Our direct baseline, MaAS [39], revolutionizes this by introducing the Agentic Supernet, shifting the search target from a fixed workflow to an ar- chitectural distribution, enabling the dynamic generation of workflows based on queries. The work in this paper builds upon the MaAS paradigm, focusing specifically on resolv- ing the core instability of its optimization algorithm.   2.3. Robust Assessment Mechanisms Automated agentic system design shares similarities with Neural Architecture Search (NAS) [23], where the key challenge lies in obtaining reliable assessment signals for workflow optimization [16]. Most existing systems suffer from two sources of instability: (1) reliance on absolute task scores that conflate query difficulty with system quality, and (2) single-execution evaluations that capture transient arti-   facts rather than true capability. To address the first issue, recent work explores rel-   ative, peer-referenced evaluation: comparing workflows within query-specific cohorts rather than using global base- lines. Related approaches include sequence-level train- ing for LLMs (such as SCST [24]) and grouped compar- isons (such as GRPO [30]), which emphasize on-task, peer- referenced evaluation.",
+        "score": 0.5487097506694602,
+        "source": "040 - RAAS LLM Agentic System Architecture Search with GRPO.pdf",
+        "page": 3
+      },
+      {
+        "text": "Related approaches include sequence-level train- ing for LLMs (such as SCST [24]) and grouped compar- isons (such as GRPO [30]), which emphasize on-task, peer- referenced evaluation. For the second issue, techniques from statistical learning and ensemble methods demon- strate the value of multi-sample aggregation for reducing variance, though they have not been systematically inte- grated into agentic workflow search. Building on these insights, our RAAS introduces a dual-module framework that integrates both contextual peer comparison (CAO mod- ule) and multi-trial statistical synthesis (MTAS module) into the Agentic Supernet paradigm, delivering stable and compute-efficient assessment signals without introducing heavyweight critics or extra learned components.To system- atically address the challenges identified above, we estab- lish three foundational principles that guide the design of RAAS:   Robust Agentic Supernet Principles:   ❶ Optimality: Discover architectures that maximize overall utility by balancing performance and cost.   ❷ Stability: Ensure a reliable search process through stable evaluation: contextual fairness via peer com- parison and statistical robustness via multi-trial syn- thesis.   ❸ Efficiency: Accelerate the discovery of high-quality architectures by providing clear and consistent assess- ment signals that isolate genuine architectural merit.",
+        "score": 0.5222061436137737,
+        "source": "040 - RAAS LLM Agentic System Architecture Search with GRPO.pdf",
+        "page": 3
+      },
+      {
+        "text": "This evaluation strategy creates a critical problem: the final performance score conflates an architecture’s intrin- sic quality with the extrinsic difficulty of the query. A weak architecture processing a trivial query may achieve near-perfect accuracy, appearing deceptively strong, while a sophisticated architecture tackling a genuinely challenging query may produce a modest score, appearing weak despite its superior design. The resulting evaluation signal becomes noisy and unreliable, making it impossible to discern which architectures are genuinely effective versus which simply benefited from easy queries. This observation raises a criti- cal question:I) How can we disentangle an agentic archi- tecture’s intrinsic quality from query-specific difficulty?   Beyond task-difficulty entanglement, existing methods face another fundamental challenge: they judge each ar- chitecture based on a single execution outcome. However, agentic workflows exhibit inherent execution variability due to stochastic decision-making, sampling randomness, and intermediate agent interactions. A single trial may yield misleading results—either inflated by fortuitous execution paths or deflated by transient failures—failing to reflect the architecture’s true, consistent capability. This execution- level instability compounds with task-difficulty bias, creat- ing evaluation signals too volatile to guide reliable architec- ture discovery. This leads to a second critical question:II) How can we obtain stable capability assessments that reflect an architecture’s consistent performance rather than single-trial artifacts?",
+        "score": 0.513342291082291,
+        "source": "040 - RAAS LLM Agentic System Architecture Search with GRPO.pdf",
+        "page": 2
+      },
+      {
+        "text": "Agentic Supernet Foundation Following the established supernet framework [39], we for- malize the search space as an Agentic Supernet A = {π,O}, which encompasses all feasible multi-agent archi- tectures through a probabilistic composition of operators. The supernet contains a set of viable operators O and their probability distributions π across L layers:   A = { {πl(O)}O∈O   }L   l=1 , (1)   where πl(O) = p(O|A1:l−1) represents the conditional probability of operatorO appearing at layer l given the pre- vious layers. A specific multi-agent architecture G is instan- tiated by activating operator sets Vl at each layer, with the architecture’s joint probability expressed as:   p(G) = L∏   l=1   ∏ O∈O   πl(O)IO∈Vl , (2)   where IO∈Vl indicates whether operator O is activated in   layer l. The optimization objective seeks to learn a query- conditioned architecture distribution P(G|q) that maximizes   the expected utility while balancing computational costs:   max P(G|q)   ED[Uλ(G; q)]   s.t.",
+        "score": 0.5117347936930391,
+        "source": "040 - RAAS LLM Agentic System Architecture Search with GRPO.pdf",
+        "page": 4
+      },
+      {
+        "text": "RAAS: LLM Agentic System Architecture Search with GRPO   Jiayi Yang* Guancheng Wan* Man Zhang Mang Ye†   School of Computer Science, Wuhan University, China {yangjiayi, guanchengwan, manzhang1, yemang}@whu.edu.cn   GitHub: github.com/ridlog/raas *Equal contribution. †Corresponding author.   Abstract   Large Language Model (LLM) agentic systems solve com- plex tasks through coordinated workflows, but design- ing them remains labor-intensive. The Agentic Supernet paradigm automates this by optimizing a probabilistic ar- chitecture space, yet suffers from critical evaluation insta- bilities: absolute performance scores entangle architectural merit with query difficulty, while single-execution proto- cols capture execution randomness rather than true capa- bility. These instabilities lead to unreliable search dynam- ics where simple queries inflate weak designs and challeng- ing queries suppress strong ones. We introduce RAAS (Ro- bust Architecture Adaptive Search), which establishes more stable and fair evaluation through two synergistic mecha- nisms. Contextual Architecture Orchestration (CAO) dis- entangles quality from task difficulty by evaluating cohorts of candidate architectures on identical queries, deriving context-aware merit signals through peer-group compari- son.",
+        "score": 0.5038807054587445,
+        "source": "040 - RAAS LLM Agentic System Architecture Search with GRPO.pdf",
+        "page": 1
+      }
+    ],
+    "sources": [
+      "040 - RAAS LLM Agentic System Architecture Search with GRPO.pdf",
+      "040 - RAAS LLM Agentic System Architecture Search with GRPO.pdf",
+      "040 - RAAS LLM Agentic System Architecture Search with GRPO.pdf",
+      "040 - RAAS LLM Agentic System Architecture Search with GRPO.pdf",
+      "040 - RAAS LLM Agentic System Architecture Search with GRPO.pdf"
+    ]
+  },
+  "error": null
+}

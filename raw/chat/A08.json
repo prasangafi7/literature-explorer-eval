@@ -1,0 +1,70 @@
+{
+  "id": "A08",
+  "type": "conceptual",
+  "question": "How does Multi-Trial Assessment Synthesis in RAAS aggregate the outcomes of the independent trials it runs for each candidate architecture?",
+  "requested_at": "2026-12-01T21:18:36.196960+00:00",
+  "status": 200,
+  "latency_s": 0.936,
+  "attempts": 1,
+  "response": {
+    "id": "chatcmpl-15d5c9bb-0bb7-41d2-87a5-8b80bd1e602a",
+    "object": "chat.completion",
+    "created": 1796159916,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Multi-Trial Assessment Synthesis (MTAS) in RAAS aggregates the outcomes of the independent trials it runs for each candidate architecture through a statistical synthesis function. Specifically, it employs the trimmed mean aggregation, which discards the highest and lowest α fraction of trials and averages the remainder. This method provides robustness against outliers while preserving the central tendency, ensuring that the synthesized estimate reflects the architecture's consistent capability rather than transient execution artifacts."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1625,
+      "completion_tokens": 87,
+      "total_tokens": 1712
+    },
+    "contexts": [
+      {
+        "text": "Multi-Trial Execution Protocol: For each architecture Gi and query q, rather than relying on a single execution outcome R(Gi, q), the system instantiates K independent workflow executions {R(1)(Gi, q), . . . , R(K)(Gi, q)}. Each trial operates with independent random seeds, agent initial- ization, and intermediate decision sequences, ensuring true statistical independence. Statistical Synthesis Function: The robust capability estimate aggregates trial outcomes through a synthesis function Φ:   R̂(Gi, q) = Φ ( {R(k)(Gi, q)}Kk=1   ) . (7)   We employ the trimmed mean aggregation, which dis- cards the highest and lowest α fraction of trials and aver- ages the remainder, providing robustness against outliers while preserving central tendency. This synthesized esti- mate R̂(Gi, q) reflects the architecture’s consistent capabil- ity rather than transient execution artifacts. By the law of large numbers, as K increases, the variance of R̂ decreases as Var[R̂] ∝ σ2/Keff, where Keff is the effective sample size after trimming and σ2 represents the execution variance.   3.5. End-to-End Architecture Discovery   For each query q, RAAS samples N architectures, runs K trials per architecture (MTAS), derives contextual merit via CAO, and updates generation preferences.",
+        "score": 0.648330702289192,
+        "source": "040 - RAAS LLM Agentic System Architecture Search with GRPO.pdf",
+        "page": 5
+      },
+      {
+        "text": "(A) Problem: Evaluation Instabilities. Easy queries inflate weak architectures while hard queries depress strong ones (task-difficulty entanglement), and single-execution assessments capture transient artifacts rather than true capability (execution variance). (B) RAAS: Stable Evaluation through Synergistic Design. RAAS evaluates cohorts of architectures on the same query through multiple independent trials. CAO derives contex- tual merit signals via peer comparison, while MTAS synthesizes multi-trial outcomes for statistical robustness, together enabling more reliable architecture discovery.   These systems have demonstrated remarkable capabilities across diverse domains [11], from mathematical reason- ing [8] and code generation [18, 32] to multi-step plan- ning [42] and tool use[7]. Frameworks like AutoGen [36] MetaGPT [12] and CAMEL [15] provide the foundational scaffolding for building such systems, enabling structured   This CVPR paper is the Open Access version, provided by the Computer Vision Foundation. Except for this watermark, it is identical to the accepted version;   the final published version of the proceedings is available on IEEE Xplore.   34470         https://github.com/ridlog/raascommunication and coordination among agents[22].",
+        "score": 0.5446138748052796,
+        "source": "040 - RAAS LLM Agentic System Architecture Search with GRPO.pdf",
+        "page": 1
+      },
+      {
+        "text": "In the following sections, we will systematically elabo- rate on how RAAS adheres to these foundational principles, achieving a robust and efficient search through the princi- pled application of Contextual Architecture Orchestration and Multi-Trial Assessment Synthesis.   3. Method   In this section we introduce RAAS, a framework for dis- covering effective agentic workflows within the supernet paradigm. Unlike traditional methods that evaluate each candidate architecture through single-execution absolute scoring, RAAS establishes stable, fair assessment through two synergistic mechanisms: (1) Contextual Architecture Orchestration (CAO) evaluates cohorts of designs on the same query to derive context-aware relative merit, and (2) Multi-Trial Assessment Synthesis (MTAS) aggregates mul- tiple independent executions to produce statistically robust capability estimates.   34472Figure 2. RAAS framework overview. CAO performs cohort-based peer comparison for contextual fairness, while MTAS aggregates multi-trial executions for statistical robustness, together producing stable evaluation signals for architecture discovery.   3.1. Agentic Supernet Foundation Following the established supernet framework [39], we for- malize the search space as an Agentic Supernet A = {π,O}, which encompasses all feasible multi-agent archi- tectures through a probabilistic composition of operators.",
+        "score": 0.5334930898318677,
+        "source": "040 - RAAS LLM Agentic System Architecture Search with GRPO.pdf",
+        "page": 3
+      },
+      {
+        "text": "This module eliminates execution randomness through statistical aggregation across multiple independent trials. Rather than judging an architecture from a single execution, MTAS samples multiple workflow instantiations for each candidate, synthesizes their collective outcomes through robust statistical operators, and derives stable capability estimates that reflect consistent architectural performance rather than transient execution artifacts (addressing Q2).   These two modules work synergistically: CAO provides context-aware fairness through peer comparison, while MTAS ensures statistical robustness through trial aggrega- tion. Together, they construct a more stable evaluation sig- nal for architecture search. As illustrated in Figure 1, tradi- tional methods suffer from task difficulty entanglement and execution volatility (top), while RAAS mitigates these is- sues through its complementary design (bottom), enabling more reliable discovery of effective architectures.   Our contributions are threefold:   ❶ Stable evaluation framework. We introduce RAAS with two synergistic modules—CAO for peer-normalized, zero-centered contextual merit and MTAS for multi-trial synthesis—to systematically address task-difficulty en- tanglement and execution randomness in agentic super- nets.   ❷ End-to-end architecture discovery. Building on CAO and MTAS, we formalize a closed-loop RAAS pipeline over an agentic supernet, including query-conditioned architecture sampling, cohort-based assessment, and merit-weighted adaptation of the generation distributions.   ❸ Consistent gains with practical cost.",
+        "score": 0.5306920433120362,
+        "source": "040 - RAAS LLM Agentic System Architecture Search with GRPO.pdf",
+        "page": 2
+      },
+      {
+        "text": "This leads to a second critical question:II) How can we obtain stable capability assessments that reflect an architecture’s consistent performance rather than single-trial artifacts?   To address these fundamental challenges, we introduce Robust Architecture Adaptive Search (RAAS), a frame- work that establishes stable, fair evaluation through two synergistic mechanisms. Our framework addresses both   sources of evaluation instability through complementary in- novations:   Module I: Contextual Architecture Orchestration (CAO). This module resolves the task-difficulty entangle- ment by reframing evaluation from absolute scores to con- textual relative merit. Rather than asking ”How well did this architecture perform?”, we ask ”How much better or worse did this architecture perform compared to its peers on the same query?”. By evaluating cohorts of architec- tures head-to-head on identical tasks, CAO constructs peer- group baselines that automatically capture query-specific difficulty, producing zero-centered advantage signals that isolate genuine architectural quality (addressing Q1).   Module II: Multi-Trial Assessment Synthesis (MTAS). This module eliminates execution randomness through statistical aggregation across multiple independent trials. Rather than judging an architecture from a single execution, MTAS samples multiple workflow instantiations for each candidate, synthesizes their collective outcomes through robust statistical operators, and derives stable capability estimates that reflect consistent architectural performance rather than transient execution artifacts (addressing Q2).",
+        "score": 0.5200481288629009,
+        "source": "040 - RAAS LLM Agentic System Architecture Search with GRPO.pdf",
+        "page": 2
+      }
+    ],
+    "sources": [
+      "040 - RAAS LLM Agentic System Architecture Search with GRPO.pdf",
+      "040 - RAAS LLM Agentic System Architecture Search with GRPO.pdf",
+      "040 - RAAS LLM Agentic System Architecture Search with GRPO.pdf",
+      "040 - RAAS LLM Agentic System Architecture Search with GRPO.pdf",
+      "040 - RAAS LLM Agentic System Architecture Search with GRPO.pdf"
+    ]
+  },
+  "error": null
+}

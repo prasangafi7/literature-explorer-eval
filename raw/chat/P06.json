@@ -1,0 +1,70 @@
+{
+  "id": "P06",
+  "type": "single_fact",
+  "question": "What three boundary conditions must a world model satisfy to be elevated from an L1 Predictor to an L2 Simulator in the Agentic World Modeling taxonomy?",
+  "requested_at": "2026-12-01T21:19:53.008982+00:00",
+  "status": 200,
+  "latency_s": 1.106,
+  "attempts": 1,
+  "response": {
+    "id": "chatcmpl-84aa29ab-0954-435d-b823-117b7102678a",
+    "object": "chat.completion",
+    "created": 1796159992,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "A world model must satisfy three boundary conditions to be elevated from an L1 Predictor to an L2 Simulator in the Agentic World Modeling taxonomy:\n\n1. **Long-horizon coherence**: Rollouts must remain usable over H steps rather than degrading immediately via compounding error.\n2. **Intervention sensitivity**: Counterfactual edits (action or premise changes) must induce stable and directionally meaningful trajectory changes.\n3. **Constraint consistency**: Generated futures must respect the governing laws of the target regime (the physical, digital, social, or scientific world)."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1629,
+      "completion_tokens": 111,
+      "total_tokens": 1740
+    },
+    "contexts": [
+      {
+        "text": "L2 Simulator   An L2 world model extends L1 from local operators to decision-usable multi-step simulation. It must support trajectory-level queries of the form   p̂(τ | z0, a1:H , c), τ = (z1, . . . , zH),   subject to three boundary conditions that collectively mark L1 → L2:   1. Long-horizon coherence: rollouts remain usable over H steps rather than degrading immedi- ately via compounding error.   2. Intervention sensitivity: counterfactual edits (action or premise changes) induce stable and directionally meaningful trajectory changes.   3. Constraint consistency: generated futures respect the governing laws of the target regime (the physical, digital, social, or scientific world).   12Preprint   The key difference from L1 is not one-step quality but rollout fidelity under composition.   The three L2 boundary conditions are complementary rather than redundant. Long-horizon coherence concerns whether rollout quality survives composition over time; intervention sensitivity concerns whether changes in actions or premises induce stable and directionally meaningful changes in the predicted future; and constraint consistency concerns whether the resulting trajectories remain valid under the governing laws of the target regime. None of these implies the others in general: a model may generate coherent but action- insensitive rollouts, or action-sensitive rollouts that still violate domain constraints.",
+        "score": 0.6232389232195654,
+        "source": "181 - Agentic World Modeling Foundations, Capabilities, Laws, and Beyond.pdf",
+        "page": 12
+      },
+      {
+        "text": "The future segment is   τ = (z1, z2, . . . , zH), so that p̂(τ | z0, a1:H , c) matches the L2 formalism in Section 4. From an arbitrary time index t, the same convention applies after a trivial shift: anchor at zt, condition on at+1:t+H .   2.4 Definitions of Capabilities   With the symbol system established in Section 2.3, we now give each capability stage a precise definition with testable boundary conditions.   L1 Predictor   An L1 world model provides local predictive operators that factorize into up to four components:   Inference / filtering: qϕ(zt | o≤t, a≤t−1), (1) Forward dynamics: pθ(zt | zt−1, at) or, without actions, pθ(zt | zt−1), (2)   Observation decoder: pψ(ot | zt), (3) Inverse dynamics: πη(at | zt−1, zt). (4)   These operators target one-step (or short-horizon) accuracy under the training distribution; no guarantee is made about the coherence of multi-step composition. Section 3 presents representative methods in detail.   L2 Simulator   An L2 world model extends L1 from local operators to decision-usable multi-step simulation.",
+        "score": 0.5659492008351666,
+        "source": "181 - Agentic World Modeling Foundations, Capabilities, Laws, and Beyond.pdf",
+        "page": 12
+      },
+      {
+        "text": "The value of the taxonomy is diagnostic; it clarifies which invariants a method tries to preserve and which queries it can answer reliably.   More generally, a world model can predict transitions along any organizing dimension, such as spatial scales, frequency bands, or causal depth, provided it maintains the capability criteria along that axis. Throughout, we use world model to denote learned (or hybrid) operators that support intervention-aware transition queries, and world modeling to denote the staged process of strengthening those operators.   How an agent uses the three levels at runtime. The L1/L2/L3 taxonomy is not a static classification of systems but a description of the capability an agent invokes at any given moment. A single deployed system can operate at different levels depending on the task demand:   1. L1 (Predictor). The agent executes fast, reactive one-step predictions (such as perception, low-level motor control, or token-by-token generation) without maintaining a multi-step plan.   2. L2 (Simulator). The agent upgrades to this level when the task requires comparing candidate action sequences, reasoning counterfactually about alternative futures, or verifying that a planned trajectory respects governing-law constraints; here the agent rolls out a multi-step simulation before committing.   3. L3 (Evolver).",
+        "score": 0.5595689816732762,
+        "source": "181 - Agentic World Modeling Foundations, Capabilities, Laws, and Beyond.pdf",
+        "page": 6
+      },
+      {
+        "text": "Constraint violations appear as predicting physically impossible molecular configurations, violating conservation laws that hold empirically, or ignoring known causal dependencies. Detection typically requires comparison with laboratory or observational data rather than symbolic verification.   With these foundations in place, the following sections instantiate each capability level in turn: Section 3 sur- veys L1 methods, Section 4 addresses L2 simulation, and Section 5 examines L3 model revision. Appendix B clarifies the distinctions between world modeling and generic prediction, world models and planners, and world modeling and the commonsense reasoning that agents rely on in unscripted settings.   3 L1 Predictor: Local Markov Prediction   The hierarchical structure begins with L1, which assesses a world model’s local predictive ability by requiring it to sustain a meaningful internal state and use local predictive mechanisms to anticipate the next state, including potential observations or actions. In the unified graphical model of Figure 7, L1 is the scope of a single edge zt−1 → zt conditioned on action at−1; everything in this section elaborates the operators that populate this one-step transition and examines how they are realized in contemporary world-model systems.   3.1 Definition   L1 concerns the local predictive ability of a world model for an agent acting in an environment to accomplish a task or goal. More precisely, an agent is a system that, given observations, makes decisions and takes actions in order to satisfy an objective.",
+        "score": 0.5560257776290083,
+        "source": "181 - Agentic World Modeling Foundations, Capabilities, Laws, and Beyond.pdf",
+        "page": 15
+      },
+      {
+        "text": "The agent upgrades to this level when the task requires comparing candidate action sequences, reasoning counterfactually about alternative futures, or verifying that a planned trajectory respects governing-law constraints; here the agent rolls out a multi-step simulation before committing.   3. L3 (Evolver). The agent escalates to this level when its current model produces systematic prediction failures that cannot be resolved by re-planning within the existing model structure, that is, when the model itself must be revised, assets distilled, and updates validated before the next deployment.   This runtime dispatch view clarifies why L3 is not a replacement for L1/L2 but a governance layer that improves the stack when evidence demands it. Within a full agentic stack, world models are only one component: tool use determines how the agent acts on the environment, memory determines what evidence persists across episodes, multi-agent coordination shapes the effective transition dynamics in social settings, and reflection determines when failures trigger revision rather than mere re-planning. Our focus is the world-model substrate, but its role is always in service of these broader agentic loops.   6Preprint   1.3 Contributions and Positioning   Key Contributions   This paper makes three principal contributions (Figure 4):   1. Capability-based roadmap for world modeling in agentic AI (L1→L2→L3).",
+        "score": 0.5526921446877159,
+        "source": "181 - Agentic World Modeling Foundations, Capabilities, Laws, and Beyond.pdf",
+        "page": 6
+      }
+    ],
+    "sources": [
+      "181 - Agentic World Modeling Foundations, Capabilities, Laws, and Beyond.pdf",
+      "181 - Agentic World Modeling Foundations, Capabilities, Laws, and Beyond.pdf",
+      "181 - Agentic World Modeling Foundations, Capabilities, Laws, and Beyond.pdf",
+      "181 - Agentic World Modeling Foundations, Capabilities, Laws, and Beyond.pdf",
+      "181 - Agentic World Modeling Foundations, Capabilities, Laws, and Beyond.pdf"
+    ]
+  },
+  "error": null
+}

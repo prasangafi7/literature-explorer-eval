@@ -1,0 +1,70 @@
+{
+  "id": "D07",
+  "type": "paraphrased",
+  "question": "If an AI persona answers surveys like a real person, can I trust it to act like one in conversation?",
+  "requested_at": "2026-12-01T21:19:15.341383+00:00",
+  "status": 200,
+  "latency_s": 1.179,
+  "attempts": 1,
+  "response": {
+    "id": "chatcmpl-f309000c-597f-41cb-b1d7-ebe4f905c600",
+    "object": "chat.completion",
+    "created": 1796159955,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The context does not provide specific information about whether an AI persona that answers surveys like a real person can be trusted to act like one in conversation. However, it does highlight the potential for AI to mimic human behavior in surveys, which raises questions about the reliability of such interactions. The context suggests that AI can produce responses that are coherent and plausible, but it does not address the consistency of this behavior in conversational settings. Therefore, based on the provided context, I cannot definitively answer whether an AI persona can be trusted to act like a real person in conversation."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1524,
+      "completion_tokens": 112,
+      "total_tokens": 1636
+    },
+    "contexts": [
+      {
+        "text": "The scale of this problem is substantial; the data quality firm Research Defender, for instance, estimates that 31% of raw survey responses are fraudulent (12), though not specifically because of AI. In 2024, 34.3% of respondents in a Prolific sample reported using AI to answer open-ended survey questions (13). Major vendors deploy batteries of questions   Significance   Surveys are a primary source of data across the sciences, from medicine to economics. I demonstrate that the assumption that logically coherent responses are from humans is now untenable. I show that autonomous AI agents, operating from a simple prompt, can evade current detection methods and produce high-quality survey responses that demonstrate reasoning and coherence expected of human responses. This capability fundamentally compromises the integrity of a critical tool for scientific inquiry, creating an urgent need for the scientific community to develop new standards for data validation and to reevaluate our reliance on unsupervised online data collection.   Author affiliations: aDepartment of Government, Dartmouth College, Hanover, NH 03755   Author contributions: S.J.W. designed research; performed research; contributed new reagents/analytic tools; analyzed data; and wrote the paper.   The author declares no competing interest.   This article is a PNAS Direct Submission. J.N.D. is a guest editor invited by the Editorial Board.   Copyright © 2025 the Author(s). Published by PNAS.",
+        "score": 0.49840987402694426,
+        "source": "129 - The potential existential threat of large language models to online survey research.pdf",
+        "page": 1
+      },
+      {
+        "text": "Furthermore, developers of AI systems often directly invite the comparison between humans and AI by benchmarking AI against metrics of human performance – claiming that AI performance on standardised tests is on a par with the average human test-taker, for instance (OpenAI, 2023d). However, impressions of human-likeness can also arise through a naturalistic and interactive exploration of the AI’s capabilities (Bubeck   98The Ethics of Advanced AI Assistants   et al., 2023).   Humans interacting with anthropomorphic AI may come to view it as an experiential being (Proudfoot, 2011), capable of feeling emotions, engaging in introspection and possessing self-awareness. While most generalist conversational AI agents are trained to disavow assertions of sentience and human-likeness (Glaese et al., 2022), occasional failure modes – expressing the desire to be ‘free’ or referring to alleged personal history, for example (Hintze, 2023; Roose, 2023) – can incite strong and tenacious beliefs of a systems’ human-likeness in its users. Ethically contentious use cases of conversational AI – like ‘companion chatbots’ of Replika fame – are predicated on encouraging users to attribute human states to AI.",
+        "score": 0.4941144967857496,
+        "source": "182 - The Ethics of Advanced AI Assistants.pdf",
+        "page": 104
+      },
+      {
+        "text": "Park et al. (2024) achieve high persona fidelity only with two-hour interviews; with less background information, per- sona mimicry drifts (Li et al., 2024; Abdulhai et al., 2025; Sandhan et al., 2026), and simulated pop- ulations match aggregate human opinions while showing far less variance (Bisbee et al., 2024) and “flattened” identity groups (Wang et al., 2025a).   From output alignment to behavioral coherence. Almost all of these evaluations ask the same ques- tion: do an agent’s outputs look like those of the humans it represents? We argue this is not enough.",
+        "score": 0.48730476618415103,
+        "source": "069 - Are LLM Agents Behaviorally Coherent Latent Profiles for Social Simulation.pdf",
+        "page": 1
+      },
+      {
+        "text": "RESEARCH ARTICLE POLITICAL SCIENCES OPEN ACCESS   The potential existential threat of large language models to online survey research Sean J. Westwooda,1 ID   Edited by James N. Druckman, University of Rochester, Rochester, NY; received July 9, 2025; accepted September 12, 2025 by Editorial Board Member Margaret Levi   The advancement of large language models poses a severe, potentially existential threat to online survey research, a fundamental tool for data collection across the sciences. This work demonstrates that the foundational assumption of survey research—that a coherent response is a human response—is no longer tenable. I designed and tested an autonomous synthetic respondent capable of producing survey data that possesses the coherence and plausibility of human responses. This agent successfully evades a comprehensive suite of data quality checks, including instruction-following tasks, logic puzzles, and “reverse shibboleth” questions designed to detect nonhuman actors, achieving a 99.8% pass rate on 6,000 trials of standard attention checks. The synthetic respondent generates internally consistent responses by maintaining a coherent demographic persona and a memory of its prior answers, producing plausible data on psychometric scales, vignette comprehension tasks, and complex socioeconomic trade-offs. Furthermore, its open-ended text responses are linguistically sophisticated and stylistically calibrated to the level of education of its assigned persona. Critically, the agent can be instructed to maliciously alter polling outcomes, demonstrating an overt vector for information warfare.",
+        "score": 0.48368988269410035,
+        "source": "129 - The potential existential threat of large language models to online survey research.pdf",
+        "page": 1
+      },
+      {
+        "text": "Research shows, for example, that people more readily believe information from sources they trust, such as family members and friends (American Press Institute, 2017; Anspach, 2017), and AI assistants can be designed to foster a similar sense of user trust. People tend to perceive autonomous AI systems as competent and trust in their abilities to perform certain tasks (McKee et al., 2021; see Chapter 12). As AI assistants become more personalised and ubiquitous, becoming virtual friends and even romantic partners (Chow, 2023; see Chapter 11), users may develop a high level of trust in them and take the information they provide at face value, even when it is false (Burtell and Woodside, 2023; see Chapters 9, 10 and 12).   Low literacy levels around how content generated by AI assistants is produced and distributed could also complicate user’s ability to critically evaluate information. People’s ability to discern truth from falsehood varies greatly depending on their level of digital literacy – their understanding and familiarity with how the internet and digital technology work (Sirlin et al., 2021). LLMs – the models currently powering the latest generation of virtual assistants – are known to produce factual inaccuracies and to ‘hallucinate’, making up semantically plausible but factually inaccurate statements (Ji et al., 2023; Lee et al., 2019).",
+        "score": 0.48076048641548885,
+        "source": "182 - The Ethics of Advanced AI Assistants.pdf",
+        "page": 167
+      }
+    ],
+    "sources": [
+      "129 - The potential existential threat of large language models to online survey research.pdf",
+      "182 - The Ethics of Advanced AI Assistants.pdf",
+      "069 - Are LLM Agents Behaviorally Coherent Latent Profiles for Social Simulation.pdf",
+      "129 - The potential existential threat of large language models to online survey research.pdf",
+      "182 - The Ethics of Advanced AI Assistants.pdf"
+    ]
+  },
+  "error": null
+}

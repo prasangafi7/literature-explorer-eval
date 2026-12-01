@@ -1,0 +1,70 @@
+{
+  "id": "D02",
+  "type": "paraphrased",
+  "question": "Is slow response time the main reason people find AI agents hard to use day to day?",
+  "requested_at": "2026-12-01T21:18:28.717949+00:00",
+  "status": 200,
+  "latency_s": 1.074,
+  "attempts": 1,
+  "response": {
+    "id": "chatcmpl-7b77ff05-5935-4e4d-9246-11d4ca360406",
+    "object": "chat.completion",
+    "created": 1796159908,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "No, slow response time is not the main reason people find AI agents hard to use day to day. According to the context, users reported a high tolerance for response delays as long as the agent produces helpful outputs. The primary usability challenge is the difficulty in formulating effective prompts, which introduces cognitive load and can offset potential time savings."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1669,
+      "completion_tokens": 67,
+      "total_tokens": 1736
+    },
+    "contexts": [
+      {
+        "text": "Users reported a high tolerance for response delays. As long as the agent produces helpful outputs, moderate la- tency is generally considered acceptable. Given that users often multitask during these intervals, this finding sug- gests the viability of further scaling test-time computation to improve output quality without significantly impacting perceived usability.   • Composite, contextually demanding tasks amplify Agentic ROI. Users consistently rated agents as more   valuable in domains involving multi-step workflows where the baseline human time T0 is high. These com- posite tasks often require sustained coordination, creating greater opportunities for agentic assistance. Importantly, T0 is not static; it varies significantly with context. For example, ordering a coffee typically has a low T0 in ev- eryday settings, but that same task becomes effectively intractable (i.e., unbounded T0) when the user is driving or otherwise unable to interact manually. In such scenar- ios, the agent’s ability to act autonomously transforms even simple tasks into high-leverage opportunities.   • Prompting remains a key usability challenge. Partici- pants noted that formulating effective prompts acts as a significant barrier to entry. Crafting instructions that yield reliable, high-quality outputs often requires trial and error, domain knowledge, or familiarity with the agent’s lim- itations. This prompting overhead introduces cognitive load that can offset potential time savings, highlighting the need for more intuitive interaction paradigms.   4.",
+        "score": 0.5084026879267992,
+        "source": "004 - The Real Barrier to LLM Agent Usability is Agentic ROI.pdf",
+        "page": 4
+      },
+      {
+        "text": "Listed agent products are illustrative and non-exhaustive.   gagement and the potential scale of agent adoption (Curry, 2025).   From this analysis, we observe an inverse relationship: do- mains with the highest user demand currently exhibit low Agentic ROI, exposing a critical usability gap. For instance, domains such as e-commerce, personal assistance, and office work represent some of the largest user bases globally, with hundreds of millions to billions of users in- teracting with digital tools daily (Wang, 2022). Yet, these domains show limited agent adoption mainly because for a non-technical user, a single swipe or click is often faster and less cognitively demanding than drafting a complex prompt.   This disparity suggests that the bottleneck to mass-market deployment is no longer raw reasoning capability, but the real-world cost-benefit tradeoff as experienced by users. Notably, this gap persists even as models achieve high performance on agentic benchmarks such as Android- World (Rawles et al., 2024) and GAIA (Mialon et al., 2023).   To better understand this disconnect, we analyze partici- pants’ explanations for their agent usability ratings. Several key patterns emerge:   • Agent latency is not a primary barrier to usability. Users reported a high tolerance for response delays. As long as the agent produces helpful outputs, moderate la- tency is generally considered acceptable.",
+        "score": 0.5034983637489207,
+        "source": "004 - The Real Barrier to LLM Agent Usability is Agentic ROI.pdf",
+        "page": 4
+      },
+      {
+        "text": "These insights are consistent with findings that LLMs can struggle to reliably simulate distinct person- alities and maintain behavior aligned with those personas over time (e.g., an agent claiming to be extroverted but behaving introverted [109]). In our study, users described a similar gap where “there’s clear coordination between them [the agents], but movements some-   times appeared more random” (P06). A key challenge is ensuring that agents maintain personality-consistent, context-appropriate decisions over time. LLM-driven agents can default to generic re- sponses, which participants noticed as a limitation.   Users also highlighted scalability concerns. Most users noticed delays when generating agents and advancing simulation compared to traditional tools (e.g., P08, P01). Experts tended to accept the wait (P06), but novices who were less familiar with the underlying com- plexity found it frustrating. The observed latency has implications for scalability, where larger teams and longer runs can become pro- hibitively slow and costly (e.g., our five-agent simulations on highly complex maps required, on average, 12 hours to complete), aligning with the realities of other simulation systems (e.g., multi-day runs to complete their simulation in [74]). Although LLM-based agents offer richer, more flexible behavior, they trade off speed relative to traditional, math-based agent models. Addressing this remains an open system challenge.",
+        "score": 0.4889473443392913,
+        "source": "076 - Simulating Teams with LLM Agents Interactive 2D Environments for Studying Human-AI Dynamics.pdf",
+        "page": 19
+      },
+      {
+        "text": "At the same time, and despite this overall trend, AI systems are also not easily accessible to many communities. Such direct inaccessibility occurs for a variety of reasons, including: purposeful non-release (situation type 1; Wiggers and Stringer, 2023), prohibitive paywalls (situation type 2; Rogers, 2023; Shankland, 2023), hardware and compute requirements or bandwidth (situation types 1 and 2; OpenAI, 2023), or language barriers (e.g. they only function well in English (situation type 2; Snyder, 2023), with more serious errors occurring in other languages (situation type 3; Deck, 2023). Similarly, there is some evidence of ‘actively bad’ artificial agents   152The Ethics of Advanced AI Assistants   gating access to resources and opportunities, affecting material well-being in ways that disproportionately penalise historically marginalised communities (Block, 2022; Bogen, 2019; Eubanks, 2017). Existing direct and indirect access disparities surrounding artificial agents with natural language interfaces could potentially continue – if novel capabilities are layered on top of this base without adequate mitigation (see Chapter 3).",
+        "score": 0.48798005732593863,
+        "source": "182 - The Ethics of Advanced AI Assistants.pdf",
+        "page": 158
+      },
+      {
+        "text": ".   • Self-Correction: As the probability of failure compounds in longer reasoning chains, agents must be able to detect, localize, and correct intermediate errors to avoid cascad- ing failures and improve reliability.   The ability to handle such multi-step, stateful tasks will be a defining feature of next-generation LLM agents and a central driver of their economic value. Currently, however, agent capabilities degrade drastically as the number of steps increases (Lu et al., 2024a).   4.1.3. AGENT INTERACTION TIME: SCALING PROACTIVE INTERACTION   Agent interaction time, denoted as TAgent, represents the total time a human user spends engaging with an agent to complete a task. Unlike agent latency, which refers to com- putational processing time, TAgent is a measure of human effort. This includes all phases of interaction: initial prompt formulation, intent clarification, iterative refinements (e.g., rephrasing, follow-up questions), and final result verifica- tion.   To reduce agent interaction time, systems must shift the burden of context acquisition from the user to the agent (Lu et al., 2024b). This requires a transition from reactive execu- tion to proactive interaction, where the agent actively infers goals, anticipates needs, and automatically completes the task. This shift is tightly coupled with scaling sleep-time compute, allowing the agent to reason and prepare before user interactions occur.",
+        "score": 0.47935242512575515,
+        "source": "004 - The Real Barrier to LLM Agent Usability is Agentic ROI.pdf",
+        "page": 7
+      }
+    ],
+    "sources": [
+      "004 - The Real Barrier to LLM Agent Usability is Agentic ROI.pdf",
+      "004 - The Real Barrier to LLM Agent Usability is Agentic ROI.pdf",
+      "076 - Simulating Teams with LLM Agents Interactive 2D Environments for Studying Human-AI Dynamics.pdf",
+      "182 - The Ethics of Advanced AI Assistants.pdf",
+      "004 - The Real Barrier to LLM Agent Usability is Agentic ROI.pdf"
+    ]
+  },
+  "error": null
+}

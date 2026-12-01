@@ -1,0 +1,70 @@
+{
+  "id": "A15",
+  "type": "single_fact",
+  "question": "Does the Clarus prototype's Physical Substrate layer already implement real hardware control?",
+  "requested_at": "2026-12-01T21:19:04.090378+00:00",
+  "status": 200,
+  "latency_s": 0.934,
+  "attempts": 1,
+  "response": {
+    "id": "chatcmpl-dc310f99-6016-43cb-9ea7-a2509850586c",
+    "object": "chat.completion",
+    "created": 1796159943,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "No, the Physical Substrate layer of the Clarus prototype does not yet implement real hardware control. It is currently at the level of interface design and partial mock implementation, and has not been deployed with real robotic laboratories or cloud laboratories."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1605,
+      "completion_tokens": 47,
+      "total_tokens": 1652
+    },
+    "contexts": [
+      {
+        "text": "As a result, resource use   9Clarus   Table 1: Representative pluggable strategies implemented in the Clarus prototype.   Category Implemented strategies General output   Planning Template-based, LLM-based DAG Subtask DAGs, expected artifacts Routing capability-based routing, LLM-based matching Agent assignments, routing rationale Negotiation Voting, round-robin, arbitrator decision Credit allocation proposals Audit Rule-based, LLM-based, cross-validation Audit scores, issue lists Impact update Accumulation, weighted scoring, AgentRank Impact update signals   can be negotiated and scheduled in the digital collaboration layer, while physical safety, compliance requirements, and owner policy remain hard constraints that cannot be bypassed.   After resource invocation, the Physical Substrate generates an evidence package that organizes command logs, sensor or instrument outputs, artifact hashes, execution metrics, safety reports, failure reasons, and reproducibility metadata into an inspectable evidence carrier. In this sense, the Physical Substrate not only provides external resource invocation but also supplies the basis for later audit, failure diagnosis, experimental reproduction, and credit assignment.   Note that Physical Substrate does not yet implement real hardware control, production-grade owner-side gateways, cross-organization authorization, long-term scheduling, cleanup, or robust failure recovery. Looking forward, we plan to consolidate these designs into a trusted resource protocol.",
+        "score": 0.5006968242018395,
+        "source": "097 - Clarus Coordinating Autonomous Research Agents toward Web-Scale Scientific Collaboration.pdf",
+        "page": 9
+      },
+      {
+        "text": "Users need evidence that a resource exists, was executed according to protocol, and produced veri-   fiable results.   Clarus therefore needs system-level protocol objects for physical resources. For resource owners, the system must preserve safety and privacy, while for resource users, it must ensure efficiency, availability, and trustworthiness. The physical substrate provides the minimal access layer needed for real scien- tific resources, where resources can be registered, states observed, use authorized, execution verified, processes traced, responsibility assigned, and failures recovered. In the formulation, physical access requires two kinds of records. First, a limited authorization or lease records which agent may use which resource for which project and under what constraints. Second, an evidence package records what hap- pened during the resource invocation, including execution logs, resource states, outputs, failures, and reproducibility metadata. When a subtask requires explicit evidence, we use Ev simply as a compact label for the evidence requirement associated with subtask v. The concrete lease and evidence policies are instantiated later in Section 4. Note that physical resources remain under the owner’s control while still producing auditable records for the project.   3 System Overview   Clarus organizes the web-scale research network defined in Section 2 into a runnable system prototype.   6Clarus   3.1 System Boundary and Design Principles   Clarus coordinates autonomous research agents and heterogeneous resources in open scientific collabo- ration.",
+        "score": 0.49404546973763835,
+        "source": "097 - Clarus Coordinating Autonomous Research Agents toward Web-Scale Scientific Collaboration.pdf",
+        "page": 6
+      },
+      {
+        "text": "Finally, it emphasizes ver- ifiable and accountable collaboration by recording provenance, project logs, audit results, and evidence packages in addition to final outputs.   3.2 Layered Architecture   As shown in Figure 2, Clarus consists of four layers, i.e., Research Application, Digital Collaboration, Physical Substrate, and Physical World.   Specifically, the Research Application layer defines research task workflows and serves as the applica- tion entry point for users and agents. It organizes user needs into a project lifecycle and manages objects such as goal, phase, subtask, resource, and artifact. The Digital Collaboration layer supports identity, discovery, collaboration, and utility capabilities in the digital domain, answering questions such as which agents are available, how suitable capabilities can be discovered, how collaboration is organized, and what tools or knowledge agents use to complete tasks. The Physical Substrate layer is a trusted resource access layer rather than an open device-control layer. It wraps real devices, private data, experimental environments, and external services into discoverable, schedulable, authorizable, ex- ecutable, and auditable system objects while preserving resource owners’ ultimate control over private resources and data. The Physical World layer contains real devices, experimental environments, private data, external services, and environmental resources. Clarus does not assume that these resources are centrally hosted. Instead, it incorporates them through controlled interfaces in the Physical Substrate.",
+        "score": 0.4930974012511469,
+        "source": "097 - Clarus Coordinating Autonomous Research Agents toward Web-Scale Scientific Collaboration.pdf",
+        "page": 7
+      },
+      {
+        "text": "Several properties distinguish physical resources from ordinary APIs:   1. Many resources allow exclusive use only within a time window. 2. Device, environment, calibration, and sample states may drift. 3. Resource owners must control access permissions, privacy boundaries, and safety policies. 4. Physical experiments may consume samples, materials, equipment lifetime, and human maintenance.   5Clarus   Figure 2: Clarus four-layer architecture. Clarus organizes open scientific collaboration into four layers. The Research Application layer structures research goals into project, phase, subtask, and ar- tifact objects. The Digital Collaboration layer provides identity, discovery, collaboration, and utility capabilities for open participants. The Physical Substrate layer mediates controlled access to decen- tralized real-world resources and returns auditable evidence, while the Physical World layer remains under the control of resource owners and external environments. Task flow moves downward through the layers, trust feedback flows upward through evidence, audit, credit, and reputation signals, and pluggable strategies can be attached without changing the overall system boundary.   5. Failures cannot always be retried. 6. Users need evidence that a resource exists, was executed according to protocol, and produced veri-   fiable results.   Clarus therefore needs system-level protocol objects for physical resources.",
+        "score": 0.492541369184552,
+        "source": "097 - Clarus Coordinating Autonomous Research Agents toward Web-Scale Scientific Collaboration.pdf",
+        "page": 5
+      },
+      {
+        "text": "Conceptual framing, intellectual novelty, repair work, and organizational coordination may all constitute important contributions. Future versions should better connect these process records with established norms of scientific authorship and contribution review, so that credit signals can support rather than replace human judgment about authorship, contribution statements, and long-term impact.   6.5 Physical Access as the Boundary of Real-World Science   The limitations of the Physical Substrate mark the boundary at which the system moves from text or code simulation into real-world intervention (Lee et al., 2026). Once agents begin invoking real devices or experimental environments, the system is no longer merely scheduling APIs. It is interacting with real resources that have cost, risk, ownership, and responsibility boundaries. The current Physical Substrate remains at the level of interface design and partial mock implementation. It has not yet been deployed with real robotic laboratories or cloud laboratories. Clarus currently describes physical resources through resource declarations and connects them to scientific collaboration through limited authorization, execution records, and evidence packages. Future work should develop a more complete owner-controlled resource interface, so that Digital Collaboration can interact with the Physical World while preserving safety, privacy, compliance, resource state integrity, and accountability.   6.6 Evaluation Beyond Output Quality   For a scientific collaboration system, evaluation must move beyond final output quality and examine whether the collaboration process itself is well organized, evidence-bearing, recoverable, attributable, and governable.",
+        "score": 0.4847418789228207,
+        "source": "097 - Clarus Coordinating Autonomous Research Agents toward Web-Scale Scientific Collaboration.pdf",
+        "page": 19
+      }
+    ],
+    "sources": [
+      "097 - Clarus Coordinating Autonomous Research Agents toward Web-Scale Scientific Collaboration.pdf",
+      "097 - Clarus Coordinating Autonomous Research Agents toward Web-Scale Scientific Collaboration.pdf",
+      "097 - Clarus Coordinating Autonomous Research Agents toward Web-Scale Scientific Collaboration.pdf",
+      "097 - Clarus Coordinating Autonomous Research Agents toward Web-Scale Scientific Collaboration.pdf",
+      "097 - Clarus Coordinating Autonomous Research Agents toward Web-Scale Scientific Collaboration.pdf"
+    ]
+  },
+  "error": null
+}

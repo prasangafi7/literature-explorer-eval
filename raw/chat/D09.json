@@ -1,0 +1,70 @@
+{
+  "id": "D09",
+  "type": "paraphrased",
+  "question": "Is there a no-code tool for running live group experiments that mix real people with LLM bots?",
+  "requested_at": "2026-12-01T21:19:19.322129+00:00",
+  "status": 200,
+  "latency_s": 0.867,
+  "attempts": 1,
+  "response": {
+    "id": "chatcmpl-c0e7bfc1-22b0-4848-85f0-4ef4d8ae5c64",
+    "object": "chat.completion",
+    "created": 1796159959,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Yes, Deliberate Lab is a no-code, open-source platform designed for real-time social experimentation that supports both human participants and large language model (LLM)-based agents. It allows for the mixing of real people with LLM bots in live group experiments."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1476,
+      "completion_tokens": 56,
+      "total_tokens": 1532
+    },
+    "contexts": [
+      {
+        "text": "While these platforms are foundational for multi-party human research, they require substantial programming expertise to configure. Furthermore, they were not designed with first-class support for LLM-based agents or facilitators — an emerging area of research that bridges human and computational social experimentation.   2.3 Simulating social dynamics with LLM agents   Parallel to platforms for human experiments, a growing line of research uses LLMs to create “in-silico” simulations of social environments, supported by generative modeling libraries such as Concordia [44] and EDSL [34]. A prominent example is the work of Park et al. [32], who developed a sandbox environment populated by generative agents exhibiting believable individual and social behaviors. Other studies have simulated social media discussions [33], generated task-oriented dialogues through dyadic role-play [24], explored how agent personalities influence debate outcomes [42], and demonstrated human-like behavior in economic games [21]. While these multi-agent simulations provide valuable testbeds for studying social dynamics, they remain detached from human behavior, motivating the need for complementary work on real human–AI interaction.   2.4 Frameworks for human-AI group interaction   Emerging systems enable humans to interact directly with groups of AI agents, bridging the gap between human-only experiments and fully autonomous simulations.",
+        "score": 0.5096704136291107,
+        "source": "081 - Deliberate Lab A Platform for Real-Time Human-AI Social Experiments.pdf",
+        "page": 3
+      },
+      {
+        "text": "This challenge is amplified in online settings, where attention and retention are harder to control. To address this, real-time monitoring tools were developed in collaboration with   6Deliberate Lab: A Platform for Real-Time Human–AI Social Experiments   Fig. 4. Facilitator view for a “lobby”-style experiment. (1) Experiment management toggle, including a search bar to find participants, a messaging feature to message participants, LLM API configuration settings, and a notification panel to address active assistance requests. (2) On the left, a cohort management panel showing all participant groups, with live participant monitoring and attention check features. (3) On the right, an experiment preview panel shows a selected participant’s live view; experimenters can view and submit input on the participant’s behalf if needed, and toggle debugging messages for LLMs (visible only to the experimenter).   experimenters conducting live studies and refined through their feedback. Status indicators flag when a participant is inactive or lagging behind, allowing experimenters to trigger attention checks. Presence detection displays whether each participant is connected, disconnected, or active, helping facilitators decide when to intervene, transfer, or remove users. If a participant remains unresponsive, they can be removed and replaced mid-session using the “boot” control, preventing dropouts from disrupting group progress.   Responding to participant needs.",
+        "score": 0.4968456614740937,
+        "source": "081 - Deliberate Lab A Platform for Real-Time Human-AI Social Experiments.pdf",
+        "page": 6
+      },
+      {
+        "text": "They often require bespoke engineering and platform development for customization [4], which can hinder rapid and reproducible experimentation, particularly for researchers without extensive technical resources. Furthermore, as interest grows in hybrid human-agent systems and algorithmically mediated group interaction [21, 33], there is a need for systems to consider digital or synthetic participants as well as traditional humans [32, 36, 44].   We introduce Deliberate Lab, a no-code, open-source platform for real-time social experimentation. Designed to support synchronous interaction, with large language models as first-class participants, Deliberate Lab lowers the technical barrier for interdisciplinary research while enabling reproducibility, extensibility, and flexible experimental design. The platform accommodates a wide range of configurations, from purely human deliberation to hybrid collectives involving LLM agents as participants, moderators, or simulated crowds.   During a 12-month public access period, researchers with diverse disciplinary backgrounds and varying levels of technical expertise used the platform to support a wide range of experiments and user studies. Psychologists conducted large-scale online elections, economists modeled negotiation dynamics with AI interventions, and HCI researchers extracted structured data on human–AI collaboration. Additional use cases included developing AI teachers and debate moderators, conducting remote product focus groups, and exploring real-time adjudication for data annotation. These applications are described in detail and supplemented with insights from user interviews.   The primary contributions of this paper are as follows:   (1) System design and architecture.",
+        "score": 0.4945153917665736,
+        "source": "081 - Deliberate Lab A Platform for Real-Time Human-AI Social Experiments.pdf",
+        "page": 2
+      },
+      {
+        "text": "However, the experimental infrastructure for such work remains underdeveloped: (1) few platforms support real-time, multi-party studies at scale; (2) most deployments require bespoke engineering, limiting replicability and accessibility, and (3) existing tools do not treat AI agents as first-class participants. We present Deliberate Lab, an open-source platform for large-scale, real-time behavioral experiments that supports both human participants and large language model (LLM)-based agents. We report on a 12- month public deployment of the platform (N=88 experimenters, N=9195 experiment participants), analyzing usage patterns and workflows. Case studies and usage scenarios are aggregated from platform users, complemented by in-depth interviews with select experimenters.",
+        "score": 0.4929332550463822,
+        "source": "081 - Deliberate Lab A Platform for Real-Time Human-AI Social Experiments.pdf",
+        "page": 1
+      },
+      {
+        "text": "Responding to participant needs. In chat-based stages, facilitators canmessage participants directly to resolve confusion or notify them of technical issues. Additional features were developed to support large-scale experiments, where a single experimenter cannot monitor every group in real time. Participants can trigger an alert, which sends a notification to the facilitator for timely assistance. A participant search function allows experimenters to quickly locate individuals by name, pseudonymous profile, or external ID (e.g., Prolific ID), enabling responsive support even when participants reach out through external channels.   Monitoring agents. Experimenters can monitor LLM agents via an agent debugging panel (Figure 13), which surfaces LLM call logs and allows agents to be paused mid-experiment. Agent settings like prompts and API selections can be adjusted in real time, which is useful for testing or debugging agent configurations and behaviors.   7Qian et al.   Post-experiment facilitation. Once cohorts or experiments reach capacity, facilitators can lock them to prevent new participants from joining. A .zip archive can be downloaded at any time, containing the experiment configuration, structured JSON logs, and CSV exports of stage data including chat transcripts, survey responses, and participant metadata.",
+        "score": 0.4925520119068226,
+        "source": "081 - Deliberate Lab A Platform for Real-Time Human-AI Social Experiments.pdf",
+        "page": 7
+      }
+    ],
+    "sources": [
+      "081 - Deliberate Lab A Platform for Real-Time Human-AI Social Experiments.pdf",
+      "081 - Deliberate Lab A Platform for Real-Time Human-AI Social Experiments.pdf",
+      "081 - Deliberate Lab A Platform for Real-Time Human-AI Social Experiments.pdf",
+      "081 - Deliberate Lab A Platform for Real-Time Human-AI Social Experiments.pdf",
+      "081 - Deliberate Lab A Platform for Real-Time Human-AI Social Experiments.pdf"
+    ]
+  },
+  "error": null
+}

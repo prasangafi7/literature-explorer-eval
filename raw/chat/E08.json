@@ -1,0 +1,70 @@
+{
+  "id": "E08",
+  "type": "unanswerable",
+  "question": "How do I create a pgvector index in PostgreSQL and choose between IVFFlat and HNSW for an embedding table?",
+  "requested_at": "2026-12-01T21:17:42.881244+00:00",
+  "status": 200,
+  "latency_s": 1.007,
+  "attempts": 1,
+  "response": {
+    "id": "chatcmpl-81311ce8-4630-4752-ba24-59ccad402d85",
+    "object": "chat.completion",
+    "created": 1796159862,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don't know."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1598,
+      "completion_tokens": 7,
+      "total_tokens": 1605
+    },
+    "contexts": [
+      {
+        "text": "The Fine-Tuned Model is uploaded with its tokenizer to the Hugging Face Hub, making it accessible and available as a URL with secured access through an authentication token.   Step 8 Using HyDE Query Transformation for the saved LLM   HyDE (Hypothetical Document Embedding) is used to enable zero-shot prompt-based instruction in an LLM, where it processes and identifies actual embedding through vec- tor similarity by eliminating the need for retrieval involves querying an input text to obtain the resultant document to build this, we need to install dependencies and embedding modules.   Step 9 Importing Fine–Tuned Gemma 7B model and the Domain Specific Dataset   From the dependencies of Llama index and llama-embed- dings from Hugging Face, where the token sizes, calling of the tokenizer name, and model name. Later, the domain- specific dataset (Deep Learning course) was loaded for fur- ther initialization.   Step 10 Initiating Vector Index and Passing the Query The code initializes a VectorStoreIndex with documents   to create a vector-based index for the semantic search. A query string is defined and passed to the query engine, obtained via the as query engine method. The query method processes the query entered which retrieves relevant infor- mation from the indexed documents. The result is stored as responses and to be displayed as bold text using Markdown.",
+        "score": 0.4071516033757158,
+        "source": "055 - Leveraging HyDE and RAG in Gemma LLM Framework for Enlightened Deep Learning Chatbots.pdf",
+        "page": 7
+      },
+      {
+        "text": "The result is stored as responses and to be displayed as bold text using Markdown. This setup enables efficient retrieval of contextually relevant information using the corresponding vector embeddings and natural language queries.   Step 11 Initiating Retriever using the index without the HyDE Query Transformation   Importing the essential querying components such as get_response_synthesizer (It is used to organize and refine the retrieved data), RetrieverQueryEngine (This integrates retrieval and response generation, enabling efficient seman- tic searches in a concise and contextually relevant) and Vec- torIndexRetriever (Helps to fetch most relevant results).   Table 2   Sample Instruction–Response pairs   Instruction Response   What is a Learning Machine? Machine learning uses algorithms to extract information from raw data and represent it in models that can infer patterns in unseen data   What is the importance of linear algebra in machine learning? Linear algebra provides the mathematical foundation for many machine learning algorithms. Concepts like vectors, matrices, and tensors are essential for repre- senting data, performing transformations, and optimizing models   What is Tensor? A tensor is a multi-dimensional array at the most fundamental level. It is a more general mathematical structure than a vector. Tensors also have a rank   What is a Sample of Data? A sample of data is a subset of the population of data that hopefully represents the accurate distribution of the data without introducing sampling bias   What is Machine Learning?",
+        "score": 0.40231277589555703,
+        "source": "055 - Leveraging HyDE and RAG in Gemma LLM Framework for Enlightened Deep Learning Chatbots.pdf",
+        "page": 7
+      },
+      {
+        "text": "X and Y.   3Published as a conference paper at ICLR 2026   3 REPRESENTATIONAL CAPACITY OF VECTOR EMBEDDINGS   In this section we formally define the minimum embedding dimension required to satisfy a given retrieval objective, and draw on classical sphere-packing results from high-dimensional geometry to establish a lower bound. We note that this will be an extreme lower bound, as practical models have to deal with other constraints such as learning through gradient descent and using LM tokenization.   Setup. Let v1, . . . , vn ∈ Rd be unit3 document vectors, and let queries be unit vectors u ∈ Rd. Fix γ > 0. A k-subset S ⊆ [n] is realized with margin γ if there exists a unit query uS such that   min i∈S   ⟨uS , vi⟩ ≥ max j /∈S   ⟨uS , vj⟩ + 2γ. (1)   Since ⟨u, vi⟩ ∈ [−1, 1] for unit vectors, any score gap is at most 2, hence equation 1 is feasible only for 0 < γ ≤ 1. Throughout, log denotes the natural logarithm. Theorem 1 (Dimension lower bound). Assume 1 ≤ k < n and that every k-subset S ⊆ [n] is realized with margin γ as in equation 1.",
+        "score": 0.4008446179782792,
+        "source": "027 - On the Theoretical Limitations of Embedding-Based Retrieval.pdf",
+        "page": 3
+      },
+      {
+        "text": "We empirically show that this holds true even if we directly optimize on the test set with free parameterized embeddings. We then create a realistic dataset called LIMIT that stress tests embedding models based on these theoretical results, and observe that even state-of-the-art models fail on this dataset despite the simple nature of the task. Our work shows the limits of embedding models under the existing single vector paradigm and calls for future research to develop new techniques that can resolve this fundamental limitation.   1 INTRODUCTION   Over the last two decades, information retrieval (IR) has moved from models dominated by sparse techniques (such as BM25 Robertson et al. (1995)) to those that use neural language models (LM) as their backbones (Lee et al., 2019; Craswell et al., 2020; Izacard et al., 2021; Wang et al., 2022). These neural models are predominantly used in a single vector capacity, where they output a single embedding representing the entire input (also known as dense retrieval). These embedding models are capable of generalizing to new retrieval datasets and have been tasked with solving increasingly complicated retrieval problems (Thakur et al., 2021; Enevoldsen et al., 2025; Lee et al., 2025).",
+        "score": 0.39871119341419436,
+        "source": "027 - On the Theoretical Limitations of Embedding-Based Retrieval.pdf",
+        "page": 1
+      },
+      {
+        "text": "Neo4j’s native vector index removed an earlier dependency on Qdrant and consolidated semantic retrieval and graph traversal into a single store; this is consistent with recent findings that hybrid graph+vector engines outperform either alone [21].   15parness: A Paper Harness for Automated Research A Preprint   KG retrieval _routes=[...]   Reader   Analyst   Connector   Contrarian   Synthesizer   Critic   similar   mechanism   cross-domain   opposite   counter-int.   filter   result aggregator   fan-out via _routes; parallel execution; deduplicated convergence   Figure 12: Six cognitive-role agents used in PARNESS ideation. The KG retrieval step (left) emits a _routes fan-out so the runner schedules each role in parallel; each role’s prompt is engineered for one orthogonal cognitive demand and is wired to a different scenario- typed retrieval slice (right of each role). The aggregator deduplicates and ranks the seeds before passing them to a downstream gate.",
+        "score": 0.3951463268516384,
+        "source": "109 - PARNESS A Paper Harness for End-to-End Automated Scientific Research with Dynamic Workflows, Full-Text Indexing, and Cro.pdf",
+        "page": 15
+      }
+    ],
+    "sources": [
+      "055 - Leveraging HyDE and RAG in Gemma LLM Framework for Enlightened Deep Learning Chatbots.pdf",
+      "055 - Leveraging HyDE and RAG in Gemma LLM Framework for Enlightened Deep Learning Chatbots.pdf",
+      "027 - On the Theoretical Limitations of Embedding-Based Retrieval.pdf",
+      "027 - On the Theoretical Limitations of Embedding-Based Retrieval.pdf",
+      "109 - PARNESS A Paper Harness for End-to-End Automated Scientific Research with Dynamic Workflows, Full-Text Indexing, and Cro.pdf"
+    ]
+  },
+  "error": null
+}

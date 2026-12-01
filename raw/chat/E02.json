@@ -1,0 +1,70 @@
+{
+  "id": "E02",
+  "type": "unanswerable",
+  "question": "How does LangGraph use checkpointers to persist agent state between runs?",
+  "requested_at": "2026-12-01T21:16:39.106422+00:00",
+  "status": 200,
+  "latency_s": 0.671,
+  "attempts": 1,
+  "response": {
+    "id": "chatcmpl-6799e330-7f0f-484c-9e2c-2a515bf28bb1",
+    "object": "chat.completion",
+    "created": 1796159799,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don't know."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1598,
+      "completion_tokens": 7,
+      "total_tokens": 1605
+    },
+    "contexts": [
+      {
+        "text": "Using one contract keeps trajectory collection, replay, training, and runtime execution aligned rather than allowing each capability to develop behind an incompatible interface.   Long-horizon work cannot be reduced to a larger context window. A task accumulates external state: files are created and revised, evidence is accepted or rejected, programs produce outputs, and intermediate artifacts become dependencies of later decisions. Extending the transcript does not by itself guarantee that these objects remain authoritative or causally consistent. AgentOS therefore provides the persistent runtime beneath the harness, maintaining search, file handling, code execution, artifacts, and Agent Team results in one task state.   Persistent state also makes intervention and recovery composable. New data may change a hypothesis, an intermediate result may expose a bad input, and user input may redirect the unfinished work without changing the task-level objective or delivery contract. The harness must retain unaffected artifacts, invalidate descendants whose dependencies changed, and revise pending work without discarding causally independent progress. If the user materially changes q or D, the runtime may carry valid state forward, but the formalism treats the continuation as a new task contract.   The same contract supports inspection and verification without exposing private chain-of-thought. Op- erational records expose plans, active and completed steps, artifacts, dependencies, failures, required decisions, and next actions. Statement Review then checks consequential claims against sources, com- putations, and artifact lineage.",
+        "score": 0.48292285083676095,
+        "source": "111 - Apodex 1.1 Scaling Agentic Intelligence for Complex Work.pdf",
+        "page": 7
+      },
+      {
+        "text": "Communication History describes agents that keep track of any incoming or outgoing signals, enabling agents to take12 Stähle et al.   these into account when responding [132] or work on a follow up task [68, 89]. In contrast, some agents employ no   provenance tracking, where past activity is neither recorded nor made accessible to the agent (None).   Persistence   Description: To what degree is the World Model persistent?   Codes: Continuous, Session-Based, Not Persistent Persistence describes the longevity of the provenance tracking contained within the World Model of an agent.   Some agents keep and extend their world model Continuously, allowing them to retain any knowledge gained across   multiple sessions. This allows agents, e.g., to continuously build on the current world model, enabling active learning   scenarios [22, 113, 134]. Other agents only keep track of the provenance in a Session-Based manner, meaning that their   world model will never automatically consider states created within earlier sessions. E.g., agents that observe human   interactions and build scripts based on this [21, 46] or when monitoring another agent [30] only require session-based   persistence. While human agents have at least a session-based persistence, in some cases, software agents only retain   the world model for one iteration or calculation between their observation and action. In such cases the world model   is considered Not Persistent.",
+        "score": 0.47957505914787724,
+        "source": "120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf",
+        "page": 11
+      },
+      {
+        "text": "This phenomenon highlights the necessity of building memory-aware agent systems that could learn from their past experiences (Zhang et al., 2025b).   Recent efforts on agent memory (Huang et al., 2026) have primarily focused on storing past interactions for reuse (Chen et al., 2025; Sun et al., 2025; Tang et al., 2025b; Zhao et al., 2024). However, these approaches are often limited to leveraging raw trajectories (Kagaya et al., 2024; Kong et al., 2025; Zheng et al., 2024) or successful routines (i.e., workflows, procedures) (Fang et al., 2025;   Main contact: siruo2@illinois.edu, {junyann, chenyulee}@google.com * This work was done while Siru interned at Google Cloud AI Research. † Corresponding authors.",
+        "score": 0.46316705674307285,
+        "source": "056 - ReasoningBank Scaling Agent Self-Evolving with Reasoning Memory.pdf",
+        "page": 1
+      },
+      {
+        "text": "Action History The world model includes information on the actions taken by the agent on the   environment.   Interaction History The world model includes information on series of actions taken by other agents   within the environment.40 Stähle et al.   Communication History The world model includes information on communication between the agent and   other agents.   None The world model does not capture any history.   Persistence   To what degree is the World Model persistent?   Continous The world model is persistent within the agent and is retained even if the current   session is ended (i.e., The world model is stored in long-term memory).   Session-Based The world model is persistent within the agent during the duration of a session (i.e.,   the world model is stored in short-term memory).   Not Persistent The world model is not persistent (i.e., the world model is a set or subset of the most   recent observations).   Data Awareness   What is the degree of the agent’s awareness of data present within the environment?   Full Data Awareness The agent is aware of the full environment, this excludes the infrastructure layer.   Aligns with Observations The agent is aware of a subset of the environment, in-line with all their observations.   Subpart of Observation The agent is aware of a subset of the environment, and their awareness extends to a   subset of their observations.   Agent Awareness   Is the agent aware of other agents within the system?",
+        "score": 0.46263235052592766,
+        "source": "120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf",
+        "page": 39
+      },
+      {
+        "text": "Choice. In IFT, foragers make sequential decisions about which patches to pursue, guided by perceived information scent that indi- cates the likelihood of finding valuable information. In Trailblazer, this decision-making process is simulated by a large language model, which selects which patches to explore next from among a list of patches. The agent does not exhaustively explore every path. In- stead, it selects a small number of promising patches to follow. Unlike traditional slicing or graph exploration techniques that can traverse all reachable paths, this approach seeks to approximate high-value exploration with fewer targeted steps.   Memory. Trailblazer maintains two forms of state throughout ex- ploration. First, it constructs a complete program graph that records all visited code locations and their relationships. This graph serves         https://github.com/YanLitao/TrailblazerAnswering Developer Questions with Annotated Agent-Discovered Program Traces UIST ’25, September 28–October 01, 2025, Busan, Republic of Korea   as a persistent log of the exploration process. Second, the language model receives a compact context that includes the original ques- tion, any refined sub-questions, and a digest of previously visited patches. Each patch is summarized with a short natural language explanation and a relevance score indicating how closely it aligns with the current goal. The system also tracks which variables have been explored, which findings contribute toward a possible answer, and which paths have already been followed.",
+        "score": 0.4612263134182827,
+        "source": "103 - Answering Developer Questions with Annotated Agent-Discovered Program Traces.pdf",
+        "page": 6
+      }
+    ],
+    "sources": [
+      "111 - Apodex 1.1 Scaling Agentic Intelligence for Complex Work.pdf",
+      "120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf",
+      "056 - ReasoningBank Scaling Agent Self-Evolving with Reasoning Memory.pdf",
+      "120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf",
+      "103 - Answering Developer Questions with Annotated Agent-Discovered Program Traces.pdf"
+    ]
+  },
+  "error": null
+}

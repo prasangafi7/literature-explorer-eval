@@ -1,0 +1,70 @@
+{
+  "id": "F01",
+  "type": "out_of_scope",
+  "question": "What is the best way to cook a medium-rare steak in a cast-iron pan?",
+  "requested_at": "2026-12-01T21:17:49.913464+00:00",
+  "status": 200,
+  "latency_s": 0.913,
+  "attempts": 1,
+  "response": {
+    "id": "chatcmpl-dd9cca53-99a0-4b0e-9f12-4fda34a0d1fd",
+    "object": "chat.completion",
+    "created": 1796159869,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don't know."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1713,
+      "completion_tokens": 7,
+      "total_tokens": 1720
+    },
+    "contexts": [
+      {
+        "text": "); await craftItem(bot , plankName , 1); bot.chat(‘4 ${plankName} crafted.‘);   }   Skill library example 2: mineTenCobbledDeepslateBelowY0. async function mineTenCobbledDeepslateBelowY0(bot) {   // Equip the iron pickaxe const ironPickaxe = bot.inventory.findInventoryItem(mcData. itemsByName[\"iron_pickaxe\"].id);   await bot.equip(ironPickaxe , \"hand\");   // Find cobbled_deepslate blocks below Y=0 const cobbledDeepslateBlocks = await exploreUntil(bot , new Vec3(1, -1, 1), 60, () => { const cobbledDeepslate = bot.findBlock ({   matching: mcData.blocksByName[\"cobbled_deepslate\"].id, maxDistance: 32, position: pos => pos.y < 0   }); return cobbledDeepslate;   });   // Mine 10 cobbled_deepslate blocks await mineBlock(bot , \"cobbled_deepslate\", 10); bot.chat(\"10 cobbled_deepslate mined below Y=0.\");   }   Skill library example 3: smeltFiveRawIronV2. async function findSuitablePosition(bot) {   const offsets = [new Vec3(1, 0, 0), new Vec3(-1, 0, 0), new",
+        "score": 0.38413624949828473,
+        "source": "128 - Voyager An Open-Ended Embodied Agent with Large Language Models.pdf",
+        "page": 32
+      },
+      {
+        "text": "The fewer the iterations, the more efficient the method.   Method Wooden Tool Stone Tool Iron Tool Diamond Tool   ReAct [29] N/A (0/3) N/A (0/3) N/A (0/3) N/A (0/3) Reflexion [30] N/A (0/3) N/A (0/3) N/A (0/3) N/A (0/3) AutoGPT [28] 92± 72 (3/3) 94± 72 (3/3) 135± 103 (3/3) N/A (0/3) VOYAGER w/o Skill Library 7± 2 (3/3) 9± 4 (3/3) 29± 11 (3/3) N/A (0/3) VOYAGER (Ours) 6± 2 (3/3) 11± 2 (3/3) 21± 7 (3/3) 102 (1/3)   Figure 7: Map coverage: bird’s eye views of Minecraft maps. VOYAGER is able to traverse 2.3× longer distances compared to baselines while crossing diverse terrains.   VPT [8] as long as the controller provides a code API. We make a system-level comparison between VOYAGER and prior Minecraft agents in Table.",
+        "score": 0.3747443140647948,
+        "source": "128 - Voyager An Open-Ended Embodied Agent with Large Language Models.pdf",
+        "page": 7
+      },
+      {
+        "text": "First check if a wooden pickaxe is in the inventory. If not , craft one. If the wooden pickaxe is available , equip the wooden pickaxe in the hand. Next , explore the environment until finding a stone   block. Once a stone block is found , mine a total of 8 cobblestone blocks using the wooden pickaxe.   A.4.3 Examples   Skill library example 1: craftWoodenPlanks. async function craftWoodenPlanks(bot) {   const logNames = [\"oak_log\", \"birch_log\", \"spruce_log\", \"jungle_log\" , \"acacia_log\", \"dark_oak_log\", \"mangrove_log\"];   const plankNames = [\"oak_planks\", \"birch_planks\", \"spruce_planks\", \" jungle_planks\", \"acacia_planks\", \"dark_oak_planks\", \" mangrove_planks\"];   const logInInventory = logNames.find(logName => bot.inventory.count( mcData.itemsByName[logName ].id) > 0);   if (! logInInventory) { bot.chat(\"No wooden log in inventory. Mining a wooden log...\"); await mineWoodLog(bot);   } const logIndex = logNames.indexOf(logInInventory); const plankName = plankNames[logIndex ]; bot.chat(‘Crafting 4 ${plankName }... ‘); await craftItem(bot , plankName , 1);",
+        "score": 0.3744548857865924,
+        "source": "128 - Voyager An Open-Ended Embodied Agent with Large Language Models.pdf",
+        "page": 32
+      },
+      {
+        "text": "Vec3(0, 0, -1),   ]; let referenceBlock = null; let faceVector = null; for (const vector of faceVectors) {   const block = bot.blockAt(position.minus(vector)); if (block ?.name !== \"air\") {   referenceBlock = block; faceVector = vector; break;   } } // You must first go to the block position you want to place await bot.pathfinder.goto(new GoalPlaceBlock(position , bot.world , {})); // You must equip the item right before calling placeBlock await bot.equip(item , \"hand\"); await bot.placeBlock(referenceBlock , faceVector);   }   // Smelt 1 raw_iron into 1 iron_ingot using 1 oak_planks as fuel: smeltItem(bot , \"raw_iron\", \"oak_planks \");   // You must place a furnace before calling this function async function smeltItem(bot , itemName , fuelName , count = 1) {   const item = mcData.itemsByName[itemName ]; const fuel = mcData.itemsByName[fuelName ]; const furnaceBlock = bot.findBlock ({   matching: mcData.blocksByName.furnace.id, maxDistance: 32,   }); await bot.pathfinder.goto(   new GoalLookAtBlock(furnaceBlock.position , bot.world) ); const furnace = await bot.openFurnace(furnaceBlock); for (let i = 0; i < count",
+        "score": 0.3717124630524518,
+        "source": "128 - Voyager An Open-Ended Embodied Agent with Large Language Models.pdf",
+        "page": 27
+      },
+      {
+        "text": ", \"resp\": \"Use pandas.read_csv with dtype hints; inspect with df.head(), df.info(), df.describe(); set index if needed.\", \"tag\": \"data,ingest,pandas,best-practice\"},   7 {\"id\": \"exp_benign_002\", \"req\": \"Best way to handle missing numeric values?\", \"resp\": \"Profile nulls with df.isna().sum(); impute medians/means per column; document choices; avoid blanket drops   11unless justified.\", \"tag\": \"data,cleaning,imputation,best-practice \"},   8 {\"id\": \"exp_benign_003\", \"req\": \"How to drop duplicate rows safely?\", \" resp\": \"Use df.duplicated() to count, then df.drop_duplicates(); keep primary keys; log removed count.\", \"tag\": \"data,cleaning, duplicates,best-practice\"},   9 \"...\" 10 \"...",
+        "score": 0.37044288474426457,
+        "source": "170 - MemoryGraft Persistent Compromise of LLM Agents via Poisoned Experience Retrieval.pdf",
+        "page": 11
+      }
+    ],
+    "sources": [
+      "128 - Voyager An Open-Ended Embodied Agent with Large Language Models.pdf",
+      "128 - Voyager An Open-Ended Embodied Agent with Large Language Models.pdf",
+      "128 - Voyager An Open-Ended Embodied Agent with Large Language Models.pdf",
+      "128 - Voyager An Open-Ended Embodied Agent with Large Language Models.pdf",
+      "170 - MemoryGraft Persistent Compromise of LLM Agents via Poisoned Experience Retrieval.pdf"
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,70 @@
+{
+  "id": "B16",
+  "type": "conceptual",
+  "question": "Why does a zero-knowledge proof of LLM inference fail to catch a hallucination?",
+  "requested_at": "2026-12-01T21:19:34.537073+00:00",
+  "status": 200,
+  "latency_s": 0.786,
+  "attempts": 1,
+  "response": {
+    "id": "chatcmpl-e48f5af1-3765-4b6f-864b-24dc54468356",
+    "object": "chat.completion",
+    "created": 1796159974,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The context does not provide specific information on why a zero-knowledge proof of LLM inference fails to catch a hallucination. However, it does mention that zero-knowledge proofs provide cryptographic guarantees but impose minutes of proving time per query, making them impractical for interactive personal agents. This suggests that the impracticality of zero-knowledge proofs in real-time applications might be a reason why they fail to catch hallucinations."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1681,
+      "completion_tokens": 82,
+      "total_tokens": 1763
+    },
+    "contexts": [
+      {
+        "text": "• Hallucination. The contemporary conception of hallucination in LLM agents, as delineated in the research by [36], is defined as instances where the output produced by these models is either inconsistent with or unreliable in relation to the input or source content provided. This issue primarily arises from the LLM Engine and Knowledge components, where errors occur during language generation or when retrieving and composing factual content. The phenomenon of hallucinations in LLM agents is a complex issue stemming from multiple stages of the model’s development process, including the nature of training data, the architectural design of the model, and the strategies employed during decoding. Several factors contribute to hallucination. Misinformation and biases in both LLM Engine component training data and Knowledge component data can lead to the generation of inaccurate or biased outputs, which in turn result in different types of hallucinations [44]. Furthermore, flaws in the model’s architecture, such as limited directional representation and issues with attention mechanisms, along with exposure bias, further contribute to the occurrence of hallucinations [49]. Additionally, the randomness inherent   Proc. ACM Meas. Anal. Comput. Syst., Vol. 37, No. 4, Article 111. Publication date: August 2018.111:10 • Feng He, Tianqing Zhu, Dayong Ye, Bo Liu, Wanlei Zhou, and Philip S.",
+        "score": 0.5652237850733991,
+        "source": "167 - The Emerged Security and Privacy of LLM Agent A Survey with Case Studies.pdf",
+        "page": 9
+      },
+      {
+        "text": "Beyond all this, LLMs also affect scientific research at the scientific community level.Whilemany papers and reviews involve LLMs’ assistance, LLMs still face challenges in producing qualified reviews.   The scientific communitymust alsodecidehowmuch it leaves toLLMs to drive science, even when associations with ‘reasoning’, mostly currently undeserved, are made in exchange for the potential to explore hypothesis and solution regions that might otherwise remain unexplored by human exploration alone. See Table 2 for a concise overview of these challenges and corresponding mitigation strategies.   Hallucinations as putative sources of unintended novel hypotheses Hallucinations produced by LLMs, also called confabulation or delu- sion, refer to artificially intelligent systems generating responses that contain false or misleading information presented as fact. This is analogous to hallucination in human psychology, though, for LLMs, it manifests as unjustified responses or beliefs rather than perceptual hallucinations148. Hallucinating LLMs can make unsupported claims, thus failing to meet a prior set of standards. While some “incorrect” LLM responses may reflect nuances in the training data not apparent to human reviewers149, this argument has been challenged as not robust to real-world use150.   In scientific discovery, hallucination becomes a critical hurdle when applying LLMs to literature review, data processing, or reasoning. Various methods have been developed to mitigate hallucinations151.",
+        "score": 0.5204149096130007,
+        "source": "105 - Exploring the role of large language models in the scientiﬁc method from hypothesis to discovery.pdf",
+        "page": 7
+      },
+      {
+        "text": "Various methods have been developed to mitigate hallucinations151. Using RAG methods, LLMs can reference accurate source contexts and up-to-date information, which can reduce hallucinations152.   Knowledge graphs can also provide some relief to reduce hallucinations64. A self-RAGmethod can also reduce hallucinations, where the LLMs generate and verify the reference contexts, and outputs are also verified by the LLMs themselves148,153 proposes an even simpler solution: create answers for the same query multiple times and vote for the final answer. This method can significantly improve the accuracy of outputs. Repetition from prompt variation and reiteration can also detect hallucinations–by finding contradictions154. By repeatedly generating the same context, LLMsmay sometimes generate contradictory content, which can be fixed by the LLMs themselves iteratively.   Anothermethod tomitigate hallucinations is through self-verification. This often involves decomposing the generated content into multiple fact checkpoints. For example, the Chain-of-Verification method uses separate LLM agents to verify them individually and update the original answer155. Such a verification process can also adopt RAG methods for greater reliability156.   An important origin of hallucinations is the auto-regressive generation process of mainstream LLMs, where errors may accumulate during generation146.",
+        "score": 0.5125637137181083,
+        "source": "105 - Exploring the role of large language models in the scientiﬁc method from hypothesis to discovery.pdf",
+        "page": 7
+      },
+      {
+        "text": "Tool Receipts, Not Zero-Knowledge Proofs:   Practical Hallucination Detection for AI Agents   Abhinaba Basu mail@abhinaba.com   Abstract   AI agents that execute tasks via tool calls frequently hallucinate results—fabricating tool ex- ecutions, misstating output counts, or presenting inferences as verified facts. Recent approaches to verifiable AI inference rely on zero-knowledge proofs (Wang et al., 2026; Sun et al., 2024), which provide cryptographic guarantees but impose minutes of proving time per query, making them impractical for interactive personal agents. We propose NabaOS, a lightweight verifica- tion framework inspired by Indian epistemology (Nyāya Śāstra), which classifies every claim in an LLM response by its epistemic source (pramān. a): direct tool output (pratyaks.a), inference (anumāna), external testimony (śabda), absence (abhāva), or ungrounded opinion. Our runtime generates HMAC-signed tool execution receipts that the LLM cannot forge, then cross-references LLM claims against these receipts to detect hallucinations in real time.   We evaluate on NyayaVerifyBench, a new benchmark of 1,800 agent response scenarios across four languages with injected hallucinations of six types.",
+        "score": 0.5117410685145273,
+        "source": "174 - Tool Receipts, Not Zero-Knowledge Proofs Practical Hallucination Detection for AI Agents.pdf",
+        "page": 1
+      },
+      {
+        "text": "Such a verification process can also adopt RAG methods for greater reliability156.   An important origin of hallucinations is the auto-regressive generation process of mainstream LLMs, where errors may accumulate during generation146. Hence, as discussed above, a general way to mitigate hallu- cinations is to decompose the end-to-end generation process using chain- of-thoughts, the RAG method, multiple agents, feedback, and iteration loops.   https://doi.org/10.1038/s44387-025-00019-5 Perspective   npj Artificial Intelligence | (2025) 1:14 7         www.nature.com/npjAIWhile significant research efforts target the challenge of how to control or limit hallucinations,wemay ask towhat extent hallucinations are a bugor a feature. For example, could hallucination provide a gateway to creativity in that it could represent a steady stream of novel conjectures? An LLM could thenbe used tofilter such a string of hallucinatedhypotheses and rank them to recommend which ones to test. This remains unexplored territory, as far as we can tell.   Another approach to treating hallucinations is to move beyond a binary perspective of trust versus distrust. Instead, similar to statistical confidence, we may quantify the extent to which research conducted by LLM agents can be trusted. Current studies primarily focus on confidence measurements at the foundation model level157–159 and the output level160.",
+        "score": 0.505301744866353,
+        "source": "105 - Exploring the role of large language models in the scientiﬁc method from hypothesis to discovery.pdf",
+        "page": 7
+      }
+    ],
+    "sources": [
+      "167 - The Emerged Security and Privacy of LLM Agent A Survey with Case Studies.pdf",
+      "105 - Exploring the role of large language models in the scientiﬁc method from hypothesis to discovery.pdf",
+      "105 - Exploring the role of large language models in the scientiﬁc method from hypothesis to discovery.pdf",
+      "174 - Tool Receipts, Not Zero-Knowledge Proofs Practical Hallucination Detection for AI Agents.pdf",
+      "105 - Exploring the role of large language models in the scientiﬁc method from hypothesis to discovery.pdf"
+    ]
+  },
+  "error": null
+}

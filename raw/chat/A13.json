@@ -1,0 +1,70 @@
+{
+  "id": "A13",
+  "type": "single_fact",
+  "question": "What platform is the Deliberate Lab backend built on?",
+  "requested_at": "2026-12-01T21:19:00.499018+00:00",
+  "status": 200,
+  "latency_s": 0.946,
+  "attempts": 1,
+  "response": {
+    "id": "chatcmpl-c01b9a4b-cb1e-44c6-9074-aa76e64d8a3e",
+    "object": "chat.completion",
+    "created": 1796159940,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The Deliberate Lab backend was built with the Google Firebase platform."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1531,
+      "completion_tokens": 15,
+      "total_tokens": 1546
+    },
+    "contexts": [
+      {
+        "text": "Fig. 5. Simplified architecture of the Deliberate Lab platform stack. (1) Experiments are configured and submitted to a backend endpoint, (2) then stored in the primary Firestore database (Figure 17) for frontend access. (3) Participant inputs are sent to the backend and logged in the primary Firestore database. (4) Presence signals are written to the secondary Realtime database to track active users.   4.1.1 Frontend. The UI is built using the Lit Element library [2]. This includes larger views such as the experiment editor and experimenter dashboard, as well as stage-specific components; each stage typically has an “editor” component for the experiment-building user journey and a “view” component for the participant-navigation user journey.   MobX handles state management across both experimenter and participant flows [3]. The system includes an service for authentication, backend-connected services for logged-in experimenters to configure and manage experiments, and a set of participant-facing services for reading the current experiment, public cohort data (including pseudonymous profiles), and private participant state. A separate “participant answer service” caches client-side inputs locally until they are explicitly submitted to the backend via manual click events.   8Deliberate Lab: A Platform for Real-Time Human–AI Social Experiments   4.1.2 Backend. The backend was built with Google Firebase platform [1] and includes two databases and a set of Cloud Functions endpoints",
+        "score": 0.7559364601614403,
+        "source": "081 - Deliberate Lab A Platform for Real-Time Human-AI Social Experiments.pdf",
+        "page": 8
+      },
+      {
+        "text": "As collective reasoning becomes increasingly digital, and as AI agents begin to shape these processes more directly, research infrastructure must adapt to the methodological demands of hybrid settings. Deliberate Lab aims to make human–AI collective experimentation more accessible, interdisciplinary, and reproducible, offering a standard tool for understanding how groups reason, deliberate, and decide in an algorithmic age. As AI systems become routine participants in communication and decision-making, platforms like Deliberate Lab can help the IUI community test, iterate on, and evaluate them under conditions that better reflect real-world complexity.   18Deliberate Lab: A Platform for Real-Time Human–AI Social Experiments   ACKNOWLEDGMENTS   We’d like to thank James Wexler, Michael Xieyang Liu, Fernanda Viegas, Rasmi Elasmar, Ian Baker, Thibaut De Saivre, the People and AI Research team, our interview participants, and the Deliberate Lab community. Thank you for your feedback and contributions.   REFERENCES [1] [n. d.]. Firestore – Firebase Documentation. https://firebase.google.com/docs/firestore. Last updated 2025-10-01; accessed 2025-10-07. [2] [n. d.]. Lit — Simple. Fast. Web Components. https://lit.dev/. Accessed: 2025-10-07. [3] [n. d.].",
+        "score": 0.6160414662501418,
+        "source": "081 - Deliberate Lab A Platform for Real-Time Human-AI Social Experiments.pdf",
+        "page": 18
+      },
+      {
+        "text": "Deliberate Lab: A Platform for Real-Time Human–AI Social Experiments   CRYSTAL QIAN∗, Google DeepMind, USA   VIVIAN TSAI∗, Google DeepMind, USA   MICHAEL BEHR, Google, USA   NADA HUSSEIN, Google DeepMind, USA   LÉO LAUGIER, EPFL, Switzerland   NITHUM THAIN, Google DeepMind, Canada   LUCAS DIXON, Google DeepMind, France   No-code experiment builder Intuitive UI for designing multi-stage experiments   Flexible cohort management Monitor and intervene as needed   Live, multi-party interactions Human and LLM participants   Fig. 1. Deliberate Lab system overview. Experimenters can (1) create, (2) facilitate, and intervene in real-time online experiments with human and LLM-based participants. (3) shows a live conversation interface involving human participants and an LLM mediator.   Social and behavioral scientists increasingly aim to study how humans interact, collaborate, and make decisions alongside artificial intelligence. However, the experimental infrastructure for such work remains underdeveloped: (1) few platforms support real-time, multi-party studies at scale; (2) most deployments require bespoke engineering, limiting replicability and accessibility, and (3) existing tools do not treat AI agents as first-class participants.",
+        "score": 0.6150429045282918,
+        "source": "081 - Deliberate Lab A Platform for Real-Time Human-AI Social Experiments.pdf",
+        "page": 1
+      },
+      {
+        "text": "Deliberate Lab was built to fill this gap. The platform enables synchronous, multi-party studies at scale, lets researchers configure LLM agents as participants or mediators, and offers these features through a no-code interface. The goals of these design priorities are threefold: (i) to enable synchronous, multi-user experimentation; (ii) to allow non-technical users to build complex, reproducible studies; and (iii) to support the integration of AI agents as first-class participants.   Over the course of a 12-month public deployment, Deliberate Lab has supported a wide range of experimental designs. Researchers have used the platform to stage one-on-one agent coaching, human-only deliberation tasks, and hybrid human–AI collectives, often without the need for bespoke engineering. In interviews and observational studies, experimenters emphasized that the platform enabled new kinds of complex, synchronous experiments that would have been difficult or infeasible with conventional tooling. Quantitative usage patterns (N = 88 experimenters across domains) and in-depth case studies demonstrate that experimenters are applying Deliberate Lab across domains, including contexts not originally anticipated.   Deliberate Lab contributes a step toward a more robust repertoire for studying digitally mediated social behavior. As collective reasoning becomes increasingly digital, and as AI agents begin to shape these processes more directly, research infrastructure must adapt to the methodological demands of hybrid settings.",
+        "score": 0.6003312675242714,
+        "source": "081 - Deliberate Lab A Platform for Real-Time Human-AI Social Experiments.pdf",
+        "page": 18
+      },
+      {
+        "text": "However, the experimental infrastructure for such work remains underdeveloped: (1) few platforms support real-time, multi-party studies at scale; (2) most deployments require bespoke engineering, limiting replicability and accessibility, and (3) existing tools do not treat AI agents as first-class participants. We present Deliberate Lab, an open-source platform for large-scale, real-time behavioral experiments that supports both human participants and large language model (LLM)-based agents. We report on a 12- month public deployment of the platform (N=88 experimenters, N=9195 experiment participants), analyzing usage patterns and workflows. Case studies and usage scenarios are aggregated from platform users, complemented by in-depth interviews with select experimenters.",
+        "score": 0.5996371271714719,
+        "source": "081 - Deliberate Lab A Platform for Real-Time Human-AI Social Experiments.pdf",
+        "page": 1
+      }
+    ],
+    "sources": [
+      "081 - Deliberate Lab A Platform for Real-Time Human-AI Social Experiments.pdf",
+      "081 - Deliberate Lab A Platform for Real-Time Human-AI Social Experiments.pdf",
+      "081 - Deliberate Lab A Platform for Real-Time Human-AI Social Experiments.pdf",
+      "081 - Deliberate Lab A Platform for Real-Time Human-AI Social Experiments.pdf",
+      "081 - Deliberate Lab A Platform for Real-Time Human-AI Social Experiments.pdf"
+    ]
+  },
+  "error": null
+}

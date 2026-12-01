@@ -1,0 +1,70 @@
+{
+  "id": "D04",
+  "type": "paraphrased",
+  "question": "Can an LLM predict what a desktop app or website will do several steps ahead, or only the next step?",
+  "requested_at": "2026-12-01T21:18:51.244666+00:00",
+  "status": 200,
+  "latency_s": 1.124,
+  "attempts": 1,
+  "response": {
+    "id": "chatcmpl-155a70ab-f2f7-4ccc-b338-50e9a6102d1b",
+    "object": "chat.completion",
+    "created": 1796159931,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The context does not provide a direct answer to whether an LLM can predict what a desktop app or website will do several steps ahead or only the next step. However, it does mention that LLMs are designed to predict the correct subsequent observation given a current state and action, which suggests they can predict the next step. For future state prediction, the context mentions tasks like next-state identification and full-procedure planning alignment, which capture both short and long horizon dynamics. This implies that LLMs are capable of predicting multiple steps ahead, but the exact capability and limitations are not detailed in the provided context."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1654,
+      "completion_tokens": 124,
+      "total_tokens": 1778
+    },
+    "contexts": [
+      {
+        "text": "Specifically, for future state prediction, we design the task of next-state identification and full-procedure planning alignment, which together capture both short and long horizon dynamics; For reward estimation, we design the task of milestone transition recognition, which assesses models’ ability to anticipate the outcomes of intermediate transitions. We apply these probes to three state-of-the-art LLMs, Qwen-2.5-VL- 72B (Bai et al., 2025), Claude-3.5-Sonnet1, and Claude-3.7-Sonnet2 by sampling trajectories on two challenging browser/computer-use benchmarks: WebArena (Zhou et al., 2023) and OSWorld (Xie et al., 2024). In the following, we introduce these tasks and present the probing analysis, while more details with illustrative examples are provided in Appendix A.1.   3.1 NEXT-STATE IDENTIFICATION   To assess the most basic requirement of future state prediction, we follow WMA (Chae et al., 2024) to design this task where models are asked to predict the correct subsequent observation given a current state and action.",
+        "score": 0.49217205106577916,
+        "source": "031 - R-WoM Retrieval-augmented World Model For Computer-use Agents.pdf",
+        "page": 4
+      },
+      {
+        "text": "Thus, it would be reasonable to ex- pect that in the next phase of AI systems, they would be able to do the same. This is especially the case as LLM pretraining is based on next-token prediction using trillions of words of human-written text, it is natural to expect high performance in simulating human behavior, at least that of reading and writing. As recent work has shown, LLMs have potential across a wide variety of domains, includ- ing economics (Horton, 2023), human-computer interac- tion (Hämäläinen et al., 2023), marketing (Brand et al., 2024), sociology (Kozlowski et al., 2024), political sci- ence (Argyle et al., 2023), and psychology (Abdurahman et al., 2024).   Some factors could make LLM simulations widely usable even with relatively low accuracy. As we detail in Sec- tion 3.5, science is a probabilistic endeavor, and it pro- gresses through repetitive steps of exploration and valida- tion. Scientists continuously face institutional obstacles such as the replication crisis, and all statistical results are subject to the vagaries of random sampling. Simulations could be judiciously applied to the steps in social science where errors tend to be less concerning, such as pilot stud- ies for a new experimental protocol.",
+        "score": 0.46993357375442035,
+        "source": "070 - LLM Social Simulations Are a Promising Research Method.pdf",
+        "page": 28
+      },
+      {
+        "text": "LLM Agents can Autonomously Hack Websites   Richard Fang 1 Rohan Bindu 1 Akul Gupta 1 Qiusi Zhan 1 Daniel Kang 1   Abstract In recent years, large language models (LLMs) have become increasingly capable and can now interact with tools (i.e., call functions), read docu- ments, and recursively call themselves. As a re- sult, these LLMs can now function autonomously as agents. With the rise in capabilities of these agents, recent work has speculated on how LLM agents would affect cybersecurity. However, not much is known about the offensive capabilities of LLM agents.   In this work, we show that LLM agents can au- tonomously hack websites, performing tasks as complex as blind database schema extraction and SQL injections without human feedback. Impor- tantly, the agent does not need to know the vul- nerability beforehand. This capability is uniquely enabled by frontier models that are highly capa- ble of tool use and leveraging extended context. Namely, we show that GPT-4 is capable of such hacks, but existing open-source models are not. Finally, we show that GPT-4 is capable of au- tonomously finding vulnerabilities in websites in the wild. Our findings raise questions about the widespread deployment of LLMs.   1.",
+        "score": 0.46788595632321167,
+        "source": "071 - LLM Agents can Autonomously Hack Websites.pdf",
+        "page": 1
+      },
+      {
+        "text": "-Hum. Interact. 32, 4, Article 41 (August 2025), 27 pages. https://doi.org/10.1145/3731756   1 Introduction General-purpose AIs like Large Language Models (LLMs) have evolved from simple next-word predictors [6] to powerful assistants capable of fulfilling complex user needs [49, 54]. This im- provement in LLM’s ability to follow instructions has encouraged users to delegate increasingly intricate tasks to these models. In the early days of Prompt Engineering (PE), users primarily focused on refining the wording of simple instructions to improve LLM output quality [24, 63]. Today, prompts resemble detailed “essays” that define LLM behaviors. Rather than one-off small requests, these prompts start to power the generation of complex applications, and everyday users can write complex prompts to either generate code for softwares [71, 75] or tailor general-purpose LLMs into special purpose LLM applications [81]. For instance, an LLM application (or a GPTs) like Trip Advisor1 can be built solely using prompts similar to Figure 1(C). These LLM appli- cations function similarly to traditional software and are accessible through LLM App Stores like GPT Store2 and FlowGPT,3 where they can be reused with a single click.",
+        "score": 0.4649350072071342,
+        "source": "018 - What Should We Engineer in Prompts.pdf",
+        "page": 2
+      },
+      {
+        "text": "LLM web state simulation CodeWM (Dainese et al., 2024) �Paper ¹Code ✔ ✔ ✔ LLM + MCTS code generation WorldCoder (Tang et al., 2024) �Paper ¹Code ✔ ✔ ✔ LLM incremental code synthesis GameGen-X (Che et al., 2024) �Paper ¹Code ✔ ✔ ✗ Diffusion transformer, InstructNet control GameNGen (Valevski et al., 2025) �Paper — ✔ ✔ ✗ U-Net diffusion WMA (Chae et al., 2025) �Paper ¹Code ✔ ✔ ✗ LLM web transition prediction WebSynthesis (Gao et al., 2025) �Paper ¹Code ✔ ✔ ✗ LLM + MCTS planning NeuralOS (Rivard et al., 2025) �Paper ¹Code ✔ ✔ ✗ RNN + pixel diffusion GameFactory (Yu et al., 2025a) �Paper ¹Code ✔ ✔ ✗ Action-controlled video generation GameCraft (Li et al., 2025b) �Paper ¹Code ✔ ✔ ✗ Diffusion game video generation MobileDreamer (Cao et al., 2026) �Paper — ✔ ✔ ✗ LLM GUI sketch prediction Word2World (Li et al., 2025g) �Paper ¹Code ✔ ✔ ✗ LLM text-based WM",
+        "score": 0.4638403796978267,
+        "source": "181 - Agentic World Modeling Foundations, Capabilities, Laws, and Beyond.pdf",
+        "page": 23
+      }
+    ],
+    "sources": [
+      "031 - R-WoM Retrieval-augmented World Model For Computer-use Agents.pdf",
+      "070 - LLM Social Simulations Are a Promising Research Method.pdf",
+      "071 - LLM Agents can Autonomously Hack Websites.pdf",
+      "018 - What Should We Engineer in Prompts.pdf",
+      "181 - Agentic World Modeling Foundations, Capabilities, Laws, and Beyond.pdf"
+    ]
+  },
+  "error": null
+}

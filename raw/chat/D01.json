@@ -1,0 +1,70 @@
+{
+  "id": "D01",
+  "type": "paraphrased",
+  "question": "Why use fixed sine and cosine position signals instead of learned position vectors in a sequence model?",
+  "requested_at": "2026-12-01T21:18:26.632186+00:00",
+  "status": 200,
+  "latency_s": 0.889,
+  "attempts": 1,
+  "response": {
+    "id": "chatcmpl-f692e7b5-2de7-42a7-b237-703796b04ff9",
+    "object": "chat.completion",
+    "created": 1796159906,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The sinusoidal positional encodings were chosen because they may allow the model to extrapolate to sequence lengths longer than the ones encountered during training. Additionally, the sinusoidal version was chosen because it was hypothesized that it would allow the model to easily learn to attend by relative positions, since for any fixed offset k, PE(pos+k) can be represented as a linear function of PE(pos)."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1558,
+      "completion_tokens": 78,
+      "total_tokens": 1636
+    },
+    "contexts": [
+      {
+        "text": "The positional encodings have the same dimension dmodel as the embeddings, so that the two can be summed. There are many choices of positional encodings, learned and fixed [8].   In this work, we use sine and cosine functions of different frequencies:   PE(pos,2i) = sin(pos/100002i/dmodel)   PE(pos,2i+1) = cos(pos/100002i/dmodel)   where pos is the position and i is the dimension. That is, each dimension of the positional encoding corresponds to a sinusoid. The wavelengths form a geometric progression from 2π to 10000 · 2π. We chose this function because we hypothesized it would allow the model to easily learn to attend by relative positions, since for any fixed offset k, PEpos+k can be represented as a linear function of PEpos.   We also experimented with using learned positional embeddings [8] instead, and found that the two versions produced nearly identical results (see Table 3 row (E)).",
+        "score": 0.5439638877733654,
+        "source": "001 - Attention Is All You Need.pdf",
+        "page": 6
+      },
+      {
+        "text": "We also experimented with using learned positional embeddings [8] instead, and found that the two versions produced nearly identical results (see Table 3 row (E)). We chose the sinusoidal version because it may allow the model to extrapolate to sequence lengths longer than the ones encountered during training.   4 Why Self-Attention   In this section we compare various aspects of self-attention layers to the recurrent and convolu- tional layers commonly used for mapping one variable-length sequence of symbol representations (x1, ..., xn) to another sequence of equal length (z1, ..., zn), with xi, zi ∈ Rd, such as a hidden layer in a typical sequence transduction encoder or decoder. Motivating our use of self-attention we consider three desiderata.   One is the total computational complexity per layer. Another is the amount of computation that can be parallelized, as measured by the minimum number of sequential operations required.   The third is the path length between long-range dependencies in the network. Learning long-range dependencies is a key challenge in many sequence transduction tasks. One key factor affecting the ability to learn such dependencies is the length of the paths forward and backward signals have to traverse in the network. The shorter these paths between any combination of positions in the input and output sequences, the easier it is to learn long-range dependencies [11]. Hence we also compare the maximum path length between any two input and output positions in networks composed of the different layer types.",
+        "score": 0.4298527825057474,
+        "source": "001 - Attention Is All You Need.pdf",
+        "page": 6
+      },
+      {
+        "text": "AI Scientist Team Review Paper Summary This paper investigates the impact of a temporal consistency regularization term on the compositional generalization of sequence models. The regularizer penalizes large changes in the embedding representation between successive time steps. The experiments consider simple arithmetic tasks and provide evidence that such a regularizer does not improve performance when training the sequence model on multiple tasks. Furthermore, the paper provides small sweeps across different settings including embedding dimension, regularization strength and architectures.   Strengths   • Although the reasoning behind the design of the proposed regularization is not immediately clear, a simple approach–such as encouraging successive token embeddings to be closer together– presents an interesting avenue for exploring compositional representations.   • The chosen arithmetic task is simple but suitable for testing the hypothesis for varying degrees of difficulty. The chosen experiments provide insights into the impact on various aspects and limitations of the regularization impact.   Weaknesses   • The description of the regularization term is vague and can be misleading. Intuitively, the reader can think that it is applied to the LSTM hidden state. Inspecting the code reveals that the regularizer refers to the input embedding hidden state. The text could be enhanced by being more explicit about this detail, adding a code appendix or providing ablations that apply the regularizer to the LSTM hidden state.   • The paper lacks several references and for example does not cite Hochreiter and Schmidhuber (1997) but instead opts for the textbook by Goodfellow et al (2016).",
+        "score": 0.4220884598671675,
+        "source": "084 - The AI Scientist-v2 Workshop-Level Automated Scientific Discovery via Agentic Tree Search.pdf",
+        "page": 41
+      },
+      {
+        "text": "Modern ML systems also encode invariances, such as translation equivariance in convolutions and shape bias in attention- based models (Geirhos et al., 2018), but do so implicitly, through architecture and training, rather than as explicitly modifiable structures. This suits L1 prediction and L2 simulation under a fixed model, but at L3 (where the task is to revise the model structure itself) it becomes a liability. Symbolic representations, by contrast, expose governing principles as first-class objects that can be directly inspected and modified.   10Preprint   Table 1: Notation summary used in this paper. Symbol Definition   Environment E = (X ,A,Ω, T,O,R, γ) POMDP environment tuple xt Hidden environment state at time t ot Observation at time t (pixels, tokens, audio, etc.) at Action at time t T (xt+1 | xt, at) Environment transition kernel O(ot | xt) Environment observation (emission) model R, γ Reward function and discount factor   Learned World-Model Components zt Learned latent / internal state qϕ(zt | o≤t, a≤t−1) State inference (encoder / filter); parameters ϕ pθ(zt | zt−1, at) Forward dynamics (one-step latent transition); parameters θ pψ(ot | zt) Observation decoder; parameters ψ πη(at |",
+        "score": 0.4130468029648584,
+        "source": "181 - Agentic World Modeling Foundations, Capabilities, Laws, and Beyond.pdf",
+        "page": 10
+      },
+      {
+        "text": "These models show promise on the LIMIT dataset, with scores greatly above the single-vector models despite using a smaller backbone (ModernBERT, Warner et al. (2024)). However, these models are not generally used for instruction-following or reasoning-based tasks (see Chaffin (2025b) as one of the few that exist), leaving it an open question to how well multi-vector techniques will transfer to these tasks.   Sparse models Sparse models (both lexical and neural) can be thought of as single vectors but with very high dimensionality. This dimensionality helps BM25 avoid the problems of the neural embedding models as seen in Figure 3. Since the d of their vectors is high, they can scale to many more combinations than their dense vector counterparts. However, it is less clear how to apply sparse models to instruction-following and reasoning-based tasks where there is no lexical or even paraphrase-like overlap. We leave this direction (and hybrid sparse/dense solutions) to future work.   We note that all of these options have various trade-offs and none provide a clear path to solving this problem as-is.",
+        "score": 0.4127069092008275,
+        "source": "027 - On the Theoretical Limitations of Embedding-Based Retrieval.pdf",
+        "page": 10
+      }
+    ],
+    "sources": [
+      "001 - Attention Is All You Need.pdf",
+      "001 - Attention Is All You Need.pdf",
+      "084 - The AI Scientist-v2 Workshop-Level Automated Scientific Discovery via Agentic Tree Search.pdf",
+      "181 - Agentic World Modeling Foundations, Capabilities, Laws, and Beyond.pdf",
+      "027 - On the Theoretical Limitations of Embedding-Based Retrieval.pdf"
+    ]
+  },
+  "error": null
+}

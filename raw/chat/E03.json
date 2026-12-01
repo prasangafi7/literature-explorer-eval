@@ -1,0 +1,70 @@
+{
+  "id": "E03",
+  "type": "unanswerable",
+  "question": "What resolution rate does Reflexion achieve on the SWE-bench software engineering benchmark?",
+  "requested_at": "2026-12-01T21:16:40.783782+00:00",
+  "status": 200,
+  "latency_s": 0.667,
+  "attempts": 1,
+  "response": {
+    "id": "chatcmpl-97e6a4bf-2420-4a61-879b-62a4b1a50374",
+    "object": "chat.completion",
+    "created": 1796159800,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don't know."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1813,
+      "completion_tokens": 7,
+      "total_tokens": 1820
+    },
+    "contexts": [
+      {
+        "text": "We follow the official SWE-Bench-Pro Resolve Rate metric, defined as the percentage of tasks for which the agent’s proposed patch successfully passes all repository-provided tests without human intervention.1 Each trial is repeated with different random seeds for trajectory sampling to account for randomness in tool invocation and LLM responses. We report mean Resolve Rate (Pass@1) across three runs.   3.2 Main Results on SWE-Bench-Pro   BackboneModel Scaffold Resolve Rate (Pass@1)   Claude 4 Sonnet SWE-Agent (Yang et al., 2024) 42.7 CCA 45.5   Claude 4.5 Sonnet SWE-Agent 43.6 Live-SWE-Agent (Xia et al., 2025) 45.8 CCA 52.7   Claude 4.5 Opus Anthropic* 52.0 CCA 54.3   GPT-5.2 OpenAI* 56.0 CCA 59.0   Table 1 SWE-Bench-Pro public split comparison across scaffolds and backbone models. All methods share identical environments; improvements arise solely from the agent scaffolds. (* Anthropic’s proprietary scaffold, from Claude Opus 4.5 system card; * OpenAI’s proprietary scaffold, from GPT-5.2 report.)   Table 1 summarizes our main results on the SWE-Bench-Pro public split.",
+        "score": 0.6072828847755558,
+        "source": "123 - Confucius Code Agent An Open-sourced AI Software Engineer at Industrial Scale.pdf",
+        "page": 7
+      },
+      {
+        "text": "To benchmark agentic coding tasks, we evaluate on SWE-Bench-Verified (Jimenez et al., 2024), a repository-level issue resolution benchmark. The dataset consists of 500 high-quality test instances that have been manually verified. Each instance requires generating a patch to address the underlying bug described in the input issue. The objective is to modify the relevant portions of the codebase such that all provided test scripts execute successfully.   Metrics. We report the issue resolution rate on SWE-Bench-Verified as the primary evaluation metric. The resolution rate measures the percentage of issues successfully fixed across all data points, where an issue is deemed resolved if the submitted patch passes all test scripts. To evaluate the patch application rate, we attempt to apply the generated patches to the repository using the standard patch program, counting only successful applications. Our implementation follows the official evaluation scripts.7 For efficiency, we additionally report the average number of steps performed by the agent per instance, following web-browsing tasks.   Implementation. We implement ReasoningBank for SWE-Bench following the setting of mini- SWE-Agent (Yang et al., 2024), which enforces the Bash-Only environment with no tools and no special scaffold structure. It assumes a simple ReAct agent loop (Yao et al., 2023). Similar to previous experiments, we compare ReasoningBank against (i) No memory and (ii) Synapse. 8   C.",
+        "score": 0.5623979101875141,
+        "source": "056 - ReasoningBank Scaling Agent Self-Evolving with Reasoning Memory.pdf",
+        "page": 26
+      },
+      {
+        "text": "One prominent example is SWE-Bench (Jimenez et al., 2023), which poses real-world GitHub issues and provides the full repository context; an agent succeeds by producing a patch that passes all project tests. It has since evolved into a family of benchmarks targeting different scenarios: for instance, variants like SWE-Bench-Multilingual (Yang et al., 2025b) and SWE-Bench-Multimodal (Yang et al., 2025a) extend the evaluation to codebases with multiple programming languages and to tasks that involve not only code but other modalities (such as modifying documentation or configurations), respectively. An expanded challenge, SWE-Bench Pro (Deng et al., 2025), was released to assess long-horizon problem solving: it includes complex, enterprise-level issues that may require dozens of files to be modified across a codebase. These benchmarks have become a driving force for the community, with public leaderboards spurring rapid progress. Beyond bug-fixing, entirely new benchmarks are probing other dimensions of software work. SWE-fficiency (Ma et al., 2025) is a recent benchmark that challenges agents to optimize the runtime performance of real codebases given defined workloads.   A.2 Large-scale Software Engineering   Modern software engineering at scale has driven interest in AI assistance that can handle massive codebases and performance-critical systems.",
+        "score": 0.5517641838190042,
+        "source": "123 - Confucius Code Agent An Open-sourced AI Software Engineer at Industrial Scale.pdf",
+        "page": 14
+      },
+      {
+        "text": "The base strategy is a single code generation sample. All instruction-based models follow zero-shot code generation.   7Benchmark + Language Base Reflexion TP FN FP TN HumanEval (PY) 0.80 0.91 0.99 0.40 0.01 0.60 MBPP (PY) 0.80 0.77 0.84 0.59 0.16 0.41 HumanEval (RS) 0.60 0.68 0.87 0.37 0.13 0.63 MBPP (RS) 0.71 0.75 0.84 0.51 0.16 0.49   Table 2: Overall accuracy and test generation performance for HumanEval and MBPP. For Rust, HumanEval is the hardest 50 problems from HumanEval Python translated to Rust with MultiPL-E [4]. TP: unit tests pass, solution pass; FN: unit tests fail, solution pass; FP: unit tests pass, solution fail; TN: unit tests fail, solution fail.   Results Reflexion outperforms all baseline accuracies and sets new state-of-the-art standards on all benchmarks for Python and Rust except for MBPP Python 1. We further investigate the inferior performance of Reflexion on MBPP Python.",
+        "score": 0.5451007471426279,
+        "source": "038 - Reflexion Language Agents with Verbal Reinforcement Learning.pdf",
+        "page": 7
+      },
+      {
+        "text": "Predictor Raw ? Holm ? Bonferroni ?   log_tools <0.001 <0.001 <0.001 single_agent_baseline 0.001 0.018 0.019 efficiency_x_tools 0.002 0.026 0.030 intelligence_centered 0.008 0.056 0.066 baseline_x_agents 0.004 0.084 0.106   Table 16 | SWE-bench Verified and Terminal-Bench resolution rates with 95% bootstrap confidence intervals (? = 20 instances, 10,000 resamples). Values shown as point estimate [ lower, upper ].   Single Centralized Decentralized Hybrid Independent   SWE-bench Verified   gemini-2.0-flash 15 [0, 30] 25 [10, 45] 25 [5, 45] 30 [10, 50] 40 [20, 60] gemini-2.5-flash 50 [30, 70] 35 [15, 55] 35 [15, 55] 45 [25, 65] 40 [20, 60] gemini-2.5-pro 70 [50, 90] 55 [35, 75] 45 [25, 65] 60 [40, 80] 50 [30, 70] gemini-3-flash 80 [60",
+        "score": 0.5384840205792802,
+        "source": "063 - Towards a Science of Scaling Agent Systems.pdf",
+        "page": 43
+      }
+    ],
+    "sources": [
+      "123 - Confucius Code Agent An Open-sourced AI Software Engineer at Industrial Scale.pdf",
+      "056 - ReasoningBank Scaling Agent Self-Evolving with Reasoning Memory.pdf",
+      "123 - Confucius Code Agent An Open-sourced AI Software Engineer at Industrial Scale.pdf",
+      "038 - Reflexion Language Agents with Verbal Reinforcement Learning.pdf",
+      "063 - Towards a Science of Scaling Agent Systems.pdf"
+    ]
+  },
+  "error": null
+}

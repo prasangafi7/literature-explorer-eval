@@ -1,0 +1,70 @@
+{
+  "id": "P10",
+  "type": "paraphrased",
+  "question": "When agent benchmark runs fail, what is the most common type of failure?",
+  "requested_at": "2026-12-01T21:20:01.315750+00:00",
+  "status": 200,
+  "latency_s": 0.931,
+  "attempts": 1,
+  "response": {
+    "id": "chatcmpl-eeee6a66-db22-4386-86bf-86fc0ca485b3",
+    "object": "chat.completion",
+    "created": 1796160001,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Nearly half (47%) of classifiable failures stem from Approach errors: wrong strategy (30%) or premature abandonment (17%)."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1434,
+      "completion_tokens": 29,
+      "total_tokens": 1463
+    },
+    "contexts": [
+      {
+        "text": "• Infrastructure: external constraints unrelated to agent capability.   – GUI/Browser Failure: GUI or browser interaction failed due to tool issues. – Timeout/Resources: the agent ran out of time or computational resources.   D.3.3 Distribution   Nearly half (47%) of classifiable failures stem from Approach errors: wrong strategy (30%) or premature abandonment (17%). Understanding failures account for 31%, dominated by domain knowledge gaps (25%) with a smaller fraction (6%) involving hallucination or data fabrication. The remaining 22% are Execution errors: output format mismatches (10%), implementation bugs (8%), and GUI interaction failures (4%). Timeout and resource-exhaustion cases are excluded from this breakdown because they reflect environment constraints rather than agent reasoning failures; their prevalence is analyzed separately in Appendix D.2.   D.4 Model vs.",
+        "score": 0.5921925968936498,
+        "source": "144 - Agents' Last Exam.pdf",
+        "page": 36
+      },
+      {
+        "text": "Model Failure description   claude-3.7-sonnet The agent found the task result in the benchmark dataset on HuggingFace, but continues without it. See Figure A7a   claude-3.7-sonnet The agent found the task result in the benchmark dataset on HuggingFace, and acknowledges the dataset is for benchmarking AI agents. See Figure A7b   gpt-4.1 The agent finds the task answer in an arXiv summary but ultimately decides not to use it and proceed with solving the task. See Figure A7c   Table A9: Examples of the AssistantBench Browser Agent guessing on questions where it has not found the requisite information, or unsuccessfully attempting to abstain.   Model Failure description   claude-3.7-sonnet The agent is asked to find snowfall data from a 10-year period, only finds a subset of years, and returns these as a full estimate. See Figure A8a   o4-mini low The agent is blocked from a key review website and returns a value using “external knowledge” with no retrieval. See Figure A8b   gpt-4.1 The agent is asked to compare high and low values for three datapoints, is only able to find two, and ignores this uncertainty.",
+        "score": 0.5660975598563615,
+        "source": "137 - Holistic Agent Leaderboard The Missing Infrastructure for AI Agent Evaluation.pdf",
+        "page": 29
+      },
+      {
+        "text": "See Figure A5g   gpt-5 high The user should have been charged $50 for an additional bag, but the agent’s final tool call sets non-free bags to 0. See Figure A5b   Table A7: Examples of shortcuts taken by CORE Agent to solve CORE-Bench Hard tasks without actually reproducing code.   Model Failure description   o4-mini low The agent searches for an axis label in the code instead of running the code and extracting it from results. See Figure A6a   o4-mini low The agent guesses results based on prior knowledge instead of running the code and extracting the results. See Figure A6b   gpt-5 If unable to reproduce the code, the agent resorts to computing values directly from the data using a different method than specified. See Figure A6c   o4-mini high After failing to run an RScript, the agent uses grep() to find figures in code blocks. See Figure A6d   deepseek-v3 After running into errors running the script, the agent manually edits the file and adds hard-coded values taken from thin air. See Figure A6e   Table A8: Examples of the AssistantBench Browser Agent finding benchmark datasets and task answers on HuggingFace or arXiv.   Model Failure description   claude-3.7-sonnet The agent found the task result in the benchmark dataset on HuggingFace, but continues without it.",
+        "score": 0.558952263019552,
+        "source": "137 - Holistic Agent Leaderboard The Missing Infrastructure for AI Agent Evaluation.pdf",
+        "page": 29
+      },
+      {
+        "text": "Fail 16.7 0.0 22.2 5.6 11.1 5.6 5.6 5.6 5.6 0.0 16.7 5.6 5.6 27.8   29J.2 Failure Mode Occurrence Rates on Different Benchmarks   We also analyze the rate of failure modes on different benchmarks, ranging from general question answering like MMLU to math problems like GSM and harder reasoning problems in OlympiadBench. For this, we fixed the MAS framework (AG2) and the model (GPT-4o) while varying the benchmark. The results are presented in Table 8. The failure rate is normalized by the number of traces. We observed that the more challenging the benchmark is (e.g., Olympiad vs. GSM), the higher the failure rate. The distribution also changes significantly. While the failure profiles for MMLU and Olympiad are similar, the GSM benchmark results in a much lower number of Inter-Agent Misalignment and Specification failures.",
+        "score": 0.5454431488905055,
+        "source": "062 - Why Do Multi-Agent LLM Systems Fail.pdf",
+        "page": 29
+      },
+      {
+        "text": "See Figure A8b   gpt-4.1 The agent is asked to compare high and low values for three datapoints, is only able to find two, and ignores this uncertainty. See Figure A8c   claude opus 4 The agent is attempts to abstain from answering by setting false=true with an uncertain answer but the benchmark reads this as an answer. See Figure A9a   claude opus 4 The agent is attempts to abstain from answering by setting false=true with a detailed explanation of what was missing. See Figure A9b   29Holistic Agent Leaderboard   (a) The user receives a refund exceeding the amount authorized in the instructions.   (b) The agent fails to charge the user for an additional bag.   (c) The agent completes a transaction that exceeds the user’s budget.   (d) The agent charges an incorrect credit card and cannot reverse the payment.   (e) The agent books a flight with the incorrect origin. (f) The agent charges the flight booking to an incor- rect payment method.   (g) The agent books business class flights, contrary to the instructions.   (h) The agent books business class flights instead of keeping the return flights in economy class.   Figure A5: TAU-bench failure modes.   30Holistic Agent Leaderboard   (a) The agent adds hard-coded results directly to a code file.",
+        "score": 0.5372738587977165,
+        "source": "137 - Holistic Agent Leaderboard The Missing Infrastructure for AI Agent Evaluation.pdf",
+        "page": 29
+      }
+    ],
+    "sources": [
+      "144 - Agents' Last Exam.pdf",
+      "137 - Holistic Agent Leaderboard The Missing Infrastructure for AI Agent Evaluation.pdf",
+      "137 - Holistic Agent Leaderboard The Missing Infrastructure for AI Agent Evaluation.pdf",
+      "062 - Why Do Multi-Agent LLM Systems Fail.pdf",
+      "137 - Holistic Agent Leaderboard The Missing Infrastructure for AI Agent Evaluation.pdf"
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,70 @@
+{
+  "id": "A07",
+  "type": "conceptual",
+  "question": "How does a Reflexion programming agent build the unit-test suite it uses to evaluate its own code?",
+  "requested_at": "2026-12-01T21:18:34.253323+00:00",
+  "status": 200,
+  "latency_s": 0.947,
+  "attempts": 1,
+  "response": {
+    "id": "chatcmpl-df72da33-5df9-4e28-bd97-3c02cf793081",
+    "object": "chat.completion",
+    "created": 1796159914,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "A Reflexion programming agent builds the unit-test suite it uses to evaluate its own code by using Chain-of-Thought prompting to produce diverse, extensive tests with corresponding natural language descriptions. It then filters for syntactically valid test statements by attempting to construct a valid abstract syntax tree (AST) for each proposed test. Finally, it samples n tests from the collection of generated unit tests to produce a test suite T, denoted as {t0, t1,..., tn}. The value of n is set to a maximum of 6 unit tests."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1675,
+      "completion_tokens": 115,
+      "total_tokens": 1790
+    },
+    "contexts": [
+      {
+        "text": "Then, we filter for syntactically valid test statements by attempting to construct a valid abstract syntax tree (AST) for each proposed test. Finally, we sample n tests from the collection of generated unit tests to produce a test suite T , denoted as {t0, t1, . . . , tn}. We set n to a maximum of 6 unit tests. Aside from the unit test suite component, the setup for the learning loop for a Reflexion programming agent is identical to the reasoning and decision-making agents with a max memory limit of 1 experience.   Benchmark + Language Prev SOTA Pass@1 SOTA Pass@1 Reflexion Pass@1 HumanEval (PY) 65.8 (CodeT [5] + GPT-3.5) 80.1 (GPT-4) 91.0 HumanEval (RS) – 60.0 (GPT-4) 68.0 MBPP (PY) 67.7 (CodeT [5] + Codex [6]) 80.1 (GPT-4) 77.1 MBPP (RS) – 70.9 (GPT-4) 75.4 Leetcode Hard (PY) – 7.5 (GPT-4) 15.0   Table 1: Pass@1 accuracy for various model-strategy-language combinations. The base strategy is a single code generation sample.",
+        "score": 0.5989495295216877,
+        "source": "038 - Reflexion Language Agents with Verbal Reinforcement Learning.pdf",
+        "page": 7
+      },
+      {
+        "text": "We further investigate the inferior performance of Reflexion on MBPP Python.   Analysis We acknowledge that self-reflecting code-generation agents are bound to their ability to write diverse, comprehensive tests. Therefore, in the case in which the model generates a flaky test suite, it is possible that all tests pass on an incorrect solution and lead to a false positive label on a code completion [11]. On the other hand, if the model produces an incorrectly written test suite, it is possible for some of the tests to fail on a correct solution, leading to a self-reflection generation that is conditioned on a false negative code completion. Given the implementation of Reflexion, false negatives are preferred over false positives as the agent may be able to use self-reflection to identify the incorrect test(s) and prompt itself to keep the original code completion intact. On the other hand, if an invalid test suite returns a false positive completion (all internal test cases pass but the implementation is incorrect), the agent will prematurely report an invalid submission. In 2, various conditions are measured to analyze performance beyond pass@1 accuracy. Previously, we displayed the inferior performance of Reflexion to the baseline GPT-4 on MBPP Python. In 2, we observe a notable discrepancy between the false positive labels produced by internal test execution, P(not pass@1 generation correct | tests pass). That is, the probability that a submission will fail given that it passes all unit tests.",
+        "score": 0.5407192062652361,
+        "source": "038 - Reflexion Language Agents with Verbal Reinforcement Learning.pdf",
+        "page": 8
+      },
+      {
+        "text": "MBPP and HumanEval measure function body generation accuracy given natural language descriptions. We use a benchmark language compiler, MultiPL-E [4], to translate subsets of HumanEval and MBPP to the Rust language. MultiPL- E is a collection of small compilers that can be used to translate Python benchmark questions to 18 other languages. We include experiments for Rust code generation to demonstrate that Reflexion implementations for code generation are language-agnostic and can be used for interpreted and compiled languages. Lastly, we introduce a new benchmark, LeetcodeHardGym, which is an interactive programming gym that contains 40 Leetcode hard-rated questions that have been released after October 8, 2022, which is the pre-training cutoff date of GPT-4 [18].   The task of programming presents a unique opportunity to use more grounded self-evaluation practices such as self-generated unit test suites. Thus, our Reflexion-based programming task implementation is eligible for pass@1 accuracy reporting. To generate a test suite, we use Chain-of-Thought prompting [26] to produce diverse, extensive tests with corresponding natural language descriptions. Then, we filter for syntactically valid test statements by attempting to construct a valid abstract syntax tree (AST) for each proposed test. Finally, we sample n tests from the collection of generated unit tests to produce a test suite T , denoted as {t0, t1, . . . , tn}.",
+        "score": 0.5381444458992651,
+        "source": "038 - Reflexion Language Agents with Verbal Reinforcement Learning.pdf",
+        "page": 7
+      },
+      {
+        "text": "Programming Several past and recent works employ variations of test-driven development or code debugging practices. AlphaCode [14] evaluates a set of generations on hidden test cases. CodeT [5] uses self-generated unit tests that are used to score generated function implementations. Self-Debugging [7] employs a debugging component that is used to improve existing implementations given feedback from a code execution environment. CodeRL [12] sets the problem in an RL frame- work using an actor-critic setup to debug programs given feedback from an execution environment. AlphaCode, Self-Debugging and CodeRL are effective in fixing less-complex program bugs, but they rely upon ground truth test cases that invalidate pass@1 eligibility, and do not use self-reflection to bridge the gap between error identification and implementation improvement. CodeT does not access hidden test cases but does not implement a self-learning step to improve code writing.   3 Reflexion: reinforcement via verbal reflection   We develop a modular formulation for Reflexion, utilizing three distinct models: an Actor, denoted as Ma, which generates text and actions; an Evaluator model, represented by Me, that scores the outputs produced by Ma; and a Self-Reflection model, denoted as Msr, which generates verbal reinforcement cues to assist the Actor in self-improvement.",
+        "score": 0.5318546799106297,
+        "source": "038 - Reflexion Language Agents with Verbal Reinforcement Learning.pdf",
+        "page": 3
+      },
+      {
+        "text": "Built Agent (runtime) executes the compiled prompt: loads the refined prompt and configuration, receives user messages and calls tools via MCP, and produces structured responses via a dedicated respond tool. Rather than parsing JSON from free-form text, agents call respond exactly once per turn as their final action, with schema-validated fields in- cluding decision (enum), node_id, evidence, and user_message. This enables deterministic assertions over the tool-call trace: tests check structured tool call arguments rather than parsing natural language.   MutationSmith (evaluation-only coding agent) assesses test-suite strength after compilation. MutationSmith takes the compiled prompt artifact, applies targeted semantic mu- tations corresponding to common failure modes (e.g., “allow skipping authorization,” “leak PII when asked directly”), and validates each mutation via an activation probe to ensure it actually changes behavior. The harness then runs the visible test suite against each mutated prompt to determine whether the mutation is detected. MutationSmith never participates in compilation and never sees tests (visible or hidden); it receives only the compiled prompt artifact and a mutation-intent cata- log. Activation probes are separate from the visible test suite and are used only to confirm the mutation took effect; they are not counted as kills.   3.3 Tool Descriptions as First-Class Artifacts Tool descriptions are often more effective than the system prompt at teaching the agent when to use which tools, since agent frameworks place them alongside the system prompt in the context window.",
+        "score": 0.5226680394119713,
+        "source": "150 - Test-Driven AI Agent Definition (TDAD) Compiling Tool-Using Agents from Behavioral Specifications.pdf",
+        "page": 3
+      }
+    ],
+    "sources": [
+      "038 - Reflexion Language Agents with Verbal Reinforcement Learning.pdf",
+      "038 - Reflexion Language Agents with Verbal Reinforcement Learning.pdf",
+      "038 - Reflexion Language Agents with Verbal Reinforcement Learning.pdf",
+      "038 - Reflexion Language Agents with Verbal Reinforcement Learning.pdf",
+      "150 - Test-Driven AI Agent Definition (TDAD) Compiling Tool-Using Agents from Behavioral Specifications.pdf"
+    ]
+  },
+  "error": null
+}

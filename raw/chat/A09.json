@@ -1,0 +1,70 @@
+{
+  "id": "A09",
+  "type": "single_fact",
+  "question": "What happens to agentic-search accuracy when the SelfCompact rubric is removed and the model decides on its own whether to summarize at each step?",
+  "requested_at": "2026-12-01T21:18:38.619132+00:00",
+  "status": 200,
+  "latency_s": 1.411,
+  "attempts": 1,
+  "response": {
+    "id": "chatcmpl-fe4c7725-7d76-4613-8629-0e54eda2189e",
+    "object": "chat.completion",
+    "created": 1796159918,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "When the SelfCompact rubric is removed and the model decides on its own whether to summarize at each step, the agentic-search accuracy drops significantly. Specifically, the accuracy drops to 41.0% on average with GLM-4.7-Flash, which is a 5.4-point drop from the full SelfCompact (46.4%). This performance is on par with the naive fixed-interval schedule (41.5%) and below it on BrowseComp (33.6 vs 35.4). The same effect is observed on math reasoning using Qwen3-4B-Instruct-2507 (40.9% vs 45.5%). This indicates that the rubric-gated verification is crucial for determining when to invoke summarization effectively, and without it, the model's unconstrained summarization discards important information."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1582,
+      "completion_tokens": 185,
+      "total_tokens": 1767
+    },
+    "contexts": [
+      {
+        "text": "Within each bin we report accuracy for the baseline, a fixed-budget Threshold (30% of context), and SELFCOMPACT (Figure 3). On easy bins the three policies are within sampling noise, but on the two hardest bins SELFCOMPACT improves over the Threshold baseline by 5–20 pp consistently across 3 models, indicating that rubric-driven compression helps the most on questions that require deep search and accumulate the largest contexts.   Ablation on the effect of rubrics. We ablate the effect of rubrics by removing the rubric-gated verification and instead letting the model self-decide whether to summarize at each step. This col- lapses performance to 41.0% on average with GLM-4.7-Flash (Table 5), a 5.4-point drop from full SelfCompact (46.4%) that leaves it on par with the naive fixed-interval schedule (41.5%) and below it on BrowseComp (33.6 vs 35.4), with the same effect on math reasoning using Qwen3-4B-Instruct-2507 (40.9% vs 45.5%, Table 6).",
+        "score": 0.5501505606646397,
+        "source": "042 - Self-Compacting Language Model Agents.pdf",
+        "page": 8
+      },
+      {
+        "text": "Both the rubric judge and summarizer is the same model: no external verifier, no fine-tuning.   2https://huggingface.co/MiniMaxAI/MiniMax-M2.5   2         https://huggingface.co/MiniMaxAI/MiniMax-M2.5Both elements are needed. Across seven open-weight models, four Qwen models on competition math and three deployed search agents (MiniMax-M2.5, GLM-4.7-Flash, MiMo-V2-Flash), ablating the rubric exposes uneven tool use: some models call the tool at unhelpful moments, others not at all. With the rubric in place, SELFCOMPACT elicits effective adaptive compaction without any fine-tuning, matching or exceeding fixed-interval summarization at a fraction of the token cost: on competition math (IMO-Answerbench, HMMT Nov 25 / Feb 26), it improves over a no-compaction baseline by up to 18.1 points; on agentic search (BrowseComp, BrowseComp-Plus, DeepSearch QA), it adds 5–9 points at 30–70% lower per-question cost.   To sum up, our contribution is three-fold:   • We propose SELFCOMPACT, a novel scaffold that exposes summarization as an inline tool paired with a lightweight rubric that tells the model when to invoke it. No fine-tuning required.",
+        "score": 0.5373076872697509,
+        "source": "042 - Self-Compacting Language Model Agents.pdf",
+        "page": 2
+      },
+      {
+        "text": "This col- lapses performance to 41.0% on average with GLM-4.7-Flash (Table 5), a 5.4-point drop from full SelfCompact (46.4%) that leaves it on par with the naive fixed-interval schedule (41.5%) and below it on BrowseComp (33.6 vs 35.4), with the same effect on math reasoning using Qwen3-4B-Instruct-2507 (40.9% vs 45.5%, Table 6). This shows that the gains do not come from triggering compaction per se, but from the rubric-gated verification that determines what reasoning state is safe to preserve; without it, the model’s unconstrained summarization discards information   8Table 5: Accuracy (%) across agentic search benchmarks with GLM-4.7-Flash. Subscripts denote standard deviation over 5 runs. Best per column in bold.   Method BrowseComp BrowseComp-Plus DeepSearchQA Avg.",
+        "score": 0.5221008380113147,
+        "source": "042 - Self-Compacting Language Model Agents.pdf",
+        "page": 8
+      },
+      {
+        "text": "Method Accuracy (%)   No Compaction [16k] 38.91.7   Fixed Interval Summary [44k] 41.42.1   SELFCOMPACT [48k] 45.52.8   Oracle (skip if correct) [44k] 52.91.4   Both our results on Qwen3.5, where adaptive sum- marization already outperforms fixed interval, and this oracle analysis indicate substantial headroom for adaptive policies that learn when summariza- tion is beneficial.   4.2 Agentic Search   Setup. We evaluate 3 models of different sizes and families: GLM-4.7-Flash (30B total, 3B ac- tive; [GLM Team et al., 2025]), MiniMax-M2.5 (230B total, 10B active; [MiniMax Team, 2026]) and Mimo-V2-Flash (309B total, 15B active; [MiMo Team et al., 2026]) on 3 agentic search tasks: BrowseComp [Wei et al., 2025] , BrowseComp plus [Chen et al., 2025] and DeepSearch QA [Gupta et al., 2026]. We use the exact same scaffold and evaluation settings as Lee et al. [2026]. We defer detailed sampling parameters and prompts to Appendix B.",
+        "score": 0.519728116644112,
+        "source": "042 - Self-Compacting Language Model Agents.pdf",
+        "page": 6
+      },
+      {
+        "text": ".   • Delete-all: All the past trajectory is discarded when 30% of the max context window is consumed.   6• Keep-last-N: The last 3 turns are saved and the rest is discarded when 30% of the max context window is consumed.   Main Results. Table 4 shows the results of the three deployed agents (GLM-4.7-Flash, MiniMax-M2.5, MiMo-V2-Flash) on agentic search. SELFCOMPACT is the strongest method for all three models, improving over the no-compaction baseline by +8.5 (GLM-4.7-Flash), +9.2 (MiniMax-M2.5), and +5.3 (Mimo-V2-Flash) absolute points on BrowseComp-Plus.   The accuracy ordering is consistent across all three models: baseline < fixed-interval ≤ SELFCOM- PACT. Fixed-interval summarization recovers most of the baseline’s lost ground; SELFCOMPACT’s autonomous trigger adds up to +6.3 points by avoiding poorly-timed compressions the rubric con- centrates that distribution at meaningful stopping points.   On the cost axis, SELFCOMPACT is cheaper than the baseline despite issuing an extra LLM call at each probe.",
+        "score": 0.5143295354615947,
+        "source": "042 - Self-Compacting Language Model Agents.pdf",
+        "page": 6
+      }
+    ],
+    "sources": [
+      "042 - Self-Compacting Language Model Agents.pdf",
+      "042 - Self-Compacting Language Model Agents.pdf",
+      "042 - Self-Compacting Language Model Agents.pdf",
+      "042 - Self-Compacting Language Model Agents.pdf",
+      "042 - Self-Compacting Language Model Agents.pdf"
+    ]
+  },
+  "error": null
+}

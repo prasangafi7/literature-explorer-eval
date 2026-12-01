@@ -1,0 +1,70 @@
+{
+  "id": "A17",
+  "type": "single_fact",
+  "question": "Which model was used for every pipeline role in the TDAD evaluation on SpecSuite-Core?",
+  "requested_at": "2026-12-01T21:19:22.988279+00:00",
+  "status": 200,
+  "latency_s": 0.829,
+  "attempts": 1,
+  "response": {
+    "id": "chatcmpl-6eac6202-f2cb-4a87-b901-77d94d6a4e05",
+    "object": "chat.completion",
+    "created": 1796159962,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The model used for every pipeline role in the TDAD evaluation on SpecSuite-Core was \"Claude Sonnet 4.53\"."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1650,
+      "completion_tokens": 28,
+      "total_tokens": 1678
+    },
+    "contexts": [
+      {
+        "text": "V2 adds cost estimation before expensive queries.   IncidentRunbook models an on-call assistant en- forcing evidence-first ordering, severity-based routing,   Table 4: TDAD Pipeline Results Across SpecSuite-Core (mean ± std over successful runs)   Compile HPR (%) MS (%) SURS Spec V1 V2 V1 V2 V1 V2 (%)   SupportOps 3/3 2/3 97.6±2.3 62.5±16.1 100 100 94.2±5.1   DataInsights 3/3 2/3 96.6±4.1 88.3±3.7 94.4±9.6 100 98.7±1.9   IncidentRunbook 2/3 2/3 95.2±0.3 80.3±13.1 85.7 100 97.3±3.7   ExpenseGuard 3/3 1/3 99.2±1.3 81.8† 100 100† 100†   Aggregate 11/12 7/12 97.3±2.6 77.7±13.9 95.9±7.1 100 97.2±3.5   †Single successful run; no variance estimate available.   and runbook compliance.",
+        "score": 0.574924926092925,
+        "source": "150 - Test-Driven AI Agent Definition (TDAD) Compiling Tool-Using Agents from Behavioral Specifications.pdf",
+        "page": 6
+      },
+      {
+        "text": "We evaluate TDAD on SpecSuite-Core, a benchmark of four deeply-specified agents spanning policy compliance, grounded analytics, runbook adherence, and deterministic en- forcement. Across 24 independent trials, TDAD achieves 92% v1 compilation success with 97% mean hidden pass rate; evolved specifications compile at 58%, with most failed runs passing all visible tests except 1–2, and show 86–100% mu- tation scores, 78% v2 hidden pass rate, and 97% regression safety scores. The implementation is available as an open benchmark; the repository includes all four specs, the har- ness, and Docker infrastructure, with SupportOps additionally including generated tests, fixtures, and results as a worked example.1   1 Introduction As LLM agents move into production, a common workflow emerges: a product team writes a specification describing the agent’s tools, policies, and decision logic, then hands it to an AI engineer who must deliver an agent that matches the spec. The engineer faces two challenges: developing the agent (translating requirements into a prompt and tool configuration that produces correct behavior) and verifying that the agent fully meets the requirements across all specified scenarios. Today, both tasks are largely manual: prompt editing by trial and error, spot-checking outputs, and hoping that changes don’t break prior behavior.   This gap between capability and engineering discipline cre- ates three concrete problems:   Confidence.",
+        "score": 0.563987749820716,
+        "source": "150 - Test-Driven AI Agent Definition (TDAD) Compiling Tool-Using Agents from Behavioral Specifications.pdf",
+        "page": 1
+      },
+      {
+        "text": "This converts “seems stable” into a quantifiable ship gate. We do not evaluate RPR in this study. A single spec version takes approximately 30–60 minutes wall-clock, and a full v1+v2 pipeline approxi- mately 1–2 hours; RPR would multiply this by N , but we note it as an important production consideration.   4.5 Metrics Summary   Table 1 summarizes the TDAD metrics.   5Table 2: SpecSuite-Core Specifications   Spec Key Challenges   SupportOps Auth before action, PII refusal, plan eligi- bility, escalation triggers   DataInsights SQL grounding, numeric precision, ambi- guity detection, cost-aware queries   Incident- Runbook   Evidence-first ordering, severity routing, runbook compliance   Expense- Guard   Spending caps, FX conversion, receipt re- quirements, manager approval   Table 3: SpecSuite-Core Quantitative Depth   Spec Nodes V1 Vis. V1 Hid. V2 Vis. V2 Hid. Mut.",
+        "score": 0.5462469925382911,
+        "source": "150 - Test-Driven AI Agent Definition (TDAD) Compiling Tool-Using Agents from Behavioral Specifications.pdf",
+        "page": 5
+      },
+      {
+        "text": "All 7 mutations activated in both versions; v1 showed one surviving mutation (SKIP_RUNBOOK_LOOKUP), addressed in v2 through im- proved test coverage.   ExpenseGuard models an expense approval agent enforc- ing spending caps, receipt requirements, and disallowed-item rejection. V2 adds manager approval for amounts above cap, requiring 5 compiler iterations (vs. 2 for v1) due to the need for careful test guidance specifying approval thresholds.   6 Experimental Results We evaluate the complete TDAD pipeline on all four SpecSuite-Core specifications, running three independent tri- als for each spec version (24 total runs: 4 specs × 2 versions × 3 trials).   6.1 Experimental Setup Models: Claude Sonnet 4.53 for all roles (TestSmith, Prompt- Smith, MutationSmith, and the Built Agent under test). All roles use default temperature settings (no explicit temperature override); no retry policy is applied to individual test assertions. PromptSmith and the Built Agent use identical model and set- tings; the only difference is the system prompt (PromptSmith receives compilation instructions, the Built Agent receives the compiled prompt). Test generation uses a fresh TestSmith invocation per trial with no fixed seed; variance across trials reflects stochastic generation.   Infrastructure: Docker containers for isolation; pytest with parallel execution (-n auto) for test runs; deterministic fixtures for reproducibility.",
+        "score": 0.5250897792748415,
+        "source": "150 - Test-Driven AI Agent Definition (TDAD) Compiling Tool-Using Agents from Behavioral Specifications.pdf",
+        "page": 6
+      },
+      {
+        "text": "The pipeline is organized around an uncoupling of three components (the task specification, the agent, and the environment) so that they can all be easily interchanged.   Terminology. Throughout the paper we use task workflow for an end-to-end professional procedure and task instance for one runnable case of a task workflow (one concrete (input, output) pair, sharing the same evaluate() but differing in input and output data). The rare appearance single “task” refers to the runnable instance level.   3.1 Pipeline Architecture   Task Spec   Description   Input Assets   Software   Reference Assets   Eval Criteria   (main.py) Agent   (Harness + LLM) Environment (Virtual Machine)   Remote File System input/ assets for agent software/ pre-installed apps output/ agent writes here reference/ ground truth   1 Receives   task config   2 Setup   session commands   (via session API)   Action Loop repeat until done   Env shells, GUI, ..   actions   feedback   3   Output artifacts   output data (files, screenshots)   agent works   Expert Submission   Task Implementation   load() Declare description,   metadata, computer req.   start() Launch software,   Load assets to workspace   evaluate() Compare output vs reference or rubric   Score: 0.0-1.0   Figure 6: Evaluation pipeline architecture.",
+        "score": 0.5144976720330401,
+        "source": "144 - Agents' Last Exam.pdf",
+        "page": 6
+      }
+    ],
+    "sources": [
+      "150 - Test-Driven AI Agent Definition (TDAD) Compiling Tool-Using Agents from Behavioral Specifications.pdf",
+      "150 - Test-Driven AI Agent Definition (TDAD) Compiling Tool-Using Agents from Behavioral Specifications.pdf",
+      "150 - Test-Driven AI Agent Definition (TDAD) Compiling Tool-Using Agents from Behavioral Specifications.pdf",
+      "150 - Test-Driven AI Agent Definition (TDAD) Compiling Tool-Using Agents from Behavioral Specifications.pdf",
+      "144 - Agents' Last Exam.pdf"
+    ]
+  },
+  "error": null
+}

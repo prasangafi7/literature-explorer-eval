@@ -1,0 +1,2747 @@
+{
+  "001 - Attention Is All You Need.pdf": {
+    "title": "Attention Is All You Need",
+    "status": 200,
+    "latency_s": 0.857,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 1,
+    "sources": [
+      "001 - Attention Is All You Need.pdf",
+      "066 - OctoTools An Agentic Framework with Extensible Tools for Complex Reasoning.pdf",
+      "066 - OctoTools An Agentic Framework with Extensible Tools for Complex Reasoning.pdf",
+      "162 - Chain of Thought Monitorability A New and Fragile Opportunity for AI Safety.pdf",
+      "084 - The AI Scientist-v2 Workshop-Level Automated Scientific Discovery via Agentic Tree Search.pdf"
+    ]
+  },
+  "002 - More Agents Is All You Need.pdf": {
+    "title": "More Agents Is All You Need",
+    "status": 200,
+    "latency_s": 0.771,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 3,
+    "sources": [
+      "002 - More Agents Is All You Need.pdf",
+      "120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf",
+      "069 - Are LLM Agents Behaviorally Coherent Latent Profiles for Social Simulation.pdf",
+      "002 - More Agents Is All You Need.pdf",
+      "002 - More Agents Is All You Need.pdf"
+    ]
+  },
+  "003 - Can AI Expand the Human Mind.pdf": {
+    "title": "Can AI Expand the Human Mind",
+    "status": 200,
+    "latency_s": 0.496,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 3,
+    "sources": [
+      "003 - Can AI Expand the Human Mind.pdf",
+      "003 - Can AI Expand the Human Mind.pdf",
+      "003 - Can AI Expand the Human Mind.pdf",
+      "070 - LLM Social Simulations Are a Promising Research Method.pdf",
+      "182 - The Ethics of Advanced AI Assistants.pdf"
+    ]
+  },
+  "004 - The Real Barrier to LLM Agent Usability is Agentic ROI.pdf": {
+    "title": "The Real Barrier to LLM Agent Usability is Agentic ROI",
+    "status": 200,
+    "latency_s": 0.572,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "004 - The Real Barrier to LLM Agent Usability is Agentic ROI.pdf",
+      "004 - The Real Barrier to LLM Agent Usability is Agentic ROI.pdf",
+      "004 - The Real Barrier to LLM Agent Usability is Agentic ROI.pdf",
+      "004 - The Real Barrier to LLM Agent Usability is Agentic ROI.pdf",
+      "004 - The Real Barrier to LLM Agent Usability is Agentic ROI.pdf"
+    ]
+  },
+  "005 - AI Agents That Matter.pdf": {
+    "title": "AI Agents That Matter",
+    "status": 200,
+    "latency_s": 0.563,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 2,
+    "sources": [
+      "005 - AI Agents That Matter.pdf",
+      "183 - We need a new ethics for a world of AI agents.pdf",
+      "005 - AI Agents That Matter.pdf",
+      "183 - We need a new ethics for a world of AI agents.pdf",
+      "183 - We need a new ethics for a world of AI agents.pdf"
+    ]
+  },
+  "006 - Prompt engineering as a new 21st century skill.pdf": {
+    "title": "Prompt engineering as a new 21st century skill",
+    "status": 200,
+    "latency_s": 0.415,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 3,
+    "sources": [
+      "006 - Prompt engineering as a new 21st century skill.pdf",
+      "006 - Prompt engineering as a new 21st century skill.pdf",
+      "016 - A Systematic Survey of Prompt Engineering in Large Language Models Techniques and Applications.pdf",
+      "016 - A Systematic Survey of Prompt Engineering in Large Language Models Techniques and Applications.pdf",
+      "006 - Prompt engineering as a new 21st century skill.pdf"
+    ]
+  },
+  "007 - A Systematic Analysis of the Impact of Persona Steering on LLM Capabilities.pdf": {
+    "title": "A Systematic Analysis of the Impact of Persona Steering on LLM Capabilities",
+    "status": 200,
+    "latency_s": 0.488,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "007 - A Systematic Analysis of the Impact of Persona Steering on LLM Capabilities.pdf",
+      "007 - A Systematic Analysis of the Impact of Persona Steering on LLM Capabilities.pdf",
+      "007 - A Systematic Analysis of the Impact of Persona Steering on LLM Capabilities.pdf",
+      "007 - A Systematic Analysis of the Impact of Persona Steering on LLM Capabilities.pdf",
+      "007 - A Systematic Analysis of the Impact of Persona Steering on LLM Capabilities.pdf"
+    ]
+  },
+  "008 - A Survey on Large Language Model based Autonomous Agents.pdf": {
+    "title": "A Survey on Large Language Model based Autonomous Agents",
+    "status": 200,
+    "latency_s": 0.428,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "008 - A Survey on Large Language Model based Autonomous Agents.pdf",
+      "008 - A Survey on Large Language Model based Autonomous Agents.pdf",
+      "008 - A Survey on Large Language Model based Autonomous Agents.pdf",
+      "008 - A Survey on Large Language Model based Autonomous Agents.pdf",
+      "008 - A Survey on Large Language Model based Autonomous Agents.pdf"
+    ]
+  },
+  "009 - A qualitative shift in AI capabilities.pdf": {
+    "title": "A qualitative shift in AI capabilities",
+    "status": 200,
+    "latency_s": 0.524,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 3,
+    "sources": [
+      "009 - A qualitative shift in AI capabilities.pdf",
+      "022 - Re-examining Whether, Why, and How Human-AI Interaction Is Uniquely Difficult to Design.pdf",
+      "009 - A qualitative shift in AI capabilities.pdf",
+      "009 - A qualitative shift in AI capabilities.pdf",
+      "022 - Re-examining Whether, Why, and How Human-AI Interaction Is Uniquely Difficult to Design.pdf"
+    ]
+  },
+  "010 - Measuring AI agent autonomy in practice.pdf": {
+    "title": "Measuring AI agent autonomy in practice",
+    "status": 200,
+    "latency_s": 0.427,
+    "found": true,
+    "rank": 2,
+    "chunks_from_paper": 1,
+    "sources": [
+      "119 - Agents of Chaos.pdf",
+      "010 - Measuring AI agent autonomy in practice.pdf",
+      "120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf",
+      "008 - A Survey on Large Language Model based Autonomous Agents.pdf",
+      "119 - Agents of Chaos.pdf"
+    ]
+  },
+  "011 - Toward Efficient Agents Memory, Tool learning, and Planning.pdf": {
+    "title": "Toward Efficient Agents Memory, Tool learning, and Planning",
+    "status": 200,
+    "latency_s": 0.457,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "011 - Toward Efficient Agents Memory, Tool learning, and Planning.pdf",
+      "011 - Toward Efficient Agents Memory, Tool learning, and Planning.pdf",
+      "011 - Toward Efficient Agents Memory, Tool learning, and Planning.pdf",
+      "011 - Toward Efficient Agents Memory, Tool learning, and Planning.pdf",
+      "011 - Toward Efficient Agents Memory, Tool learning, and Planning.pdf"
+    ]
+  },
+  "012 - A warning about ‘model welfare’.pdf": {
+    "title": "A warning about ‘model welfare’",
+    "status": 200,
+    "latency_s": 0.462,
+    "found": false,
+    "rank": null,
+    "chunks_from_paper": 0,
+    "sources": [
+      "182 - The Ethics of Advanced AI Assistants.pdf",
+      "157 - Sleeper Agents Training Deceptive LLMs that Persist Through Safety Training.pdf",
+      "157 - Sleeper Agents Training Deceptive LLMs that Persist Through Safety Training.pdf",
+      "157 - Sleeper Agents Training Deceptive LLMs that Persist Through Safety Training.pdf",
+      "047 - AgentBreeder Mitigating the AI Safety Risks of Multi-Agent Scaffolds via Self-Improvement.pdf"
+    ]
+  },
+  "013 - The Value of Prompting Skills.pdf": {
+    "title": "The Value of Prompting Skills",
+    "status": 200,
+    "latency_s": 0.451,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "013 - The Value of Prompting Skills.pdf",
+      "013 - The Value of Prompting Skills.pdf",
+      "013 - The Value of Prompting Skills.pdf",
+      "013 - The Value of Prompting Skills.pdf",
+      "013 - The Value of Prompting Skills.pdf"
+    ]
+  },
+  "014 - Kimi K2.5 Visual Agentic Intelligence.pdf": {
+    "title": "Kimi K2.5 Visual Agentic Intelligence",
+    "status": 200,
+    "latency_s": 0.435,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "014 - Kimi K2.5 Visual Agentic Intelligence.pdf",
+      "014 - Kimi K2.5 Visual Agentic Intelligence.pdf",
+      "014 - Kimi K2.5 Visual Agentic Intelligence.pdf",
+      "014 - Kimi K2.5 Visual Agentic Intelligence.pdf",
+      "014 - Kimi K2.5 Visual Agentic Intelligence.pdf"
+    ]
+  },
+  "015 - Agentic AI A Comprehensive Survey of Architectures, Applications, and Future Directions.pdf": {
+    "title": "Agentic AI A Comprehensive Survey of Architectures, Applications, and Future Directions",
+    "status": 200,
+    "latency_s": 0.416,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "015 - Agentic AI A Comprehensive Survey of Architectures, Applications, and Future Directions.pdf",
+      "015 - Agentic AI A Comprehensive Survey of Architectures, Applications, and Future Directions.pdf",
+      "015 - Agentic AI A Comprehensive Survey of Architectures, Applications, and Future Directions.pdf",
+      "015 - Agentic AI A Comprehensive Survey of Architectures, Applications, and Future Directions.pdf",
+      "015 - Agentic AI A Comprehensive Survey of Architectures, Applications, and Future Directions.pdf"
+    ]
+  },
+  "016 - A Systematic Survey of Prompt Engineering in Large Language Models Techniques and Applications.pdf": {
+    "title": "A Systematic Survey of Prompt Engineering in Large Language Models Techniques and Applications",
+    "status": 200,
+    "latency_s": 0.408,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "016 - A Systematic Survey of Prompt Engineering in Large Language Models Techniques and Applications.pdf",
+      "016 - A Systematic Survey of Prompt Engineering in Large Language Models Techniques and Applications.pdf",
+      "016 - A Systematic Survey of Prompt Engineering in Large Language Models Techniques and Applications.pdf",
+      "016 - A Systematic Survey of Prompt Engineering in Large Language Models Techniques and Applications.pdf",
+      "016 - A Systematic Survey of Prompt Engineering in Large Language Models Techniques and Applications.pdf"
+    ]
+  },
+  "017 - ReAct Synergizing Reasoning and Acting in Language Models.pdf": {
+    "title": "ReAct Synergizing Reasoning and Acting in Language Models",
+    "status": 200,
+    "latency_s": 0.456,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "037 - ReAct Synergizing Reasoning and Acting in Language Models.pdf",
+      "017 - ReAct Synergizing Reasoning and Acting in Language Models.pdf",
+      "017 - ReAct Synergizing Reasoning and Acting in Language Models.pdf",
+      "037 - ReAct Synergizing Reasoning and Acting in Language Models.pdf",
+      "037 - ReAct Synergizing Reasoning and Acting in Language Models.pdf"
+    ]
+  },
+  "018 - What Should We Engineer in Prompts.pdf": {
+    "title": "What Should We Engineer in Prompts",
+    "status": 200,
+    "latency_s": 0.449,
+    "found": true,
+    "rank": 2,
+    "chunks_from_paper": 1,
+    "sources": [
+      "016 - A Systematic Survey of Prompt Engineering in Large Language Models Techniques and Applications.pdf",
+      "018 - What Should We Engineer in Prompts.pdf",
+      "016 - A Systematic Survey of Prompt Engineering in Large Language Models Techniques and Applications.pdf",
+      "016 - A Systematic Survey of Prompt Engineering in Large Language Models Techniques and Applications.pdf",
+      "016 - A Systematic Survey of Prompt Engineering in Large Language Models Techniques and Applications.pdf"
+    ]
+  },
+  "019 - On the Brittle Foundations of ReAct Prompting for Agentic Large Language Models.pdf": {
+    "title": "On the Brittle Foundations of ReAct Prompting for Agentic Large Language Models",
+    "status": 200,
+    "latency_s": 0.45,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 4,
+    "sources": [
+      "019 - On the Brittle Foundations of ReAct Prompting for Agentic Large Language Models.pdf",
+      "019 - On the Brittle Foundations of ReAct Prompting for Agentic Large Language Models.pdf",
+      "019 - On the Brittle Foundations of ReAct Prompting for Agentic Large Language Models.pdf",
+      "019 - On the Brittle Foundations of ReAct Prompting for Agentic Large Language Models.pdf",
+      "016 - A Systematic Survey of Prompt Engineering in Large Language Models Techniques and Applications.pdf"
+    ]
+  },
+  "020 - When combinations of humans and AI are useful A systematic review and meta-analysis.pdf": {
+    "title": "When combinations of humans and AI are useful A systematic review and meta-analysis",
+    "status": 200,
+    "latency_s": 0.458,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "020 - When combinations of humans and AI are useful A systematic review and meta-analysis.pdf",
+      "020 - When combinations of humans and AI are useful A systematic review and meta-analysis.pdf",
+      "020 - When combinations of humans and AI are useful A systematic review and meta-analysis.pdf",
+      "020 - When combinations of humans and AI are useful A systematic review and meta-analysis.pdf",
+      "020 - When combinations of humans and AI are useful A systematic review and meta-analysis.pdf"
+    ]
+  },
+  "021 - Guidelines for Human-AI Interaction.pdf": {
+    "title": "Guidelines for Human-AI Interaction",
+    "status": 200,
+    "latency_s": 0.397,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "021 - Guidelines for Human-AI Interaction.pdf",
+      "021 - Guidelines for Human-AI Interaction.pdf",
+      "021 - Guidelines for Human-AI Interaction.pdf",
+      "021 - Guidelines for Human-AI Interaction.pdf",
+      "021 - Guidelines for Human-AI Interaction.pdf"
+    ]
+  },
+  "022 - Re-examining Whether, Why, and How Human-AI Interaction Is Uniquely Difficult to Design.pdf": {
+    "title": "Re-examining Whether, Why, and How Human-AI Interaction Is Uniquely Difficult to Design",
+    "status": 200,
+    "latency_s": 0.487,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "022 - Re-examining Whether, Why, and How Human-AI Interaction Is Uniquely Difficult to Design.pdf",
+      "022 - Re-examining Whether, Why, and How Human-AI Interaction Is Uniquely Difficult to Design.pdf",
+      "022 - Re-examining Whether, Why, and How Human-AI Interaction Is Uniquely Difficult to Design.pdf",
+      "022 - Re-examining Whether, Why, and How Human-AI Interaction Is Uniquely Difficult to Design.pdf",
+      "022 - Re-examining Whether, Why, and How Human-AI Interaction Is Uniquely Difficult to Design.pdf"
+    ]
+  },
+  "023 - A model for types and levels of human interaction with automation.pdf": {
+    "title": "A model for types and levels of human interaction with automation",
+    "status": 200,
+    "latency_s": 0.502,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "023 - A model for types and levels of human interaction with automation.pdf",
+      "023 - A model for types and levels of human interaction with automation.pdf",
+      "023 - A model for types and levels of human interaction with automation.pdf",
+      "023 - A model for types and levels of human interaction with automation.pdf",
+      "023 - A model for types and levels of human interaction with automation.pdf"
+    ]
+  },
+  "024 - The Metacognitive Demands and Opportunities of Generative AI.pdf": {
+    "title": "The Metacognitive Demands and Opportunities of Generative AI",
+    "status": 200,
+    "latency_s": 0.525,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "024 - The Metacognitive Demands and Opportunities of Generative AI.pdf",
+      "024 - The Metacognitive Demands and Opportunities of Generative AI.pdf",
+      "024 - The Metacognitive Demands and Opportunities of Generative AI.pdf",
+      "024 - The Metacognitive Demands and Opportunities of Generative AI.pdf",
+      "024 - The Metacognitive Demands and Opportunities of Generative AI.pdf"
+    ]
+  },
+  "025 - Towards Mutual Theory of Mind in Human-AI Interaction.pdf": {
+    "title": "Towards Mutual Theory of Mind in Human-AI Interaction",
+    "status": 200,
+    "latency_s": 0.416,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "025 - Towards Mutual Theory of Mind in Human-AI Interaction.pdf",
+      "025 - Towards Mutual Theory of Mind in Human-AI Interaction.pdf",
+      "025 - Towards Mutual Theory of Mind in Human-AI Interaction.pdf",
+      "025 - Towards Mutual Theory of Mind in Human-AI Interaction.pdf",
+      "025 - Towards Mutual Theory of Mind in Human-AI Interaction.pdf"
+    ]
+  },
+  "026 - Artificial intelligence and the future of work: Human-AI symbiosis in organizational decision making.pdf": {
+    "title": "Artificial intelligence and the future of work: Human-AI symbiosis in organizational decision making",
+    "status": 200,
+    "latency_s": 0.442,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "026 - Artificial intelligence and the future of work: Human-AI symbiosis in organizational decision making.pdf",
+      "026 - Artificial intelligence and the future of work: Human-AI symbiosis in organizational decision making.pdf",
+      "026 - Artificial intelligence and the future of work: Human-AI symbiosis in organizational decision making.pdf",
+      "026 - Artificial intelligence and the future of work: Human-AI symbiosis in organizational decision making.pdf",
+      "026 - Artificial intelligence and the future of work: Human-AI symbiosis in organizational decision making.pdf"
+    ]
+  },
+  "027 - On the Theoretical Limitations of Embedding-Based Retrieval.pdf": {
+    "title": "On the Theoretical Limitations of Embedding-Based Retrieval",
+    "status": 200,
+    "latency_s": 0.414,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "027 - On the Theoretical Limitations of Embedding-Based Retrieval.pdf",
+      "027 - On the Theoretical Limitations of Embedding-Based Retrieval.pdf",
+      "027 - On the Theoretical Limitations of Embedding-Based Retrieval.pdf",
+      "027 - On the Theoretical Limitations of Embedding-Based Retrieval.pdf",
+      "027 - On the Theoretical Limitations of Embedding-Based Retrieval.pdf"
+    ]
+  },
+  "028 - Precise Zero-Shot Dense Retrieval without Relevance Labels.pdf": {
+    "title": "Precise Zero-Shot Dense Retrieval without Relevance Labels",
+    "status": 200,
+    "latency_s": 0.4,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "028 - Precise Zero-Shot Dense Retrieval without Relevance Labels.pdf",
+      "039 - Precise Zero-Shot Dense Retrieval without Relevance Labels.pdf",
+      "028 - Precise Zero-Shot Dense Retrieval without Relevance Labels.pdf",
+      "039 - Precise Zero-Shot Dense Retrieval without Relevance Labels.pdf",
+      "039 - Precise Zero-Shot Dense Retrieval without Relevance Labels.pdf"
+    ]
+  },
+  "029 - Sufficient Context.pdf": {
+    "title": "Sufficient Context",
+    "status": 200,
+    "latency_s": 0.784,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "029 - Sufficient Context.pdf",
+      "029 - Sufficient Context.pdf",
+      "029 - Sufficient Context.pdf",
+      "029 - Sufficient Context.pdf",
+      "029 - Sufficient Context.pdf"
+    ]
+  },
+  "030 - Language Models Do Not Embed Numbers Continuously.pdf": {
+    "title": "Language Models Do Not Embed Numbers Continuously",
+    "status": 200,
+    "latency_s": 0.629,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "030 - Language Models Do Not Embed Numbers Continuously.pdf",
+      "030 - Language Models Do Not Embed Numbers Continuously.pdf",
+      "030 - Language Models Do Not Embed Numbers Continuously.pdf",
+      "030 - Language Models Do Not Embed Numbers Continuously.pdf",
+      "030 - Language Models Do Not Embed Numbers Continuously.pdf"
+    ]
+  },
+  "031 - R-WoM Retrieval-augmented World Model For Computer-use Agents.pdf": {
+    "title": "R-WoM Retrieval-augmented World Model For Computer-use Agents",
+    "status": 200,
+    "latency_s": 0.501,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "031 - R-WoM Retrieval-augmented World Model For Computer-use Agents.pdf",
+      "031 - R-WoM Retrieval-augmented World Model For Computer-use Agents.pdf",
+      "031 - R-WoM Retrieval-augmented World Model For Computer-use Agents.pdf",
+      "031 - R-WoM Retrieval-augmented World Model For Computer-use Agents.pdf",
+      "031 - R-WoM Retrieval-augmented World Model For Computer-use Agents.pdf"
+    ]
+  },
+  "032 - The Landscape of Emerging AI Agent Architectures for Reasoning, Planning, and Tool Calling A Survey.pdf": {
+    "title": "The Landscape of Emerging AI Agent Architectures for Reasoning, Planning, and Tool Calling A Survey",
+    "status": 200,
+    "latency_s": 0.484,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "032 - The Landscape of Emerging AI Agent Architectures for Reasoning, Planning, and Tool Calling A Survey.pdf",
+      "032 - The Landscape of Emerging AI Agent Architectures for Reasoning, Planning, and Tool Calling A Survey.pdf",
+      "032 - The Landscape of Emerging AI Agent Architectures for Reasoning, Planning, and Tool Calling A Survey.pdf",
+      "032 - The Landscape of Emerging AI Agent Architectures for Reasoning, Planning, and Tool Calling A Survey.pdf",
+      "032 - The Landscape of Emerging AI Agent Architectures for Reasoning, Planning, and Tool Calling A Survey.pdf"
+    ]
+  },
+  "033 - A practical guide to building agents.pdf": {
+    "title": "A practical guide to building agents",
+    "status": 200,
+    "latency_s": 0.411,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 3,
+    "sources": [
+      "033 - A practical guide to building agents.pdf",
+      "034 - Building effective agents.pdf",
+      "034 - Building effective agents.pdf",
+      "033 - A practical guide to building agents.pdf",
+      "033 - A practical guide to building agents.pdf"
+    ]
+  },
+  "034 - Building effective agents.pdf": {
+    "title": "Building effective agents",
+    "status": 200,
+    "latency_s": 0.408,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 2,
+    "sources": [
+      "034 - Building effective agents.pdf",
+      "033 - A practical guide to building agents.pdf",
+      "034 - Building effective agents.pdf",
+      "033 - A practical guide to building agents.pdf",
+      "033 - A practical guide to building agents.pdf"
+    ]
+  },
+  "035 - Agent Design Patterns for Assistance Systems in various Domains.pdf": {
+    "title": "Agent Design Patterns for Assistance Systems in various Domains",
+    "status": 200,
+    "latency_s": 0.372,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "035 - Agent Design Patterns for Assistance Systems in various Domains.pdf",
+      "035 - Agent Design Patterns for Assistance Systems in various Domains.pdf",
+      "035 - Agent Design Patterns for Assistance Systems in various Domains.pdf",
+      "035 - Agent Design Patterns for Assistance Systems in various Domains.pdf",
+      "035 - Agent Design Patterns for Assistance Systems in various Domains.pdf"
+    ]
+  },
+  "036 - Plan-and-Act Improving Planning of Agents for Long-Horizon Tasks.pdf": {
+    "title": "Plan-and-Act Improving Planning of Agents for Long-Horizon Tasks",
+    "status": 200,
+    "latency_s": 0.646,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "036 - Plan-and-Act Improving Planning of Agents for Long-Horizon Tasks.pdf",
+      "036 - Plan-and-Act Improving Planning of Agents for Long-Horizon Tasks.pdf",
+      "036 - Plan-and-Act Improving Planning of Agents for Long-Horizon Tasks.pdf",
+      "036 - Plan-and-Act Improving Planning of Agents for Long-Horizon Tasks.pdf",
+      "036 - Plan-and-Act Improving Planning of Agents for Long-Horizon Tasks.pdf"
+    ]
+  },
+  "037 - ReAct Synergizing Reasoning and Acting in Language Models.pdf": {
+    "title": "ReAct Synergizing Reasoning and Acting in Language Models",
+    "status": 200,
+    "latency_s": 0.485,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "037 - ReAct Synergizing Reasoning and Acting in Language Models.pdf",
+      "017 - ReAct Synergizing Reasoning and Acting in Language Models.pdf",
+      "037 - ReAct Synergizing Reasoning and Acting in Language Models.pdf",
+      "017 - ReAct Synergizing Reasoning and Acting in Language Models.pdf",
+      "017 - ReAct Synergizing Reasoning and Acting in Language Models.pdf"
+    ]
+  },
+  "038 - Reflexion Language Agents with Verbal Reinforcement Learning.pdf": {
+    "title": "Reflexion Language Agents with Verbal Reinforcement Learning",
+    "status": 200,
+    "latency_s": 0.576,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "038 - Reflexion Language Agents with Verbal Reinforcement Learning.pdf",
+      "038 - Reflexion Language Agents with Verbal Reinforcement Learning.pdf",
+      "038 - Reflexion Language Agents with Verbal Reinforcement Learning.pdf",
+      "038 - Reflexion Language Agents with Verbal Reinforcement Learning.pdf",
+      "038 - Reflexion Language Agents with Verbal Reinforcement Learning.pdf"
+    ]
+  },
+  "039 - Precise Zero-Shot Dense Retrieval without Relevance Labels.pdf": {
+    "title": "Precise Zero-Shot Dense Retrieval without Relevance Labels",
+    "status": 200,
+    "latency_s": 0.512,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "028 - Precise Zero-Shot Dense Retrieval without Relevance Labels.pdf",
+      "039 - Precise Zero-Shot Dense Retrieval without Relevance Labels.pdf",
+      "039 - Precise Zero-Shot Dense Retrieval without Relevance Labels.pdf",
+      "028 - Precise Zero-Shot Dense Retrieval without Relevance Labels.pdf",
+      "028 - Precise Zero-Shot Dense Retrieval without Relevance Labels.pdf"
+    ]
+  },
+  "040 - RAAS LLM Agentic System Architecture Search with GRPO.pdf": {
+    "title": "RAAS LLM Agentic System Architecture Search with GRPO",
+    "status": 200,
+    "latency_s": 0.852,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "040 - RAAS LLM Agentic System Architecture Search with GRPO.pdf",
+      "040 - RAAS LLM Agentic System Architecture Search with GRPO.pdf",
+      "040 - RAAS LLM Agentic System Architecture Search with GRPO.pdf",
+      "040 - RAAS LLM Agentic System Architecture Search with GRPO.pdf",
+      "040 - RAAS LLM Agentic System Architecture Search with GRPO.pdf"
+    ]
+  },
+  "041 - ReWOO Decoupling Reasoning from Observations for Efficient Augmented Language Models.pdf": {
+    "title": "ReWOO Decoupling Reasoning from Observations for Efficient Augmented Language Models",
+    "status": 200,
+    "latency_s": 1.129,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "041 - ReWOO Decoupling Reasoning from Observations for Efficient Augmented Language Models.pdf",
+      "041 - ReWOO Decoupling Reasoning from Observations for Efficient Augmented Language Models.pdf",
+      "041 - ReWOO Decoupling Reasoning from Observations for Efficient Augmented Language Models.pdf",
+      "041 - ReWOO Decoupling Reasoning from Observations for Efficient Augmented Language Models.pdf",
+      "041 - ReWOO Decoupling Reasoning from Observations for Efficient Augmented Language Models.pdf"
+    ]
+  },
+  "042 - Self-Compacting Language Model Agents.pdf": {
+    "title": "Self-Compacting Language Model Agents",
+    "status": 200,
+    "latency_s": 0.522,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 4,
+    "sources": [
+      "042 - Self-Compacting Language Model Agents.pdf",
+      "042 - Self-Compacting Language Model Agents.pdf",
+      "042 - Self-Compacting Language Model Agents.pdf",
+      "042 - Self-Compacting Language Model Agents.pdf",
+      "118 - RedAgent.pdf"
+    ]
+  },
+  "043 - Agent Harness for Large Language Model Agents.pdf": {
+    "title": "Agent Harness for Large Language Model Agents",
+    "status": 200,
+    "latency_s": 0.406,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "043 - Agent Harness for Large Language Model Agents.pdf",
+      "058 - Agent Harness for Large Language Model Agents.pdf",
+      "043 - Agent Harness for Large Language Model Agents.pdf",
+      "058 - Agent Harness for Large Language Model Agents.pdf",
+      "043 - Agent Harness for Large Language Model Agents.pdf"
+    ]
+  },
+  "044 - Meta-Harness End-to-End Optimization of Model Harnesses.pdf": {
+    "title": "Meta-Harness End-to-End Optimization of Model Harnesses",
+    "status": 200,
+    "latency_s": 0.458,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 4,
+    "sources": [
+      "044 - Meta-Harness End-to-End Optimization of Model Harnesses.pdf",
+      "044 - Meta-Harness End-to-End Optimization of Model Harnesses.pdf",
+      "044 - Meta-Harness End-to-End Optimization of Model Harnesses.pdf",
+      "044 - Meta-Harness End-to-End Optimization of Model Harnesses.pdf",
+      "058 - Agent Harness for Large Language Model Agents.pdf"
+    ]
+  },
+  "045 - Agentless.pdf": {
+    "title": "Agentless",
+    "status": 200,
+    "latency_s": 0.416,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "045 - Agentless.pdf",
+      "045 - Agentless.pdf",
+      "045 - Agentless.pdf",
+      "045 - Agentless.pdf",
+      "045 - Agentless.pdf"
+    ]
+  },
+  "046 - Automated Design of Agentic Systems.pdf": {
+    "title": "Automated Design of Agentic Systems",
+    "status": 200,
+    "latency_s": 0.42,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "046 - Automated Design of Agentic Systems.pdf",
+      "046 - Automated Design of Agentic Systems.pdf",
+      "046 - Automated Design of Agentic Systems.pdf",
+      "046 - Automated Design of Agentic Systems.pdf",
+      "046 - Automated Design of Agentic Systems.pdf"
+    ]
+  },
+  "047 - AgentBreeder Mitigating the AI Safety Risks of Multi-Agent Scaffolds via Self-Improvement.pdf": {
+    "title": "AgentBreeder Mitigating the AI Safety Risks of Multi-Agent Scaffolds via Self-Improvement",
+    "status": 200,
+    "latency_s": 0.368,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "047 - AgentBreeder Mitigating the AI Safety Risks of Multi-Agent Scaffolds via Self-Improvement.pdf",
+      "047 - AgentBreeder Mitigating the AI Safety Risks of Multi-Agent Scaffolds via Self-Improvement.pdf",
+      "047 - AgentBreeder Mitigating the AI Safety Risks of Multi-Agent Scaffolds via Self-Improvement.pdf",
+      "047 - AgentBreeder Mitigating the AI Safety Risks of Multi-Agent Scaffolds via Self-Improvement.pdf",
+      "047 - AgentBreeder Mitigating the AI Safety Risks of Multi-Agent Scaffolds via Self-Improvement.pdf"
+    ]
+  },
+  "048 - CliffSearch Structured Agentic Co-Evolution over Theory and Code for Scientific Algorithm Discovery.pdf": {
+    "title": "CliffSearch Structured Agentic Co-Evolution over Theory and Code for Scientific Algorithm Discovery",
+    "status": 200,
+    "latency_s": 0.479,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "048 - CliffSearch Structured Agentic Co-Evolution over Theory and Code for Scientific Algorithm Discovery.pdf",
+      "048 - CliffSearch Structured Agentic Co-Evolution over Theory and Code for Scientific Algorithm Discovery.pdf",
+      "048 - CliffSearch Structured Agentic Co-Evolution over Theory and Code for Scientific Algorithm Discovery.pdf",
+      "048 - CliffSearch Structured Agentic Co-Evolution over Theory and Code for Scientific Algorithm Discovery.pdf",
+      "048 - CliffSearch Structured Agentic Co-Evolution over Theory and Code for Scientific Algorithm Discovery.pdf"
+    ]
+  },
+  "049 - AgentSquare Automatic LLM Agent Search in Modular Design Space.pdf": {
+    "title": "AgentSquare Automatic LLM Agent Search in Modular Design Space",
+    "status": 200,
+    "latency_s": 0.412,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "049 - AgentSquare Automatic LLM Agent Search in Modular Design Space.pdf",
+      "049 - AgentSquare Automatic LLM Agent Search in Modular Design Space.pdf",
+      "049 - AgentSquare Automatic LLM Agent Search in Modular Design Space.pdf",
+      "049 - AgentSquare Automatic LLM Agent Search in Modular Design Space.pdf",
+      "049 - AgentSquare Automatic LLM Agent Search in Modular Design Space.pdf"
+    ]
+  },
+  "050 - ABSTRAL Automatic Design of Multi-Agent Systems Through Iterative Refinement and Topology Optimization.pdf": {
+    "title": "ABSTRAL Automatic Design of Multi-Agent Systems Through Iterative Refinement and Topology Optimization",
+    "status": 200,
+    "latency_s": 0.434,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 3,
+    "sources": [
+      "050 - ABSTRAL Automatic Design of Multi-Agent Systems Through Iterative Refinement and Topology Optimization.pdf",
+      "050 - ABSTRAL Automatic Design of Multi-Agent Systems Through Iterative Refinement and Topology Optimization.pdf",
+      "047 - AgentBreeder Mitigating the AI Safety Risks of Multi-Agent Scaffolds via Self-Improvement.pdf",
+      "050 - ABSTRAL Automatic Design of Multi-Agent Systems Through Iterative Refinement and Topology Optimization.pdf",
+      "046 - Automated Design of Agentic Systems.pdf"
+    ]
+  },
+  "051 - Agentic Context Engineering Evolving Contexts for Self-Improving Language Models.pdf": {
+    "title": "Agentic Context Engineering Evolving Contexts for Self-Improving Language Models",
+    "status": 200,
+    "latency_s": 0.387,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 4,
+    "sources": [
+      "051 - Agentic Context Engineering Evolving Contexts for Self-Improving Language Models.pdf",
+      "145 - Stop Comparing LLM Agents Without Disclosing the Harness.pdf",
+      "051 - Agentic Context Engineering Evolving Contexts for Self-Improving Language Models.pdf",
+      "051 - Agentic Context Engineering Evolving Contexts for Self-Improving Language Models.pdf",
+      "051 - Agentic Context Engineering Evolving Contexts for Self-Improving Language Models.pdf"
+    ]
+  },
+  "052 - Creating General User Models from Computer Use.pdf": {
+    "title": "Creating General User Models from Computer Use",
+    "status": 200,
+    "latency_s": 0.434,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "052 - Creating General User Models from Computer Use.pdf",
+      "052 - Creating General User Models from Computer Use.pdf",
+      "052 - Creating General User Models from Computer Use.pdf",
+      "052 - Creating General User Models from Computer Use.pdf",
+      "052 - Creating General User Models from Computer Use.pdf"
+    ]
+  },
+  "053 - Experience-Driven Exploration for Efficient API-Free AI Agents.pdf": {
+    "title": "Experience-Driven Exploration for Efficient API-Free AI Agents",
+    "status": 200,
+    "latency_s": 0.491,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "053 - Experience-Driven Exploration for Efficient API-Free AI Agents.pdf",
+      "053 - Experience-Driven Exploration for Efficient API-Free AI Agents.pdf",
+      "053 - Experience-Driven Exploration for Efficient API-Free AI Agents.pdf",
+      "053 - Experience-Driven Exploration for Efficient API-Free AI Agents.pdf",
+      "053 - Experience-Driven Exploration for Efficient API-Free AI Agents.pdf"
+    ]
+  },
+  "054 - Lumine An Open Recipe for Building Generalist Agents in 3D Open Worlds.pdf": {
+    "title": "Lumine An Open Recipe for Building Generalist Agents in 3D Open Worlds",
+    "status": 200,
+    "latency_s": 0.512,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "054 - Lumine An Open Recipe for Building Generalist Agents in 3D Open Worlds.pdf",
+      "054 - Lumine An Open Recipe for Building Generalist Agents in 3D Open Worlds.pdf",
+      "054 - Lumine An Open Recipe for Building Generalist Agents in 3D Open Worlds.pdf",
+      "054 - Lumine An Open Recipe for Building Generalist Agents in 3D Open Worlds.pdf",
+      "054 - Lumine An Open Recipe for Building Generalist Agents in 3D Open Worlds.pdf"
+    ]
+  },
+  "055 - Leveraging HyDE and RAG in Gemma LLM Framework for Enlightened Deep Learning Chatbots.pdf": {
+    "title": "Leveraging HyDE and RAG in Gemma LLM Framework for Enlightened Deep Learning Chatbots",
+    "status": 200,
+    "latency_s": 0.49,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "055 - Leveraging HyDE and RAG in Gemma LLM Framework for Enlightened Deep Learning Chatbots.pdf",
+      "055 - Leveraging HyDE and RAG in Gemma LLM Framework for Enlightened Deep Learning Chatbots.pdf",
+      "055 - Leveraging HyDE and RAG in Gemma LLM Framework for Enlightened Deep Learning Chatbots.pdf",
+      "055 - Leveraging HyDE and RAG in Gemma LLM Framework for Enlightened Deep Learning Chatbots.pdf",
+      "055 - Leveraging HyDE and RAG in Gemma LLM Framework for Enlightened Deep Learning Chatbots.pdf"
+    ]
+  },
+  "056 - ReasoningBank Scaling Agent Self-Evolving with Reasoning Memory.pdf": {
+    "title": "ReasoningBank Scaling Agent Self-Evolving with Reasoning Memory",
+    "status": 200,
+    "latency_s": 0.367,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "056 - ReasoningBank Scaling Agent Self-Evolving with Reasoning Memory.pdf",
+      "056 - ReasoningBank Scaling Agent Self-Evolving with Reasoning Memory.pdf",
+      "056 - ReasoningBank Scaling Agent Self-Evolving with Reasoning Memory.pdf",
+      "056 - ReasoningBank Scaling Agent Self-Evolving with Reasoning Memory.pdf",
+      "056 - ReasoningBank Scaling Agent Self-Evolving with Reasoning Memory.pdf"
+    ]
+  },
+  "057 - HERMES Towards Efficient and Verifiable Mathematical Reasoning in LLMs.pdf": {
+    "title": "HERMES Towards Efficient and Verifiable Mathematical Reasoning in LLMs",
+    "status": 200,
+    "latency_s": 0.479,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "057 - HERMES Towards Efficient and Verifiable Mathematical Reasoning in LLMs.pdf",
+      "057 - HERMES Towards Efficient and Verifiable Mathematical Reasoning in LLMs.pdf",
+      "057 - HERMES Towards Efficient and Verifiable Mathematical Reasoning in LLMs.pdf",
+      "057 - HERMES Towards Efficient and Verifiable Mathematical Reasoning in LLMs.pdf",
+      "057 - HERMES Towards Efficient and Verifiable Mathematical Reasoning in LLMs.pdf"
+    ]
+  },
+  "058 - Agent Harness for Large Language Model Agents.pdf": {
+    "title": "Agent Harness for Large Language Model Agents",
+    "status": 200,
+    "latency_s": 0.521,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "043 - Agent Harness for Large Language Model Agents.pdf",
+      "058 - Agent Harness for Large Language Model Agents.pdf",
+      "043 - Agent Harness for Large Language Model Agents.pdf",
+      "058 - Agent Harness for Large Language Model Agents.pdf",
+      "043 - Agent Harness for Large Language Model Agents.pdf"
+    ]
+  },
+  "059 - Learning from Online Videos at Inference Time for Computer-Use Agents.pdf": {
+    "title": "Learning from Online Videos at Inference Time for Computer-Use Agents",
+    "status": 200,
+    "latency_s": 0.513,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "059 - Learning from Online Videos at Inference Time for Computer-Use Agents.pdf",
+      "059 - Learning from Online Videos at Inference Time for Computer-Use Agents.pdf",
+      "059 - Learning from Online Videos at Inference Time for Computer-Use Agents.pdf",
+      "059 - Learning from Online Videos at Inference Time for Computer-Use Agents.pdf",
+      "059 - Learning from Online Videos at Inference Time for Computer-Use Agents.pdf"
+    ]
+  },
+  "060 - Division-of-Thoughts Harnessing Hybrid Language Model Synergy for Efficient On-Device Agents.pdf": {
+    "title": "Division-of-Thoughts Harnessing Hybrid Language Model Synergy for Efficient On-Device Agents",
+    "status": 200,
+    "latency_s": 0.41,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "060 - Division-of-Thoughts Harnessing Hybrid Language Model Synergy for Efficient On-Device Agents.pdf",
+      "060 - Division-of-Thoughts Harnessing Hybrid Language Model Synergy for Efficient On-Device Agents.pdf",
+      "060 - Division-of-Thoughts Harnessing Hybrid Language Model Synergy for Efficient On-Device Agents.pdf",
+      "060 - Division-of-Thoughts Harnessing Hybrid Language Model Synergy for Efficient On-Device Agents.pdf",
+      "060 - Division-of-Thoughts Harnessing Hybrid Language Model Synergy for Efficient On-Device Agents.pdf"
+    ]
+  },
+  "061 - Stop Wasting Your Tokens Towards Efficient Runtime Multi-Agent Systems.pdf": {
+    "title": "Stop Wasting Your Tokens Towards Efficient Runtime Multi-Agent Systems",
+    "status": 200,
+    "latency_s": 0.464,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 4,
+    "sources": [
+      "061 - Stop Wasting Your Tokens Towards Efficient Runtime Multi-Agent Systems.pdf",
+      "063 - Towards a Science of Scaling Agent Systems.pdf",
+      "061 - Stop Wasting Your Tokens Towards Efficient Runtime Multi-Agent Systems.pdf",
+      "061 - Stop Wasting Your Tokens Towards Efficient Runtime Multi-Agent Systems.pdf",
+      "061 - Stop Wasting Your Tokens Towards Efficient Runtime Multi-Agent Systems.pdf"
+    ]
+  },
+  "062 - Why Do Multi-Agent LLM Systems Fail.pdf": {
+    "title": "Why Do Multi-Agent LLM Systems Fail",
+    "status": 200,
+    "latency_s": 0.363,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 2,
+    "sources": [
+      "062 - Why Do Multi-Agent LLM Systems Fail.pdf",
+      "062 - Why Do Multi-Agent LLM Systems Fail.pdf",
+      "167 - The Emerged Security and Privacy of LLM Agent A Survey with Case Studies.pdf",
+      "063 - Towards a Science of Scaling Agent Systems.pdf",
+      "167 - The Emerged Security and Privacy of LLM Agent A Survey with Case Studies.pdf"
+    ]
+  },
+  "063 - Towards a Science of Scaling Agent Systems.pdf": {
+    "title": "Towards a Science of Scaling Agent Systems",
+    "status": 200,
+    "latency_s": 0.436,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "063 - Towards a Science of Scaling Agent Systems.pdf",
+      "063 - Towards a Science of Scaling Agent Systems.pdf",
+      "063 - Towards a Science of Scaling Agent Systems.pdf",
+      "063 - Towards a Science of Scaling Agent Systems.pdf",
+      "063 - Towards a Science of Scaling Agent Systems.pdf"
+    ]
+  },
+  "064 - AutoGen Enabling Next-Gen LLM Applications via Multi-Agent Conversation Framework.pdf": {
+    "title": "AutoGen Enabling Next-Gen LLM Applications via Multi-Agent Conversation Framework",
+    "status": 200,
+    "latency_s": 0.449,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "064 - AutoGen Enabling Next-Gen LLM Applications via Multi-Agent Conversation Framework.pdf",
+      "064 - AutoGen Enabling Next-Gen LLM Applications via Multi-Agent Conversation Framework.pdf",
+      "064 - AutoGen Enabling Next-Gen LLM Applications via Multi-Agent Conversation Framework.pdf",
+      "064 - AutoGen Enabling Next-Gen LLM Applications via Multi-Agent Conversation Framework.pdf",
+      "064 - AutoGen Enabling Next-Gen LLM Applications via Multi-Agent Conversation Framework.pdf"
+    ]
+  },
+  "065 - DSPy Compiling Declarative Language Model Calls into Self-Improving Pipelines.pdf": {
+    "title": "DSPy Compiling Declarative Language Model Calls into Self-Improving Pipelines",
+    "status": 200,
+    "latency_s": 0.372,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "065 - DSPy Compiling Declarative Language Model Calls into Self-Improving Pipelines.pdf",
+      "065 - DSPy Compiling Declarative Language Model Calls into Self-Improving Pipelines.pdf",
+      "065 - DSPy Compiling Declarative Language Model Calls into Self-Improving Pipelines.pdf",
+      "065 - DSPy Compiling Declarative Language Model Calls into Self-Improving Pipelines.pdf",
+      "065 - DSPy Compiling Declarative Language Model Calls into Self-Improving Pipelines.pdf"
+    ]
+  },
+  "066 - OctoTools An Agentic Framework with Extensible Tools for Complex Reasoning.pdf": {
+    "title": "OctoTools An Agentic Framework with Extensible Tools for Complex Reasoning",
+    "status": 200,
+    "latency_s": 0.474,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "066 - OctoTools An Agentic Framework with Extensible Tools for Complex Reasoning.pdf",
+      "066 - OctoTools An Agentic Framework with Extensible Tools for Complex Reasoning.pdf",
+      "066 - OctoTools An Agentic Framework with Extensible Tools for Complex Reasoning.pdf",
+      "066 - OctoTools An Agentic Framework with Extensible Tools for Complex Reasoning.pdf",
+      "066 - OctoTools An Agentic Framework with Extensible Tools for Complex Reasoning.pdf"
+    ]
+  },
+  "067 - Intent-Driven Network Management with Multi-Agent LLMs.pdf": {
+    "title": "Intent-Driven Network Management with Multi-Agent LLMs",
+    "status": 200,
+    "latency_s": 0.426,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 4,
+    "sources": [
+      "067 - Intent-Driven Network Management with Multi-Agent LLMs.pdf",
+      "067 - Intent-Driven Network Management with Multi-Agent LLMs.pdf",
+      "167 - The Emerged Security and Privacy of LLM Agent A Survey with Case Studies.pdf",
+      "067 - Intent-Driven Network Management with Multi-Agent LLMs.pdf",
+      "067 - Intent-Driven Network Management with Multi-Agent LLMs.pdf"
+    ]
+  },
+  "068 - Generative Agents Interactive Simulacra of Human Behavior.pdf": {
+    "title": "Generative Agents Interactive Simulacra of Human Behavior",
+    "status": 200,
+    "latency_s": 0.429,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "068 - Generative Agents Interactive Simulacra of Human Behavior.pdf",
+      "068 - Generative Agents Interactive Simulacra of Human Behavior.pdf",
+      "068 - Generative Agents Interactive Simulacra of Human Behavior.pdf",
+      "068 - Generative Agents Interactive Simulacra of Human Behavior.pdf",
+      "068 - Generative Agents Interactive Simulacra of Human Behavior.pdf"
+    ]
+  },
+  "069 - Are LLM Agents Behaviorally Coherent Latent Profiles for Social Simulation.pdf": {
+    "title": "Are LLM Agents Behaviorally Coherent Latent Profiles for Social Simulation",
+    "status": 200,
+    "latency_s": 0.428,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "069 - Are LLM Agents Behaviorally Coherent Latent Profiles for Social Simulation.pdf",
+      "069 - Are LLM Agents Behaviorally Coherent Latent Profiles for Social Simulation.pdf",
+      "069 - Are LLM Agents Behaviorally Coherent Latent Profiles for Social Simulation.pdf",
+      "069 - Are LLM Agents Behaviorally Coherent Latent Profiles for Social Simulation.pdf",
+      "069 - Are LLM Agents Behaviorally Coherent Latent Profiles for Social Simulation.pdf"
+    ]
+  },
+  "070 - LLM Social Simulations Are a Promising Research Method.pdf": {
+    "title": "LLM Social Simulations Are a Promising Research Method",
+    "status": 200,
+    "latency_s": 0.34,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "070 - LLM Social Simulations Are a Promising Research Method.pdf",
+      "070 - LLM Social Simulations Are a Promising Research Method.pdf",
+      "070 - LLM Social Simulations Are a Promising Research Method.pdf",
+      "070 - LLM Social Simulations Are a Promising Research Method.pdf",
+      "070 - LLM Social Simulations Are a Promising Research Method.pdf"
+    ]
+  },
+  "071 - LLM Agents can Autonomously Hack Websites.pdf": {
+    "title": "LLM Agents can Autonomously Hack Websites",
+    "status": 200,
+    "latency_s": 0.364,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "071 - LLM Agents can Autonomously Hack Websites.pdf",
+      "071 - LLM Agents can Autonomously Hack Websites.pdf",
+      "071 - LLM Agents can Autonomously Hack Websites.pdf",
+      "071 - LLM Agents can Autonomously Hack Websites.pdf",
+      "071 - LLM Agents can Autonomously Hack Websites.pdf"
+    ]
+  },
+  "072 - AgentSociety 2 An Integrated Research Environment for Executable Social Science.pdf": {
+    "title": "AgentSociety 2 An Integrated Research Environment for Executable Social Science",
+    "status": 200,
+    "latency_s": 0.462,
+    "found": false,
+    "rank": null,
+    "chunks_from_paper": 0,
+    "sources": [
+      "107 - LLM Agents as Social Scientists A Human–AI Collaborative Platform for Social Science Automation.pdf",
+      "111 - Apodex 1.1 Scaling Agentic Intelligence for Complex Work.pdf",
+      "107 - LLM Agents as Social Scientists A Human–AI Collaborative Platform for Social Science Automation.pdf",
+      "107 - LLM Agents as Social Scientists A Human–AI Collaborative Platform for Social Science Automation.pdf",
+      "107 - LLM Agents as Social Scientists A Human–AI Collaborative Platform for Social Science Automation.pdf"
+    ]
+  },
+  "073 - ChatDev Communicative Agents for Software Development.pdf": {
+    "title": "ChatDev Communicative Agents for Software Development",
+    "status": 200,
+    "latency_s": 0.448,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "073 - ChatDev Communicative Agents for Software Development.pdf",
+      "073 - ChatDev Communicative Agents for Software Development.pdf",
+      "073 - ChatDev Communicative Agents for Software Development.pdf",
+      "073 - ChatDev Communicative Agents for Software Development.pdf",
+      "073 - ChatDev Communicative Agents for Software Development.pdf"
+    ]
+  },
+  "074 - Multi-Agent Collaboration via Evolving Orchestration.pdf": {
+    "title": "Multi-Agent Collaboration via Evolving Orchestration",
+    "status": 200,
+    "latency_s": 0.492,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "074 - Multi-Agent Collaboration via Evolving Orchestration.pdf",
+      "074 - Multi-Agent Collaboration via Evolving Orchestration.pdf",
+      "074 - Multi-Agent Collaboration via Evolving Orchestration.pdf",
+      "074 - Multi-Agent Collaboration via Evolving Orchestration.pdf",
+      "074 - Multi-Agent Collaboration via Evolving Orchestration.pdf"
+    ]
+  },
+  "075 - Simulating Eating Disorder Patients with LLMs Evaluating Psychological Persona Stability in Multi-Turn Conversations.pdf": {
+    "title": "Simulating Eating Disorder Patients with LLMs Evaluating Psychological Persona Stability in Multi-Turn Conversations",
+    "status": 200,
+    "latency_s": 0.388,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "075 - Simulating Eating Disorder Patients with LLMs Evaluating Psychological Persona Stability in Multi-Turn Conversations.pdf",
+      "075 - Simulating Eating Disorder Patients with LLMs Evaluating Psychological Persona Stability in Multi-Turn Conversations.pdf",
+      "075 - Simulating Eating Disorder Patients with LLMs Evaluating Psychological Persona Stability in Multi-Turn Conversations.pdf",
+      "075 - Simulating Eating Disorder Patients with LLMs Evaluating Psychological Persona Stability in Multi-Turn Conversations.pdf",
+      "075 - Simulating Eating Disorder Patients with LLMs Evaluating Psychological Persona Stability in Multi-Turn Conversations.pdf"
+    ]
+  },
+  "076 - Simulating Teams with LLM Agents Interactive 2D Environments for Studying Human-AI Dynamics.pdf": {
+    "title": "Simulating Teams with LLM Agents Interactive 2D Environments for Studying Human-AI Dynamics",
+    "status": 200,
+    "latency_s": 0.472,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "076 - Simulating Teams with LLM Agents Interactive 2D Environments for Studying Human-AI Dynamics.pdf",
+      "076 - Simulating Teams with LLM Agents Interactive 2D Environments for Studying Human-AI Dynamics.pdf",
+      "076 - Simulating Teams with LLM Agents Interactive 2D Environments for Studying Human-AI Dynamics.pdf",
+      "076 - Simulating Teams with LLM Agents Interactive 2D Environments for Studying Human-AI Dynamics.pdf",
+      "076 - Simulating Teams with LLM Agents Interactive 2D Environments for Studying Human-AI Dynamics.pdf"
+    ]
+  },
+  "077 - Agent Hospital A Simulacrum of Hospital with Evolvable Medical Agents.pdf": {
+    "title": "Agent Hospital A Simulacrum of Hospital with Evolvable Medical Agents",
+    "status": 200,
+    "latency_s": 0.414,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "077 - Agent Hospital A Simulacrum of Hospital with Evolvable Medical Agents.pdf",
+      "077 - Agent Hospital A Simulacrum of Hospital with Evolvable Medical Agents.pdf",
+      "077 - Agent Hospital A Simulacrum of Hospital with Evolvable Medical Agents.pdf",
+      "077 - Agent Hospital A Simulacrum of Hospital with Evolvable Medical Agents.pdf",
+      "077 - Agent Hospital A Simulacrum of Hospital with Evolvable Medical Agents.pdf"
+    ]
+  },
+  "078 - Whose Personae.pdf": {
+    "title": "Whose Personae",
+    "status": 200,
+    "latency_s": 0.39,
+    "found": true,
+    "rank": 4,
+    "chunks_from_paper": 2,
+    "sources": [
+      "080 - MatrAIx Simulating the World with 8.3 Billion Persona Agents.pdf",
+      "126 - ChoiceMates Supporting Unfamiliar Online Decision-Making with Multi-Agent Conversational Interactions.pdf",
+      "093 - Can AI agents conduct open-ended AI research Early evidence from two case studies.pdf",
+      "078 - Whose Personae.pdf",
+      "078 - Whose Personae.pdf"
+    ]
+  },
+  "079 - Modeling Earth-Scale Human-Like Societies with One Billion Agents.pdf": {
+    "title": "Modeling Earth-Scale Human-Like Societies with One Billion Agents",
+    "status": 200,
+    "latency_s": 0.394,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "079 - Modeling Earth-Scale Human-Like Societies with One Billion Agents.pdf",
+      "079 - Modeling Earth-Scale Human-Like Societies with One Billion Agents.pdf",
+      "079 - Modeling Earth-Scale Human-Like Societies with One Billion Agents.pdf",
+      "079 - Modeling Earth-Scale Human-Like Societies with One Billion Agents.pdf",
+      "079 - Modeling Earth-Scale Human-Like Societies with One Billion Agents.pdf"
+    ]
+  },
+  "080 - MatrAIx Simulating the World with 8.3 Billion Persona Agents.pdf": {
+    "title": "MatrAIx Simulating the World with 8.3 Billion Persona Agents",
+    "status": 200,
+    "latency_s": 0.391,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "080 - MatrAIx Simulating the World with 8.3 Billion Persona Agents.pdf",
+      "080 - MatrAIx Simulating the World with 8.3 Billion Persona Agents.pdf",
+      "080 - MatrAIx Simulating the World with 8.3 Billion Persona Agents.pdf",
+      "080 - MatrAIx Simulating the World with 8.3 Billion Persona Agents.pdf",
+      "080 - MatrAIx Simulating the World with 8.3 Billion Persona Agents.pdf"
+    ]
+  },
+  "081 - Deliberate Lab A Platform for Real-Time Human-AI Social Experiments.pdf": {
+    "title": "Deliberate Lab A Platform for Real-Time Human-AI Social Experiments",
+    "status": 200,
+    "latency_s": 0.51,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "081 - Deliberate Lab A Platform for Real-Time Human-AI Social Experiments.pdf",
+      "081 - Deliberate Lab A Platform for Real-Time Human-AI Social Experiments.pdf",
+      "081 - Deliberate Lab A Platform for Real-Time Human-AI Social Experiments.pdf",
+      "081 - Deliberate Lab A Platform for Real-Time Human-AI Social Experiments.pdf",
+      "081 - Deliberate Lab A Platform for Real-Time Human-AI Social Experiments.pdf"
+    ]
+  },
+  "082 - The Anatomy of a Personal Health Agent.pdf": {
+    "title": "The Anatomy of a Personal Health Agent",
+    "status": 200,
+    "latency_s": 0.423,
+    "found": false,
+    "rank": null,
+    "chunks_from_paper": 0,
+    "sources": [
+      "083 - Towards autonomous medical artificial intelligence agents.pdf",
+      "077 - Agent Hospital A Simulacrum of Hospital with Evolvable Medical Agents.pdf",
+      "077 - Agent Hospital A Simulacrum of Hospital with Evolvable Medical Agents.pdf",
+      "083 - Towards autonomous medical artificial intelligence agents.pdf",
+      "077 - Agent Hospital A Simulacrum of Hospital with Evolvable Medical Agents.pdf"
+    ]
+  },
+  "083 - Towards autonomous medical artificial intelligence agents.pdf": {
+    "title": "Towards autonomous medical artificial intelligence agents",
+    "status": 200,
+    "latency_s": 0.399,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 4,
+    "sources": [
+      "083 - Towards autonomous medical artificial intelligence agents.pdf",
+      "083 - Towards autonomous medical artificial intelligence agents.pdf",
+      "083 - Towards autonomous medical artificial intelligence agents.pdf",
+      "077 - Agent Hospital A Simulacrum of Hospital with Evolvable Medical Agents.pdf",
+      "083 - Towards autonomous medical artificial intelligence agents.pdf"
+    ]
+  },
+  "084 - The AI Scientist-v2 Workshop-Level Automated Scientific Discovery via Agentic Tree Search.pdf": {
+    "title": "The AI Scientist-v2 Workshop-Level Automated Scientific Discovery via Agentic Tree Search",
+    "status": 200,
+    "latency_s": 0.446,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "084 - The AI Scientist-v2 Workshop-Level Automated Scientific Discovery via Agentic Tree Search.pdf",
+      "084 - The AI Scientist-v2 Workshop-Level Automated Scientific Discovery via Agentic Tree Search.pdf",
+      "084 - The AI Scientist-v2 Workshop-Level Automated Scientific Discovery via Agentic Tree Search.pdf",
+      "084 - The AI Scientist-v2 Workshop-Level Automated Scientific Discovery via Agentic Tree Search.pdf",
+      "084 - The AI Scientist-v2 Workshop-Level Automated Scientific Discovery via Agentic Tree Search.pdf"
+    ]
+  },
+  "085 - DeepScientist Advancing Frontier-Pushing Scientific Findings Progressively.pdf": {
+    "title": "DeepScientist Advancing Frontier-Pushing Scientific Findings Progressively",
+    "status": 200,
+    "latency_s": 0.39,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "085 - DeepScientist Advancing Frontier-Pushing Scientific Findings Progressively.pdf",
+      "085 - DeepScientist Advancing Frontier-Pushing Scientific Findings Progressively.pdf",
+      "085 - DeepScientist Advancing Frontier-Pushing Scientific Findings Progressively.pdf",
+      "085 - DeepScientist Advancing Frontier-Pushing Scientific Findings Progressively.pdf",
+      "085 - DeepScientist Advancing Frontier-Pushing Scientific Findings Progressively.pdf"
+    ]
+  },
+  "086 - RhinoInsight Improving Deep Research throughControl Mechanisms for Model Behavior and Context.pdf": {
+    "title": "RhinoInsight Improving Deep Research throughControl Mechanisms for Model Behavior and Context",
+    "status": 200,
+    "latency_s": 0.561,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "086 - RhinoInsight Improving Deep Research throughControl Mechanisms for Model Behavior and Context.pdf",
+      "086 - RhinoInsight Improving Deep Research throughControl Mechanisms for Model Behavior and Context.pdf",
+      "086 - RhinoInsight Improving Deep Research throughControl Mechanisms for Model Behavior and Context.pdf",
+      "086 - RhinoInsight Improving Deep Research throughControl Mechanisms for Model Behavior and Context.pdf",
+      "086 - RhinoInsight Improving Deep Research throughControl Mechanisms for Model Behavior and Context.pdf"
+    ]
+  },
+  "087 - What Does It Take to Be a Good AI Research Agent Studying the Role of Ideation Diversity.pdf": {
+    "title": "What Does It Take to Be a Good AI Research Agent Studying the Role of Ideation Diversity",
+    "status": 200,
+    "latency_s": 0.655,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "087 - What Does It Take to Be a Good AI Research Agent Studying the Role of Ideation Diversity.pdf",
+      "087 - What Does It Take to Be a Good AI Research Agent Studying the Role of Ideation Diversity.pdf",
+      "087 - What Does It Take to Be a Good AI Research Agent Studying the Role of Ideation Diversity.pdf",
+      "087 - What Does It Take to Be a Good AI Research Agent Studying the Role of Ideation Diversity.pdf",
+      "087 - What Does It Take to Be a Good AI Research Agent Studying the Role of Ideation Diversity.pdf"
+    ]
+  },
+  "088 - Towards Execution-Grounded Automated AI Research.pdf": {
+    "title": "Towards Execution-Grounded Automated AI Research",
+    "status": 200,
+    "latency_s": 0.361,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "088 - Towards Execution-Grounded Automated AI Research.pdf",
+      "088 - Towards Execution-Grounded Automated AI Research.pdf",
+      "088 - Towards Execution-Grounded Automated AI Research.pdf",
+      "088 - Towards Execution-Grounded Automated AI Research.pdf",
+      "088 - Towards Execution-Grounded Automated AI Research.pdf"
+    ]
+  },
+  "089 - SwarmResearch Orchestrating Coding Agents for Open-Ended Discovery.pdf": {
+    "title": "SwarmResearch Orchestrating Coding Agents for Open-Ended Discovery",
+    "status": 200,
+    "latency_s": 0.383,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "089 - SwarmResearch Orchestrating Coding Agents for Open-Ended Discovery.pdf",
+      "089 - SwarmResearch Orchestrating Coding Agents for Open-Ended Discovery.pdf",
+      "089 - SwarmResearch Orchestrating Coding Agents for Open-Ended Discovery.pdf",
+      "089 - SwarmResearch Orchestrating Coding Agents for Open-Ended Discovery.pdf",
+      "089 - SwarmResearch Orchestrating Coding Agents for Open-Ended Discovery.pdf"
+    ]
+  },
+  "090 - Recursive self-improvement of AI research agents.pdf": {
+    "title": "Recursive self-improvement of AI research agents",
+    "status": 200,
+    "latency_s": 0.4,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "090 - Recursive self-improvement of AI research agents.pdf",
+      "090 - Recursive self-improvement of AI research agents.pdf",
+      "090 - Recursive self-improvement of AI research agents.pdf",
+      "090 - Recursive self-improvement of AI research agents.pdf",
+      "090 - Recursive self-improvement of AI research agents.pdf"
+    ]
+  },
+  "091 - ResearchStudio-Reel Automate the Last Mile of Research from Paper to Poster, Video, and Blog.pdf": {
+    "title": "ResearchStudio-Reel Automate the Last Mile of Research from Paper to Poster, Video, and Blog",
+    "status": 200,
+    "latency_s": 0.423,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "091 - ResearchStudio-Reel Automate the Last Mile of Research from Paper to Poster, Video, and Blog.pdf",
+      "091 - ResearchStudio-Reel Automate the Last Mile of Research from Paper to Poster, Video, and Blog.pdf",
+      "091 - ResearchStudio-Reel Automate the Last Mile of Research from Paper to Poster, Video, and Blog.pdf",
+      "091 - ResearchStudio-Reel Automate the Last Mile of Research from Paper to Poster, Video, and Blog.pdf",
+      "091 - ResearchStudio-Reel Automate the Last Mile of Research from Paper to Poster, Video, and Blog.pdf"
+    ]
+  },
+  "092 - Reimagining research papers as interactive and reliable AI agents.pdf": {
+    "title": "Reimagining research papers as interactive and reliable AI agents",
+    "status": 200,
+    "latency_s": 0.352,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "092 - Reimagining research papers as interactive and reliable AI agents.pdf",
+      "092 - Reimagining research papers as interactive and reliable AI agents.pdf",
+      "092 - Reimagining research papers as interactive and reliable AI agents.pdf",
+      "092 - Reimagining research papers as interactive and reliable AI agents.pdf",
+      "092 - Reimagining research papers as interactive and reliable AI agents.pdf"
+    ]
+  },
+  "093 - Can AI agents conduct open-ended AI research Early evidence from two case studies.pdf": {
+    "title": "Can AI agents conduct open-ended AI research Early evidence from two case studies",
+    "status": 200,
+    "latency_s": 0.49,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "093 - Can AI agents conduct open-ended AI research Early evidence from two case studies.pdf",
+      "093 - Can AI agents conduct open-ended AI research Early evidence from two case studies.pdf",
+      "093 - Can AI agents conduct open-ended AI research Early evidence from two case studies.pdf",
+      "093 - Can AI agents conduct open-ended AI research Early evidence from two case studies.pdf",
+      "093 - Can AI agents conduct open-ended AI research Early evidence from two case studies.pdf"
+    ]
+  },
+  "094 - ScienceFlow A long-horizon agent for ML research, scientific discovery and beyond.pdf": {
+    "title": "ScienceFlow A long-horizon agent for ML research, scientific discovery and beyond",
+    "status": 200,
+    "latency_s": 0.332,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "094 - ScienceFlow A long-horizon agent for ML research, scientific discovery and beyond.pdf",
+      "094 - ScienceFlow A long-horizon agent for ML research, scientific discovery and beyond.pdf",
+      "094 - ScienceFlow A long-horizon agent for ML research, scientific discovery and beyond.pdf",
+      "094 - ScienceFlow A long-horizon agent for ML research, scientific discovery and beyond.pdf",
+      "094 - ScienceFlow A long-horizon agent for ML research, scientific discovery and beyond.pdf"
+    ]
+  },
+  "095 - What Happens During Autonomous Deep Research After the User Steps Away.pdf": {
+    "title": "What Happens During Autonomous Deep Research After the User Steps Away",
+    "status": 200,
+    "latency_s": 0.418,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 4,
+    "sources": [
+      "095 - What Happens During Autonomous Deep Research After the User Steps Away.pdf",
+      "095 - What Happens During Autonomous Deep Research After the User Steps Away.pdf",
+      "095 - What Happens During Autonomous Deep Research After the User Steps Away.pdf",
+      "095 - What Happens During Autonomous Deep Research After the User Steps Away.pdf",
+      "086 - RhinoInsight Improving Deep Research throughControl Mechanisms for Model Behavior and Context.pdf"
+    ]
+  },
+  "096 - SlideGen Collaborative Multimodal Agents for Scientific Slide Generation.pdf": {
+    "title": "SlideGen Collaborative Multimodal Agents for Scientific Slide Generation",
+    "status": 200,
+    "latency_s": 0.524,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "096 - SlideGen Collaborative Multimodal Agents for Scientific Slide Generation.pdf",
+      "096 - SlideGen Collaborative Multimodal Agents for Scientific Slide Generation.pdf",
+      "096 - SlideGen Collaborative Multimodal Agents for Scientific Slide Generation.pdf",
+      "096 - SlideGen Collaborative Multimodal Agents for Scientific Slide Generation.pdf",
+      "096 - SlideGen Collaborative Multimodal Agents for Scientific Slide Generation.pdf"
+    ]
+  },
+  "097 - Clarus Coordinating Autonomous Research Agents toward Web-Scale Scientific Collaboration.pdf": {
+    "title": "Clarus Coordinating Autonomous Research Agents toward Web-Scale Scientific Collaboration",
+    "status": 200,
+    "latency_s": 0.526,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "097 - Clarus Coordinating Autonomous Research Agents toward Web-Scale Scientific Collaboration.pdf",
+      "097 - Clarus Coordinating Autonomous Research Agents toward Web-Scale Scientific Collaboration.pdf",
+      "097 - Clarus Coordinating Autonomous Research Agents toward Web-Scale Scientific Collaboration.pdf",
+      "097 - Clarus Coordinating Autonomous Research Agents toward Web-Scale Scientific Collaboration.pdf",
+      "097 - Clarus Coordinating Autonomous Research Agents toward Web-Scale Scientific Collaboration.pdf"
+    ]
+  },
+  "098 - PaperBanana Automating Academic Illustration for AI Scientists.pdf": {
+    "title": "PaperBanana Automating Academic Illustration for AI Scientists",
+    "status": 200,
+    "latency_s": 1.427,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "098 - PaperBanana Automating Academic Illustration for AI Scientists.pdf",
+      "098 - PaperBanana Automating Academic Illustration for AI Scientists.pdf",
+      "098 - PaperBanana Automating Academic Illustration for AI Scientists.pdf",
+      "098 - PaperBanana Automating Academic Illustration for AI Scientists.pdf",
+      "098 - PaperBanana Automating Academic Illustration for AI Scientists.pdf"
+    ]
+  },
+  "099 - Democratizing AI scientists using ToolUniverse.pdf": {
+    "title": "Democratizing AI scientists using ToolUniverse",
+    "status": 200,
+    "latency_s": 0.458,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "099 - Democratizing AI scientists using ToolUniverse.pdf",
+      "099 - Democratizing AI scientists using ToolUniverse.pdf",
+      "099 - Democratizing AI scientists using ToolUniverse.pdf",
+      "099 - Democratizing AI scientists using ToolUniverse.pdf",
+      "099 - Democratizing AI scientists using ToolUniverse.pdf"
+    ]
+  },
+  "100 - OmniScientist An Omni-Modal Omni-Discipline AI Scientist.pdf": {
+    "title": "OmniScientist An Omni-Modal Omni-Discipline AI Scientist",
+    "status": 200,
+    "latency_s": 0.527,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "100 - OmniScientist An Omni-Modal Omni-Discipline AI Scientist.pdf",
+      "100 - OmniScientist An Omni-Modal Omni-Discipline AI Scientist.pdf",
+      "100 - OmniScientist An Omni-Modal Omni-Discipline AI Scientist.pdf",
+      "100 - OmniScientist An Omni-Modal Omni-Discipline AI Scientist.pdf",
+      "100 - OmniScientist An Omni-Modal Omni-Discipline AI Scientist.pdf"
+    ]
+  },
+  "101 - SciToolAgent A Knowledge Graph-Driven Scientific Agent for Multi-Tool Integration.pdf": {
+    "title": "SciToolAgent A Knowledge Graph-Driven Scientific Agent for Multi-Tool Integration",
+    "status": 200,
+    "latency_s": 0.398,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "101 - SciToolAgent A Knowledge Graph-Driven Scientific Agent for Multi-Tool Integration.pdf",
+      "101 - SciToolAgent A Knowledge Graph-Driven Scientific Agent for Multi-Tool Integration.pdf",
+      "101 - SciToolAgent A Knowledge Graph-Driven Scientific Agent for Multi-Tool Integration.pdf",
+      "101 - SciToolAgent A Knowledge Graph-Driven Scientific Agent for Multi-Tool Integration.pdf",
+      "101 - SciToolAgent A Knowledge Graph-Driven Scientific Agent for Multi-Tool Integration.pdf"
+    ]
+  },
+  "102 - A Survey of Vibe Coding with Large Language Models.pdf": {
+    "title": "A Survey of Vibe Coding with Large Language Models",
+    "status": 200,
+    "latency_s": 0.403,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "102 - A Survey of Vibe Coding with Large Language Models.pdf",
+      "102 - A Survey of Vibe Coding with Large Language Models.pdf",
+      "102 - A Survey of Vibe Coding with Large Language Models.pdf",
+      "102 - A Survey of Vibe Coding with Large Language Models.pdf",
+      "102 - A Survey of Vibe Coding with Large Language Models.pdf"
+    ]
+  },
+  "103 - Answering Developer Questions with Annotated Agent-Discovered Program Traces.pdf": {
+    "title": "Answering Developer Questions with Annotated Agent-Discovered Program Traces",
+    "status": 200,
+    "latency_s": 0.458,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "103 - Answering Developer Questions with Annotated Agent-Discovered Program Traces.pdf",
+      "103 - Answering Developer Questions with Annotated Agent-Discovered Program Traces.pdf",
+      "103 - Answering Developer Questions with Annotated Agent-Discovered Program Traces.pdf",
+      "103 - Answering Developer Questions with Annotated Agent-Discovered Program Traces.pdf",
+      "103 - Answering Developer Questions with Annotated Agent-Discovered Program Traces.pdf"
+    ]
+  },
+  "104 - A Survey of Data Agents Emerging Paradigm or Overstated Hype.pdf": {
+    "title": "A Survey of Data Agents Emerging Paradigm or Overstated Hype",
+    "status": 200,
+    "latency_s": 0.419,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "104 - A Survey of Data Agents Emerging Paradigm or Overstated Hype.pdf",
+      "104 - A Survey of Data Agents Emerging Paradigm or Overstated Hype.pdf",
+      "104 - A Survey of Data Agents Emerging Paradigm or Overstated Hype.pdf",
+      "104 - A Survey of Data Agents Emerging Paradigm or Overstated Hype.pdf",
+      "104 - A Survey of Data Agents Emerging Paradigm or Overstated Hype.pdf"
+    ]
+  },
+  "105 - Exploring the role of large language models in the scientiﬁc method from hypothesis to discovery.pdf": {
+    "title": "Exploring the role of large language models in the scientiﬁc method from hypothesis to discovery",
+    "status": 200,
+    "latency_s": 0.523,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 4,
+    "sources": [
+      "105 - Exploring the role of large language models in the scientiﬁc method from hypothesis to discovery.pdf",
+      "105 - Exploring the role of large language models in the scientiﬁc method from hypothesis to discovery.pdf",
+      "105 - Exploring the role of large language models in the scientiﬁc method from hypothesis to discovery.pdf",
+      "105 - Exploring the role of large language models in the scientiﬁc method from hypothesis to discovery.pdf",
+      "066 - OctoTools An Agentic Framework with Extensible Tools for Complex Reasoning.pdf"
+    ]
+  },
+  "106 - SCP Accelerating Discovery with a Global Web of Autonomous Scientific Agents.pdf": {
+    "title": "SCP Accelerating Discovery with a Global Web of Autonomous Scientific Agents",
+    "status": 200,
+    "latency_s": 0.53,
+    "found": false,
+    "rank": null,
+    "chunks_from_paper": 0,
+    "sources": [
+      "100 - OmniScientist An Omni-Modal Omni-Discipline AI Scientist.pdf",
+      "109 - PARNESS A Paper Harness for End-to-End Automated Scientific Research with Dynamic Workflows, Full-Text Indexing, and Cro.pdf",
+      "113 - Why LLMs Aren't Scientists Yet Lessons from Four Autonomous Research Attempts.pdf",
+      "111 - Apodex 1.1 Scaling Agentic Intelligence for Complex Work.pdf",
+      "085 - DeepScientist Advancing Frontier-Pushing Scientific Findings Progressively.pdf"
+    ]
+  },
+  "107 - LLM Agents as Social Scientists A Human–AI Collaborative Platform for Social Science Automation.pdf": {
+    "title": "LLM Agents as Social Scientists A Human–AI Collaborative Platform for Social Science Automation",
+    "status": 200,
+    "latency_s": 0.426,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 3,
+    "sources": [
+      "107 - LLM Agents as Social Scientists A Human–AI Collaborative Platform for Social Science Automation.pdf",
+      "107 - LLM Agents as Social Scientists A Human–AI Collaborative Platform for Social Science Automation.pdf",
+      "008 - A Survey on Large Language Model based Autonomous Agents.pdf",
+      "107 - LLM Agents as Social Scientists A Human–AI Collaborative Platform for Social Science Automation.pdf",
+      "008 - A Survey on Large Language Model based Autonomous Agents.pdf"
+    ]
+  },
+  "108 - IdeaScientist Orchestrating Agents for Grounded Scientific Ideation.pdf": {
+    "title": "IdeaScientist Orchestrating Agents for Grounded Scientific Ideation",
+    "status": 200,
+    "latency_s": 0.399,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 4,
+    "sources": [
+      "108 - IdeaScientist Orchestrating Agents for Grounded Scientific Ideation.pdf",
+      "108 - IdeaScientist Orchestrating Agents for Grounded Scientific Ideation.pdf",
+      "113 - Why LLMs Aren't Scientists Yet Lessons from Four Autonomous Research Attempts.pdf",
+      "108 - IdeaScientist Orchestrating Agents for Grounded Scientific Ideation.pdf",
+      "108 - IdeaScientist Orchestrating Agents for Grounded Scientific Ideation.pdf"
+    ]
+  },
+  "109 - PARNESS A Paper Harness for End-to-End Automated Scientific Research with Dynamic Workflows, Full-Text Indexing, and Cro.pdf": {
+    "title": "PARNESS A Paper Harness for End-to-End Automated Scientific Research with Dynamic Workflows, Full-Text Indexing, and Cro",
+    "status": 200,
+    "latency_s": 0.426,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "109 - PARNESS A Paper Harness for End-to-End Automated Scientific Research with Dynamic Workflows, Full-Text Indexing, and Cro.pdf",
+      "109 - PARNESS A Paper Harness for End-to-End Automated Scientific Research with Dynamic Workflows, Full-Text Indexing, and Cro.pdf",
+      "109 - PARNESS A Paper Harness for End-to-End Automated Scientific Research with Dynamic Workflows, Full-Text Indexing, and Cro.pdf",
+      "109 - PARNESS A Paper Harness for End-to-End Automated Scientific Research with Dynamic Workflows, Full-Text Indexing, and Cro.pdf",
+      "109 - PARNESS A Paper Harness for End-to-End Automated Scientific Research with Dynamic Workflows, Full-Text Indexing, and Cro.pdf"
+    ]
+  },
+  "110 - AgenticData An Agentic Data Analytics System for Heterogeneous Data.pdf": {
+    "title": "AgenticData An Agentic Data Analytics System for Heterogeneous Data",
+    "status": 200,
+    "latency_s": 0.327,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "110 - AgenticData An Agentic Data Analytics System for Heterogeneous Data.pdf",
+      "110 - AgenticData An Agentic Data Analytics System for Heterogeneous Data.pdf",
+      "110 - AgenticData An Agentic Data Analytics System for Heterogeneous Data.pdf",
+      "110 - AgenticData An Agentic Data Analytics System for Heterogeneous Data.pdf",
+      "110 - AgenticData An Agentic Data Analytics System for Heterogeneous Data.pdf"
+    ]
+  },
+  "111 - Apodex 1.1 Scaling Agentic Intelligence for Complex Work.pdf": {
+    "title": "Apodex 1.1 Scaling Agentic Intelligence for Complex Work",
+    "status": 200,
+    "latency_s": 0.464,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "111 - Apodex 1.1 Scaling Agentic Intelligence for Complex Work.pdf",
+      "111 - Apodex 1.1 Scaling Agentic Intelligence for Complex Work.pdf",
+      "111 - Apodex 1.1 Scaling Agentic Intelligence for Complex Work.pdf",
+      "111 - Apodex 1.1 Scaling Agentic Intelligence for Complex Work.pdf",
+      "111 - Apodex 1.1 Scaling Agentic Intelligence for Complex Work.pdf"
+    ]
+  },
+  "112 - Bilevel Autoresearch Meta-Autoresearching Itself.pdf": {
+    "title": "Bilevel Autoresearch Meta-Autoresearching Itself",
+    "status": 200,
+    "latency_s": 0.352,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "112 - Bilevel Autoresearch Meta-Autoresearching Itself.pdf",
+      "112 - Bilevel Autoresearch Meta-Autoresearching Itself.pdf",
+      "112 - Bilevel Autoresearch Meta-Autoresearching Itself.pdf",
+      "112 - Bilevel Autoresearch Meta-Autoresearching Itself.pdf",
+      "112 - Bilevel Autoresearch Meta-Autoresearching Itself.pdf"
+    ]
+  },
+  "113 - Why LLMs Aren't Scientists Yet Lessons from Four Autonomous Research Attempts.pdf": {
+    "title": "Why LLMs Aren't Scientists Yet Lessons from Four Autonomous Research Attempts",
+    "status": 200,
+    "latency_s": 0.398,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 1,
+    "sources": [
+      "113 - Why LLMs Aren't Scientists Yet Lessons from Four Autonomous Research Attempts.pdf",
+      "105 - Exploring the role of large language models in the scientiﬁc method from hypothesis to discovery.pdf",
+      "105 - Exploring the role of large language models in the scientiﬁc method from hypothesis to discovery.pdf",
+      "105 - Exploring the role of large language models in the scientiﬁc method from hypothesis to discovery.pdf",
+      "179 - Are Emergent Abilities in Large Language Models just In-Context Learning.pdf"
+    ]
+  },
+  "114 - EduAgentQG A Multi-Agent Workflow Framework for Personalized Question Generation.pdf": {
+    "title": "EduAgentQG A Multi-Agent Workflow Framework for Personalized Question Generation",
+    "status": 200,
+    "latency_s": 0.365,
+    "found": false,
+    "rank": null,
+    "chunks_from_paper": 0,
+    "sources": [
+      "068 - Generative Agents Interactive Simulacra of Human Behavior.pdf",
+      "040 - RAAS LLM Agentic System Architecture Search with GRPO.pdf",
+      "064 - AutoGen Enabling Next-Gen LLM Applications via Multi-Agent Conversation Framework.pdf",
+      "126 - ChoiceMates Supporting Unfamiliar Online Decision-Making with Multi-Agent Conversational Interactions.pdf",
+      "111 - Apodex 1.1 Scaling Agentic Intelligence for Complex Work.pdf"
+    ]
+  },
+  "115 - Can AI Prompt Humans Multimodal Agents Prompt Players’ Game Actions and Show Consequences to Raise Sustainability Awaren.pdf": {
+    "title": "Can AI Prompt Humans Multimodal Agents Prompt Players’ Game Actions and Show Consequences to Raise Sustainability Awaren",
+    "status": 200,
+    "latency_s": 0.378,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "115 - Can AI Prompt Humans Multimodal Agents Prompt Players’ Game Actions and Show Consequences to Raise Sustainability Awaren.pdf",
+      "115 - Can AI Prompt Humans Multimodal Agents Prompt Players’ Game Actions and Show Consequences to Raise Sustainability Awaren.pdf",
+      "115 - Can AI Prompt Humans Multimodal Agents Prompt Players’ Game Actions and Show Consequences to Raise Sustainability Awaren.pdf",
+      "115 - Can AI Prompt Humans Multimodal Agents Prompt Players’ Game Actions and Show Consequences to Raise Sustainability Awaren.pdf",
+      "115 - Can AI Prompt Humans Multimodal Agents Prompt Players’ Game Actions and Show Consequences to Raise Sustainability Awaren.pdf"
+    ]
+  },
+  "116 - LARP Language-Agent Role Play for Open-World Games.pdf": {
+    "title": "LARP Language-Agent Role Play for Open-World Games",
+    "status": 200,
+    "latency_s": 0.491,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "116 - LARP Language-Agent Role Play for Open-World Games.pdf",
+      "116 - LARP Language-Agent Role Play for Open-World Games.pdf",
+      "116 - LARP Language-Agent Role Play for Open-World Games.pdf",
+      "116 - LARP Language-Agent Role Play for Open-World Games.pdf",
+      "116 - LARP Language-Agent Role Play for Open-World Games.pdf"
+    ]
+  },
+  "117 - Can Large Language Models Serve as Data Analysts A Multi-Agent Assisted Approach for Qualitative Data Analysis.pdf": {
+    "title": "Can Large Language Models Serve as Data Analysts A Multi-Agent Assisted Approach for Qualitative Data Analysis",
+    "status": 200,
+    "latency_s": 0.385,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "117 - Can Large Language Models Serve as Data Analysts A Multi-Agent Assisted Approach for Qualitative Data Analysis.pdf",
+      "117 - Can Large Language Models Serve as Data Analysts A Multi-Agent Assisted Approach for Qualitative Data Analysis.pdf",
+      "117 - Can Large Language Models Serve as Data Analysts A Multi-Agent Assisted Approach for Qualitative Data Analysis.pdf",
+      "117 - Can Large Language Models Serve as Data Analysts A Multi-Agent Assisted Approach for Qualitative Data Analysis.pdf",
+      "117 - Can Large Language Models Serve as Data Analysts A Multi-Agent Assisted Approach for Qualitative Data Analysis.pdf"
+    ]
+  },
+  "118 - RedAgent.pdf": {
+    "title": "RedAgent",
+    "status": 200,
+    "latency_s": 0.396,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "118 - RedAgent.pdf",
+      "118 - RedAgent.pdf",
+      "118 - RedAgent.pdf",
+      "118 - RedAgent.pdf",
+      "118 - RedAgent.pdf"
+    ]
+  },
+  "119 - Agents of Chaos.pdf": {
+    "title": "Agents of Chaos",
+    "status": 200,
+    "latency_s": 0.397,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 3,
+    "sources": [
+      "119 - Agents of Chaos.pdf",
+      "119 - Agents of Chaos.pdf",
+      "164 - AI Agent Traps.pdf",
+      "119 - Agents of Chaos.pdf",
+      "077 - Agent Hospital A Simulacrum of Hospital with Evolvable Medical Agents.pdf"
+    ]
+  },
+  "120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf": {
+    "title": "A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics",
+    "status": 200,
+    "latency_s": 0.488,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf",
+      "120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf",
+      "120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf",
+      "120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf",
+      "120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf"
+    ]
+  },
+  "121 - Context Engineering for AI Agents in Open-Source Software.pdf": {
+    "title": "Context Engineering for AI Agents in Open-Source Software",
+    "status": 200,
+    "latency_s": 0.39,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "121 - Context Engineering for AI Agents in Open-Source Software.pdf",
+      "121 - Context Engineering for AI Agents in Open-Source Software.pdf",
+      "121 - Context Engineering for AI Agents in Open-Source Software.pdf",
+      "121 - Context Engineering for AI Agents in Open-Source Software.pdf",
+      "121 - Context Engineering for AI Agents in Open-Source Software.pdf"
+    ]
+  },
+  "122 - Cradle.pdf": {
+    "title": "Cradle",
+    "status": 200,
+    "latency_s": 0.544,
+    "found": false,
+    "rank": null,
+    "chunks_from_paper": 0,
+    "sources": [
+      "053 - Experience-Driven Exploration for Efficient API-Free AI Agents.pdf",
+      "053 - Experience-Driven Exploration for Efficient API-Free AI Agents.pdf",
+      "054 - Lumine An Open Recipe for Building Generalist Agents in 3D Open Worlds.pdf",
+      "054 - Lumine An Open Recipe for Building Generalist Agents in 3D Open Worlds.pdf",
+      "053 - Experience-Driven Exploration for Efficient API-Free AI Agents.pdf"
+    ]
+  },
+  "123 - Confucius Code Agent An Open-sourced AI Software Engineer at Industrial Scale.pdf": {
+    "title": "Confucius Code Agent An Open-sourced AI Software Engineer at Industrial Scale",
+    "status": 200,
+    "latency_s": 0.391,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "123 - Confucius Code Agent An Open-sourced AI Software Engineer at Industrial Scale.pdf",
+      "123 - Confucius Code Agent An Open-sourced AI Software Engineer at Industrial Scale.pdf",
+      "123 - Confucius Code Agent An Open-sourced AI Software Engineer at Industrial Scale.pdf",
+      "123 - Confucius Code Agent An Open-sourced AI Software Engineer at Industrial Scale.pdf",
+      "123 - Confucius Code Agent An Open-sourced AI Software Engineer at Industrial Scale.pdf"
+    ]
+  },
+  "124 - Data Interpreter An LLM Agent For Data Science.pdf": {
+    "title": "Data Interpreter An LLM Agent For Data Science",
+    "status": 200,
+    "latency_s": 0.65,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "124 - Data Interpreter An LLM Agent For Data Science.pdf",
+      "124 - Data Interpreter An LLM Agent For Data Science.pdf",
+      "124 - Data Interpreter An LLM Agent For Data Science.pdf",
+      "124 - Data Interpreter An LLM Agent For Data Science.pdf",
+      "124 - Data Interpreter An LLM Agent For Data Science.pdf"
+    ]
+  },
+  "125 - Autodata An agentic data scientist to create high quality synthetic data.pdf": {
+    "title": "Autodata An agentic data scientist to create high quality synthetic data",
+    "status": 200,
+    "latency_s": 0.404,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "125 - Autodata An agentic data scientist to create high quality synthetic data.pdf",
+      "125 - Autodata An agentic data scientist to create high quality synthetic data.pdf",
+      "125 - Autodata An agentic data scientist to create high quality synthetic data.pdf",
+      "125 - Autodata An agentic data scientist to create high quality synthetic data.pdf",
+      "125 - Autodata An agentic data scientist to create high quality synthetic data.pdf"
+    ]
+  },
+  "126 - ChoiceMates Supporting Unfamiliar Online Decision-Making with Multi-Agent Conversational Interactions.pdf": {
+    "title": "ChoiceMates Supporting Unfamiliar Online Decision-Making with Multi-Agent Conversational Interactions",
+    "status": 200,
+    "latency_s": 0.475,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "126 - ChoiceMates Supporting Unfamiliar Online Decision-Making with Multi-Agent Conversational Interactions.pdf",
+      "126 - ChoiceMates Supporting Unfamiliar Online Decision-Making with Multi-Agent Conversational Interactions.pdf",
+      "126 - ChoiceMates Supporting Unfamiliar Online Decision-Making with Multi-Agent Conversational Interactions.pdf",
+      "126 - ChoiceMates Supporting Unfamiliar Online Decision-Making with Multi-Agent Conversational Interactions.pdf",
+      "126 - ChoiceMates Supporting Unfamiliar Online Decision-Making with Multi-Agent Conversational Interactions.pdf"
+    ]
+  },
+  "127 - Synthetic Arabic Medical Dialogues Using Advanced Multi-Agent LLM Techniques.pdf": {
+    "title": "Synthetic Arabic Medical Dialogues Using Advanced Multi-Agent LLM Techniques",
+    "status": 200,
+    "latency_s": 0.419,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "127 - Synthetic Arabic Medical Dialogues Using Advanced Multi-Agent LLM Techniques.pdf",
+      "127 - Synthetic Arabic Medical Dialogues Using Advanced Multi-Agent LLM Techniques.pdf",
+      "127 - Synthetic Arabic Medical Dialogues Using Advanced Multi-Agent LLM Techniques.pdf",
+      "127 - Synthetic Arabic Medical Dialogues Using Advanced Multi-Agent LLM Techniques.pdf",
+      "127 - Synthetic Arabic Medical Dialogues Using Advanced Multi-Agent LLM Techniques.pdf"
+    ]
+  },
+  "128 - Voyager An Open-Ended Embodied Agent with Large Language Models.pdf": {
+    "title": "Voyager An Open-Ended Embodied Agent with Large Language Models",
+    "status": 200,
+    "latency_s": 0.359,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 4,
+    "sources": [
+      "128 - Voyager An Open-Ended Embodied Agent with Large Language Models.pdf",
+      "128 - Voyager An Open-Ended Embodied Agent with Large Language Models.pdf",
+      "128 - Voyager An Open-Ended Embodied Agent with Large Language Models.pdf",
+      "054 - Lumine An Open Recipe for Building Generalist Agents in 3D Open Worlds.pdf",
+      "128 - Voyager An Open-Ended Embodied Agent with Large Language Models.pdf"
+    ]
+  },
+  "129 - The potential existential threat of large language models to online survey research.pdf": {
+    "title": "The potential existential threat of large language models to online survey research",
+    "status": 200,
+    "latency_s": 0.408,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "129 - The potential existential threat of large language models to online survey research.pdf",
+      "129 - The potential existential threat of large language models to online survey research.pdf",
+      "129 - The potential existential threat of large language models to online survey research.pdf",
+      "129 - The potential existential threat of large language models to online survey research.pdf",
+      "129 - The potential existential threat of large language models to online survey research.pdf"
+    ]
+  },
+  "130 - Surfer 2 The Next Generation of Cross-Platform Computer Use Agents.pdf": {
+    "title": "Surfer 2 The Next Generation of Cross-Platform Computer Use Agents",
+    "status": 200,
+    "latency_s": 0.515,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "130 - Surfer 2 The Next Generation of Cross-Platform Computer Use Agents.pdf",
+      "130 - Surfer 2 The Next Generation of Cross-Platform Computer Use Agents.pdf",
+      "130 - Surfer 2 The Next Generation of Cross-Platform Computer Use Agents.pdf",
+      "130 - Surfer 2 The Next Generation of Cross-Platform Computer Use Agents.pdf",
+      "130 - Surfer 2 The Next Generation of Cross-Platform Computer Use Agents.pdf"
+    ]
+  },
+  "131 - From Generation to Attribution Music AI Agent Architectures for the Post-Streaming Era.pdf": {
+    "title": "From Generation to Attribution Music AI Agent Architectures for the Post-Streaming Era",
+    "status": 200,
+    "latency_s": 0.382,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "131 - From Generation to Attribution Music AI Agent Architectures for the Post-Streaming Era.pdf",
+      "131 - From Generation to Attribution Music AI Agent Architectures for the Post-Streaming Era.pdf",
+      "131 - From Generation to Attribution Music AI Agent Architectures for the Post-Streaming Era.pdf",
+      "131 - From Generation to Attribution Music AI Agent Architectures for the Post-Streaming Era.pdf",
+      "131 - From Generation to Attribution Music AI Agent Architectures for the Post-Streaming Era.pdf"
+    ]
+  },
+  "132 - ShadAR Real-time Prompting On-demand Visual Augmentation in Augmented Reality.pdf": {
+    "title": "ShadAR Real-time Prompting On-demand Visual Augmentation in Augmented Reality",
+    "status": 200,
+    "latency_s": 0.39,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "132 - ShadAR Real-time Prompting On-demand Visual Augmentation in Augmented Reality.pdf",
+      "132 - ShadAR Real-time Prompting On-demand Visual Augmentation in Augmented Reality.pdf",
+      "132 - ShadAR Real-time Prompting On-demand Visual Augmentation in Augmented Reality.pdf",
+      "132 - ShadAR Real-time Prompting On-demand Visual Augmentation in Augmented Reality.pdf",
+      "132 - ShadAR Real-time Prompting On-demand Visual Augmentation in Augmented Reality.pdf"
+    ]
+  },
+  "133 - ReviewerToo Should AI Join The Program Committee A Look At The Future of Peer Review.pdf": {
+    "title": "ReviewerToo Should AI Join The Program Committee A Look At The Future of Peer Review",
+    "status": 200,
+    "latency_s": 0.484,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "133 - ReviewerToo Should AI Join The Program Committee A Look At The Future of Peer Review.pdf",
+      "133 - ReviewerToo Should AI Join The Program Committee A Look At The Future of Peer Review.pdf",
+      "133 - ReviewerToo Should AI Join The Program Committee A Look At The Future of Peer Review.pdf",
+      "133 - ReviewerToo Should AI Join The Program Committee A Look At The Future of Peer Review.pdf",
+      "133 - ReviewerToo Should AI Join The Program Committee A Look At The Future of Peer Review.pdf"
+    ]
+  },
+  "134 - G-Eval NLG Evaluation using GPT-4 with Better Human Alignment.pdf": {
+    "title": "G-Eval NLG Evaluation using GPT-4 with Better Human Alignment",
+    "status": 200,
+    "latency_s": 0.428,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "134 - G-Eval NLG Evaluation using GPT-4 with Better Human Alignment.pdf",
+      "134 - G-Eval NLG Evaluation using GPT-4 with Better Human Alignment.pdf",
+      "134 - G-Eval NLG Evaluation using GPT-4 with Better Human Alignment.pdf",
+      "134 - G-Eval NLG Evaluation using GPT-4 with Better Human Alignment.pdf",
+      "134 - G-Eval NLG Evaluation using GPT-4 with Better Human Alignment.pdf"
+    ]
+  },
+  "135 - Humanity's Last Exam.pdf": {
+    "title": "Humanity's Last Exam",
+    "status": 200,
+    "latency_s": 0.349,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "135 - Humanity's Last Exam.pdf",
+      "135 - Humanity's Last Exam.pdf",
+      "135 - Humanity's Last Exam.pdf",
+      "135 - Humanity's Last Exam.pdf",
+      "135 - Humanity's Last Exam.pdf"
+    ]
+  },
+  "136 - Vending-Bench A Benchmark for Long-Term Coherence of Autonomous Agents.pdf": {
+    "title": "Vending-Bench A Benchmark for Long-Term Coherence of Autonomous Agents",
+    "status": 200,
+    "latency_s": 0.392,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 4,
+    "sources": [
+      "136 - Vending-Bench A Benchmark for Long-Term Coherence of Autonomous Agents.pdf",
+      "136 - Vending-Bench A Benchmark for Long-Term Coherence of Autonomous Agents.pdf",
+      "136 - Vending-Bench A Benchmark for Long-Term Coherence of Autonomous Agents.pdf",
+      "136 - Vending-Bench A Benchmark for Long-Term Coherence of Autonomous Agents.pdf",
+      "141 - τ2-Bench Evaluating Conversational Agents in a Dual-Control Environment.pdf"
+    ]
+  },
+  "137 - Holistic Agent Leaderboard The Missing Infrastructure for AI Agent Evaluation.pdf": {
+    "title": "Holistic Agent Leaderboard The Missing Infrastructure for AI Agent Evaluation",
+    "status": 200,
+    "latency_s": 0.341,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "137 - Holistic Agent Leaderboard The Missing Infrastructure for AI Agent Evaluation.pdf",
+      "137 - Holistic Agent Leaderboard The Missing Infrastructure for AI Agent Evaluation.pdf",
+      "137 - Holistic Agent Leaderboard The Missing Infrastructure for AI Agent Evaluation.pdf",
+      "137 - Holistic Agent Leaderboard The Missing Infrastructure for AI Agent Evaluation.pdf",
+      "137 - Holistic Agent Leaderboard The Missing Infrastructure for AI Agent Evaluation.pdf"
+    ]
+  },
+  "138 - Self-Preference Bias in LLM-As-A-Judge.pdf": {
+    "title": "Self-Preference Bias in LLM-As-A-Judge",
+    "status": 200,
+    "latency_s": 0.392,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "138 - Self-Preference Bias in LLM-As-A-Judge.pdf",
+      "138 - Self-Preference Bias in LLM-As-A-Judge.pdf",
+      "138 - Self-Preference Bias in LLM-As-A-Judge.pdf",
+      "138 - Self-Preference Bias in LLM-As-A-Judge.pdf",
+      "138 - Self-Preference Bias in LLM-As-A-Judge.pdf"
+    ]
+  },
+  "139 - Agent-as-a-Judge: Evaluating Agents with Agents.pdf": {
+    "title": "Agent-as-a-Judge: Evaluating Agents with Agents",
+    "status": 200,
+    "latency_s": 0.363,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "139 - Agent-as-a-Judge: Evaluating Agents with Agents.pdf",
+      "139 - Agent-as-a-Judge: Evaluating Agents with Agents.pdf",
+      "139 - Agent-as-a-Judge: Evaluating Agents with Agents.pdf",
+      "139 - Agent-as-a-Judge: Evaluating Agents with Agents.pdf",
+      "139 - Agent-as-a-Judge: Evaluating Agents with Agents.pdf"
+    ]
+  },
+  "140 - Discovering Language Model Behaviors with Model-Written Evaluations.pdf": {
+    "title": "Discovering Language Model Behaviors with Model-Written Evaluations",
+    "status": 200,
+    "latency_s": 0.478,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 4,
+    "sources": [
+      "140 - Discovering Language Model Behaviors with Model-Written Evaluations.pdf",
+      "135 - Humanity's Last Exam.pdf",
+      "140 - Discovering Language Model Behaviors with Model-Written Evaluations.pdf",
+      "140 - Discovering Language Model Behaviors with Model-Written Evaluations.pdf",
+      "140 - Discovering Language Model Behaviors with Model-Written Evaluations.pdf"
+    ]
+  },
+  "141 - τ2-Bench Evaluating Conversational Agents in a Dual-Control Environment.pdf": {
+    "title": "τ2-Bench Evaluating Conversational Agents in a Dual-Control Environment",
+    "status": 200,
+    "latency_s": 0.427,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "141 - τ2-Bench Evaluating Conversational Agents in a Dual-Control Environment.pdf",
+      "141 - τ2-Bench Evaluating Conversational Agents in a Dual-Control Environment.pdf",
+      "141 - τ2-Bench Evaluating Conversational Agents in a Dual-Control Environment.pdf",
+      "141 - τ2-Bench Evaluating Conversational Agents in a Dual-Control Environment.pdf",
+      "141 - τ2-Bench Evaluating Conversational Agents in a Dual-Control Environment.pdf"
+    ]
+  },
+  "142 - SkillsBench Benchmarking How Well Agent Skills Work Across Diverse Tasks.pdf": {
+    "title": "SkillsBench Benchmarking How Well Agent Skills Work Across Diverse Tasks",
+    "status": 200,
+    "latency_s": 0.321,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "142 - SkillsBench Benchmarking How Well Agent Skills Work Across Diverse Tasks.pdf",
+      "142 - SkillsBench Benchmarking How Well Agent Skills Work Across Diverse Tasks.pdf",
+      "142 - SkillsBench Benchmarking How Well Agent Skills Work Across Diverse Tasks.pdf",
+      "142 - SkillsBench Benchmarking How Well Agent Skills Work Across Diverse Tasks.pdf",
+      "142 - SkillsBench Benchmarking How Well Agent Skills Work Across Diverse Tasks.pdf"
+    ]
+  },
+  "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf": {
+    "title": "AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite",
+    "status": 200,
+    "latency_s": 0.418,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf",
+      "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf",
+      "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf",
+      "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf",
+      "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf"
+    ]
+  },
+  "144 - Agents' Last Exam.pdf": {
+    "title": "Agents' Last Exam",
+    "status": 200,
+    "latency_s": 0.532,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "144 - Agents' Last Exam.pdf",
+      "144 - Agents' Last Exam.pdf",
+      "144 - Agents' Last Exam.pdf",
+      "144 - Agents' Last Exam.pdf",
+      "144 - Agents' Last Exam.pdf"
+    ]
+  },
+  "145 - Stop Comparing LLM Agents Without Disclosing the Harness.pdf": {
+    "title": "Stop Comparing LLM Agents Without Disclosing the Harness",
+    "status": 200,
+    "latency_s": 0.403,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 3,
+    "sources": [
+      "145 - Stop Comparing LLM Agents Without Disclosing the Harness.pdf",
+      "145 - Stop Comparing LLM Agents Without Disclosing the Harness.pdf",
+      "145 - Stop Comparing LLM Agents Without Disclosing the Harness.pdf",
+      "058 - Agent Harness for Large Language Model Agents.pdf",
+      "043 - Agent Harness for Large Language Model Agents.pdf"
+    ]
+  },
+  "146 - Harness-Bench Measuring Harness Effects across Models in Realistic Agent Workflows.pdf": {
+    "title": "Harness-Bench Measuring Harness Effects across Models in Realistic Agent Workflows",
+    "status": 200,
+    "latency_s": 0.393,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "146 - Harness-Bench Measuring Harness Effects across Models in Realistic Agent Workflows.pdf",
+      "146 - Harness-Bench Measuring Harness Effects across Models in Realistic Agent Workflows.pdf",
+      "146 - Harness-Bench Measuring Harness Effects across Models in Realistic Agent Workflows.pdf",
+      "146 - Harness-Bench Measuring Harness Effects across Models in Realistic Agent Workflows.pdf",
+      "146 - Harness-Bench Measuring Harness Effects across Models in Realistic Agent Workflows.pdf"
+    ]
+  },
+  "147 - EU-Agent-Bench Measuring Illegal Behavior of LLM Agents Under EU Law.pdf": {
+    "title": "EU-Agent-Bench Measuring Illegal Behavior of LLM Agents Under EU Law",
+    "status": 200,
+    "latency_s": 0.46,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "147 - EU-Agent-Bench Measuring Illegal Behavior of LLM Agents Under EU Law.pdf",
+      "147 - EU-Agent-Bench Measuring Illegal Behavior of LLM Agents Under EU Law.pdf",
+      "147 - EU-Agent-Bench Measuring Illegal Behavior of LLM Agents Under EU Law.pdf",
+      "147 - EU-Agent-Bench Measuring Illegal Behavior of LLM Agents Under EU Law.pdf",
+      "147 - EU-Agent-Bench Measuring Illegal Behavior of LLM Agents Under EU Law.pdf"
+    ]
+  },
+  "148 - Terminal-Bench Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces.pdf": {
+    "title": "Terminal-Bench Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces",
+    "status": 200,
+    "latency_s": 0.433,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 4,
+    "sources": [
+      "148 - Terminal-Bench Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces.pdf",
+      "144 - Agents' Last Exam.pdf",
+      "148 - Terminal-Bench Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces.pdf",
+      "148 - Terminal-Bench Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces.pdf",
+      "148 - Terminal-Bench Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces.pdf"
+    ]
+  },
+  "149 - Magentic Marketplace An Open-Source Environment for Studying Agentic Markets.pdf": {
+    "title": "Magentic Marketplace An Open-Source Environment for Studying Agentic Markets",
+    "status": 200,
+    "latency_s": 0.412,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "149 - Magentic Marketplace An Open-Source Environment for Studying Agentic Markets.pdf",
+      "149 - Magentic Marketplace An Open-Source Environment for Studying Agentic Markets.pdf",
+      "149 - Magentic Marketplace An Open-Source Environment for Studying Agentic Markets.pdf",
+      "149 - Magentic Marketplace An Open-Source Environment for Studying Agentic Markets.pdf",
+      "149 - Magentic Marketplace An Open-Source Environment for Studying Agentic Markets.pdf"
+    ]
+  },
+  "150 - Test-Driven AI Agent Definition (TDAD) Compiling Tool-Using Agents from Behavioral Specifications.pdf": {
+    "title": "Test-Driven AI Agent Definition (TDAD) Compiling Tool-Using Agents from Behavioral Specifications",
+    "status": 200,
+    "latency_s": 0.435,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "150 - Test-Driven AI Agent Definition (TDAD) Compiling Tool-Using Agents from Behavioral Specifications.pdf",
+      "150 - Test-Driven AI Agent Definition (TDAD) Compiling Tool-Using Agents from Behavioral Specifications.pdf",
+      "150 - Test-Driven AI Agent Definition (TDAD) Compiling Tool-Using Agents from Behavioral Specifications.pdf",
+      "150 - Test-Driven AI Agent Definition (TDAD) Compiling Tool-Using Agents from Behavioral Specifications.pdf",
+      "150 - Test-Driven AI Agent Definition (TDAD) Compiling Tool-Using Agents from Behavioral Specifications.pdf"
+    ]
+  },
+  "151 - SWE-rebench V2 Language-Agnostic SWE Task Collection at Scale.pdf": {
+    "title": "SWE-rebench V2 Language-Agnostic SWE Task Collection at Scale",
+    "status": 200,
+    "latency_s": 0.51,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "151 - SWE-rebench V2 Language-Agnostic SWE Task Collection at Scale.pdf",
+      "151 - SWE-rebench V2 Language-Agnostic SWE Task Collection at Scale.pdf",
+      "151 - SWE-rebench V2 Language-Agnostic SWE Task Collection at Scale.pdf",
+      "151 - SWE-rebench V2 Language-Agnostic SWE Task Collection at Scale.pdf",
+      "151 - SWE-rebench V2 Language-Agnostic SWE Task Collection at Scale.pdf"
+    ]
+  },
+  "152 - CreativityBench Evaluating Agent Creative Reasoning via Affordance-Based Tool Repurposing.pdf": {
+    "title": "CreativityBench Evaluating Agent Creative Reasoning via Affordance-Based Tool Repurposing",
+    "status": 200,
+    "latency_s": 0.538,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "152 - CreativityBench Evaluating Agent Creative Reasoning via Affordance-Based Tool Repurposing.pdf",
+      "152 - CreativityBench Evaluating Agent Creative Reasoning via Affordance-Based Tool Repurposing.pdf",
+      "152 - CreativityBench Evaluating Agent Creative Reasoning via Affordance-Based Tool Repurposing.pdf",
+      "152 - CreativityBench Evaluating Agent Creative Reasoning via Affordance-Based Tool Repurposing.pdf",
+      "152 - CreativityBench Evaluating Agent Creative Reasoning via Affordance-Based Tool Repurposing.pdf"
+    ]
+  },
+  "153 - RescueBench Can Embodied Agents Save Lives in the Wild.pdf": {
+    "title": "RescueBench Can Embodied Agents Save Lives in the Wild",
+    "status": 200,
+    "latency_s": 0.371,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "153 - RescueBench Can Embodied Agents Save Lives in the Wild.pdf",
+      "153 - RescueBench Can Embodied Agents Save Lives in the Wild.pdf",
+      "153 - RescueBench Can Embodied Agents Save Lives in the Wild.pdf",
+      "153 - RescueBench Can Embodied Agents Save Lives in the Wild.pdf",
+      "153 - RescueBench Can Embodied Agents Save Lives in the Wild.pdf"
+    ]
+  },
+  "154 - Agents Are Systems, Not Models Rethinking Agentic Evaluation.pdf": {
+    "title": "Agents Are Systems, Not Models Rethinking Agentic Evaluation",
+    "status": 200,
+    "latency_s": 0.416,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 1,
+    "sources": [
+      "154 - Agents Are Systems, Not Models Rethinking Agentic Evaluation.pdf",
+      "139 - Agent-as-a-Judge: Evaluating Agents with Agents.pdf",
+      "015 - Agentic AI A Comprehensive Survey of Architectures, Applications, and Future Directions.pdf",
+      "005 - AI Agents That Matter.pdf",
+      "005 - AI Agents That Matter.pdf"
+    ]
+  },
+  "155 - Task Contamination Language Models May Not Be Few-Shot Anymore.pdf": {
+    "title": "Task Contamination Language Models May Not Be Few-Shot Anymore",
+    "status": 200,
+    "latency_s": 0.379,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "155 - Task Contamination Language Models May Not Be Few-Shot Anymore.pdf",
+      "155 - Task Contamination Language Models May Not Be Few-Shot Anymore.pdf",
+      "155 - Task Contamination Language Models May Not Be Few-Shot Anymore.pdf",
+      "155 - Task Contamination Language Models May Not Be Few-Shot Anymore.pdf",
+      "155 - Task Contamination Language Models May Not Be Few-Shot Anymore.pdf"
+    ]
+  },
+  "156 - WebArena A Realistic Web Environment for Building Autonomous Agents.pdf": {
+    "title": "WebArena A Realistic Web Environment for Building Autonomous Agents",
+    "status": 200,
+    "latency_s": 0.452,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 4,
+    "sources": [
+      "156 - WebArena A Realistic Web Environment for Building Autonomous Agents.pdf",
+      "156 - WebArena A Realistic Web Environment for Building Autonomous Agents.pdf",
+      "156 - WebArena A Realistic Web Environment for Building Autonomous Agents.pdf",
+      "005 - AI Agents That Matter.pdf",
+      "156 - WebArena A Realistic Web Environment for Building Autonomous Agents.pdf"
+    ]
+  },
+  "157 - Sleeper Agents Training Deceptive LLMs that Persist Through Safety Training.pdf": {
+    "title": "Sleeper Agents Training Deceptive LLMs that Persist Through Safety Training",
+    "status": 200,
+    "latency_s": 0.485,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 3,
+    "sources": [
+      "157 - Sleeper Agents Training Deceptive LLMs that Persist Through Safety Training.pdf",
+      "119 - Agents of Chaos.pdf",
+      "167 - The Emerged Security and Privacy of LLM Agent A Survey with Case Studies.pdf",
+      "157 - Sleeper Agents Training Deceptive LLMs that Persist Through Safety Training.pdf",
+      "157 - Sleeper Agents Training Deceptive LLMs that Persist Through Safety Training.pdf"
+    ]
+  },
+  "158 - Prompt Infection LLM-to-LLM Prompt Injection within Multi-Agent Systems.pdf": {
+    "title": "Prompt Infection LLM-to-LLM Prompt Injection within Multi-Agent Systems",
+    "status": 200,
+    "latency_s": 0.409,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "158 - Prompt Infection LLM-to-LLM Prompt Injection within Multi-Agent Systems.pdf",
+      "158 - Prompt Infection LLM-to-LLM Prompt Injection within Multi-Agent Systems.pdf",
+      "158 - Prompt Infection LLM-to-LLM Prompt Injection within Multi-Agent Systems.pdf",
+      "158 - Prompt Infection LLM-to-LLM Prompt Injection within Multi-Agent Systems.pdf",
+      "158 - Prompt Infection LLM-to-LLM Prompt Injection within Multi-Agent Systems.pdf"
+    ]
+  },
+  "159 - AgentDojo A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents.pdf": {
+    "title": "AgentDojo A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents",
+    "status": 200,
+    "latency_s": 0.484,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "159 - AgentDojo A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents.pdf",
+      "159 - AgentDojo A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents.pdf",
+      "159 - AgentDojo A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents.pdf",
+      "159 - AgentDojo A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents.pdf",
+      "159 - AgentDojo A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents.pdf"
+    ]
+  },
+  "160 - Evaluating LLM Safety Across Child Development Stages A Simulated Agent Approach.pdf": {
+    "title": "Evaluating LLM Safety Across Child Development Stages A Simulated Agent Approach",
+    "status": 200,
+    "latency_s": 0.315,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 4,
+    "sources": [
+      "160 - Evaluating LLM Safety Across Child Development Stages A Simulated Agent Approach.pdf",
+      "160 - Evaluating LLM Safety Across Child Development Stages A Simulated Agent Approach.pdf",
+      "160 - Evaluating LLM Safety Across Child Development Stages A Simulated Agent Approach.pdf",
+      "160 - Evaluating LLM Safety Across Child Development Stages A Simulated Agent Approach.pdf",
+      "119 - Agents of Chaos.pdf"
+    ]
+  },
+  "161 - Can Large Language Models Develop Gambling Addiction.pdf": {
+    "title": "Can Large Language Models Develop Gambling Addiction",
+    "status": 200,
+    "latency_s": 0.359,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "161 - Can Large Language Models Develop Gambling Addiction.pdf",
+      "161 - Can Large Language Models Develop Gambling Addiction.pdf",
+      "161 - Can Large Language Models Develop Gambling Addiction.pdf",
+      "161 - Can Large Language Models Develop Gambling Addiction.pdf",
+      "161 - Can Large Language Models Develop Gambling Addiction.pdf"
+    ]
+  },
+  "162 - Chain of Thought Monitorability A New and Fragile Opportunity for AI Safety.pdf": {
+    "title": "Chain of Thought Monitorability A New and Fragile Opportunity for AI Safety",
+    "status": 200,
+    "latency_s": 0.433,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "162 - Chain of Thought Monitorability A New and Fragile Opportunity for AI Safety.pdf",
+      "162 - Chain of Thought Monitorability A New and Fragile Opportunity for AI Safety.pdf",
+      "162 - Chain of Thought Monitorability A New and Fragile Opportunity for AI Safety.pdf",
+      "162 - Chain of Thought Monitorability A New and Fragile Opportunity for AI Safety.pdf",
+      "162 - Chain of Thought Monitorability A New and Fragile Opportunity for AI Safety.pdf"
+    ]
+  },
+  "163 - Agent2Agent Threats in Safety-Critical LLM Assistants A Human-Centric Taxonomy.pdf": {
+    "title": "Agent2Agent Threats in Safety-Critical LLM Assistants A Human-Centric Taxonomy",
+    "status": 200,
+    "latency_s": 0.52,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 2,
+    "sources": [
+      "163 - Agent2Agent Threats in Safety-Critical LLM Assistants A Human-Centric Taxonomy.pdf",
+      "167 - The Emerged Security and Privacy of LLM Agent A Survey with Case Studies.pdf",
+      "167 - The Emerged Security and Privacy of LLM Agent A Survey with Case Studies.pdf",
+      "167 - The Emerged Security and Privacy of LLM Agent A Survey with Case Studies.pdf",
+      "163 - Agent2Agent Threats in Safety-Critical LLM Assistants A Human-Centric Taxonomy.pdf"
+    ]
+  },
+  "164 - AI Agent Traps.pdf": {
+    "title": "AI Agent Traps",
+    "status": 200,
+    "latency_s": 0.42,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "164 - AI Agent Traps.pdf",
+      "164 - AI Agent Traps.pdf",
+      "164 - AI Agent Traps.pdf",
+      "164 - AI Agent Traps.pdf",
+      "164 - AI Agent Traps.pdf"
+    ]
+  },
+  "165 - MELON.pdf": {
+    "title": "MELON",
+    "status": 200,
+    "latency_s": 0.355,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "165 - MELON.pdf",
+      "165 - MELON.pdf",
+      "165 - MELON.pdf",
+      "165 - MELON.pdf",
+      "165 - MELON.pdf"
+    ]
+  },
+  "166 - Claudini Autoresearch Discovers State-of-the-Art Adversarial Attack Algorithms for LLMs.pdf": {
+    "title": "Claudini Autoresearch Discovers State-of-the-Art Adversarial Attack Algorithms for LLMs",
+    "status": 200,
+    "latency_s": 0.413,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "166 - Claudini Autoresearch Discovers State-of-the-Art Adversarial Attack Algorithms for LLMs.pdf",
+      "166 - Claudini Autoresearch Discovers State-of-the-Art Adversarial Attack Algorithms for LLMs.pdf",
+      "166 - Claudini Autoresearch Discovers State-of-the-Art Adversarial Attack Algorithms for LLMs.pdf",
+      "166 - Claudini Autoresearch Discovers State-of-the-Art Adversarial Attack Algorithms for LLMs.pdf",
+      "166 - Claudini Autoresearch Discovers State-of-the-Art Adversarial Attack Algorithms for LLMs.pdf"
+    ]
+  },
+  "167 - The Emerged Security and Privacy of LLM Agent A Survey with Case Studies.pdf": {
+    "title": "The Emerged Security and Privacy of LLM Agent A Survey with Case Studies",
+    "status": 200,
+    "latency_s": 0.417,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "167 - The Emerged Security and Privacy of LLM Agent A Survey with Case Studies.pdf",
+      "167 - The Emerged Security and Privacy of LLM Agent A Survey with Case Studies.pdf",
+      "167 - The Emerged Security and Privacy of LLM Agent A Survey with Case Studies.pdf",
+      "167 - The Emerged Security and Privacy of LLM Agent A Survey with Case Studies.pdf",
+      "167 - The Emerged Security and Privacy of LLM Agent A Survey with Case Studies.pdf"
+    ]
+  },
+  "168 - AI Agents Enable Adaptive Computer Worms.pdf": {
+    "title": "AI Agents Enable Adaptive Computer Worms",
+    "status": 200,
+    "latency_s": 0.492,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "168 - AI Agents Enable Adaptive Computer Worms.pdf",
+      "168 - AI Agents Enable Adaptive Computer Worms.pdf",
+      "168 - AI Agents Enable Adaptive Computer Worms.pdf",
+      "168 - AI Agents Enable Adaptive Computer Worms.pdf",
+      "168 - AI Agents Enable Adaptive Computer Worms.pdf"
+    ]
+  },
+  "169 - Ctrl-Z Controlling AI Agents via Resampling.pdf": {
+    "title": "Ctrl-Z Controlling AI Agents via Resampling",
+    "status": 200,
+    "latency_s": 0.404,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "169 - Ctrl-Z Controlling AI Agents via Resampling.pdf",
+      "169 - Ctrl-Z Controlling AI Agents via Resampling.pdf",
+      "169 - Ctrl-Z Controlling AI Agents via Resampling.pdf",
+      "169 - Ctrl-Z Controlling AI Agents via Resampling.pdf",
+      "169 - Ctrl-Z Controlling AI Agents via Resampling.pdf"
+    ]
+  },
+  "170 - MemoryGraft Persistent Compromise of LLM Agents via Poisoned Experience Retrieval.pdf": {
+    "title": "MemoryGraft Persistent Compromise of LLM Agents via Poisoned Experience Retrieval",
+    "status": 200,
+    "latency_s": 0.386,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "170 - MemoryGraft Persistent Compromise of LLM Agents via Poisoned Experience Retrieval.pdf",
+      "170 - MemoryGraft Persistent Compromise of LLM Agents via Poisoned Experience Retrieval.pdf",
+      "170 - MemoryGraft Persistent Compromise of LLM Agents via Poisoned Experience Retrieval.pdf",
+      "170 - MemoryGraft Persistent Compromise of LLM Agents via Poisoned Experience Retrieval.pdf",
+      "170 - MemoryGraft Persistent Compromise of LLM Agents via Poisoned Experience Retrieval.pdf"
+    ]
+  },
+  "171 - Towards Understanding Sycophancy in Language Models.pdf": {
+    "title": "Towards Understanding Sycophancy in Language Models",
+    "status": 200,
+    "latency_s": 0.398,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 4,
+    "sources": [
+      "171 - Towards Understanding Sycophancy in Language Models.pdf",
+      "171 - Towards Understanding Sycophancy in Language Models.pdf",
+      "070 - LLM Social Simulations Are a Promising Research Method.pdf",
+      "171 - Towards Understanding Sycophancy in Language Models.pdf",
+      "171 - Towards Understanding Sycophancy in Language Models.pdf"
+    ]
+  },
+  "172 - Ethical Coordination of LLM Multi-Agent Systems.pdf": {
+    "title": "Ethical Coordination of LLM Multi-Agent Systems",
+    "status": 200,
+    "latency_s": 0.418,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 4,
+    "sources": [
+      "172 - Ethical Coordination of LLM Multi-Agent Systems.pdf",
+      "172 - Ethical Coordination of LLM Multi-Agent Systems.pdf",
+      "172 - Ethical Coordination of LLM Multi-Agent Systems.pdf",
+      "172 - Ethical Coordination of LLM Multi-Agent Systems.pdf",
+      "167 - The Emerged Security and Privacy of LLM Agent A Survey with Case Studies.pdf"
+    ]
+  },
+  "173 - AI bots are flooding researchers with requests for money and time.pdf": {
+    "title": "AI bots are flooding researchers with requests for money and time",
+    "status": 200,
+    "latency_s": 0.41,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 2,
+    "sources": [
+      "173 - AI bots are flooding researchers with requests for money and time.pdf",
+      "173 - AI bots are flooding researchers with requests for money and time.pdf",
+      "093 - Can AI agents conduct open-ended AI research Early evidence from two case studies.pdf",
+      "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf",
+      "093 - Can AI agents conduct open-ended AI research Early evidence from two case studies.pdf"
+    ]
+  },
+  "174 - Tool Receipts, Not Zero-Knowledge Proofs Practical Hallucination Detection for AI Agents.pdf": {
+    "title": "Tool Receipts, Not Zero-Knowledge Proofs Practical Hallucination Detection for AI Agents",
+    "status": 200,
+    "latency_s": 0.35,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 4,
+    "sources": [
+      "174 - Tool Receipts, Not Zero-Knowledge Proofs Practical Hallucination Detection for AI Agents.pdf",
+      "174 - Tool Receipts, Not Zero-Knowledge Proofs Practical Hallucination Detection for AI Agents.pdf",
+      "174 - Tool Receipts, Not Zero-Knowledge Proofs Practical Hallucination Detection for AI Agents.pdf",
+      "174 - Tool Receipts, Not Zero-Knowledge Proofs Practical Hallucination Detection for AI Agents.pdf",
+      "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf"
+    ]
+  },
+  "175 - WOLF.pdf": {
+    "title": "WOLF",
+    "status": 200,
+    "latency_s": 0.37,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "175 - WOLF.pdf",
+      "175 - WOLF.pdf",
+      "175 - WOLF.pdf",
+      "175 - WOLF.pdf",
+      "175 - WOLF.pdf"
+    ]
+  },
+  "176 - Emergence of human-like polarization among large language model agents.pdf": {
+    "title": "Emergence of human-like polarization among large language model agents",
+    "status": 200,
+    "latency_s": 0.412,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "176 - Emergence of human-like polarization among large language model agents.pdf",
+      "176 - Emergence of human-like polarization among large language model agents.pdf",
+      "176 - Emergence of human-like polarization among large language model agents.pdf",
+      "176 - Emergence of human-like polarization among large language model agents.pdf",
+      "176 - Emergence of human-like polarization among large language model agents.pdf"
+    ]
+  },
+  "177 - Emergent Abilities of Large Language Models.pdf": {
+    "title": "Emergent Abilities of Large Language Models",
+    "status": 200,
+    "latency_s": 0.451,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "177 - Emergent Abilities of Large Language Models.pdf",
+      "177 - Emergent Abilities of Large Language Models.pdf",
+      "177 - Emergent Abilities of Large Language Models.pdf",
+      "177 - Emergent Abilities of Large Language Models.pdf",
+      "177 - Emergent Abilities of Large Language Models.pdf"
+    ]
+  },
+  "178 - Molt Dynamics.pdf": {
+    "title": "Molt Dynamics",
+    "status": 200,
+    "latency_s": 0.429,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 3,
+    "sources": [
+      "178 - Molt Dynamics.pdf",
+      "181 - Agentic World Modeling Foundations, Capabilities, Laws, and Beyond.pdf",
+      "178 - Molt Dynamics.pdf",
+      "178 - Molt Dynamics.pdf",
+      "119 - Agents of Chaos.pdf"
+    ]
+  },
+  "179 - Are Emergent Abilities in Large Language Models just In-Context Learning.pdf": {
+    "title": "Are Emergent Abilities in Large Language Models just In-Context Learning",
+    "status": 200,
+    "latency_s": 0.366,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 3,
+    "sources": [
+      "179 - Are Emergent Abilities in Large Language Models just In-Context Learning.pdf",
+      "179 - Are Emergent Abilities in Large Language Models just In-Context Learning.pdf",
+      "177 - Emergent Abilities of Large Language Models.pdf",
+      "177 - Emergent Abilities of Large Language Models.pdf",
+      "179 - Are Emergent Abilities in Large Language Models just In-Context Learning.pdf"
+    ]
+  },
+  "180 - Latent Collaboration in Multi-Agent Systems.pdf": {
+    "title": "Latent Collaboration in Multi-Agent Systems",
+    "status": 200,
+    "latency_s": 0.514,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "180 - Latent Collaboration in Multi-Agent Systems.pdf",
+      "180 - Latent Collaboration in Multi-Agent Systems.pdf",
+      "180 - Latent Collaboration in Multi-Agent Systems.pdf",
+      "180 - Latent Collaboration in Multi-Agent Systems.pdf",
+      "180 - Latent Collaboration in Multi-Agent Systems.pdf"
+    ]
+  },
+  "181 - Agentic World Modeling Foundations, Capabilities, Laws, and Beyond.pdf": {
+    "title": "Agentic World Modeling Foundations, Capabilities, Laws, and Beyond",
+    "status": 200,
+    "latency_s": 0.487,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "181 - Agentic World Modeling Foundations, Capabilities, Laws, and Beyond.pdf",
+      "181 - Agentic World Modeling Foundations, Capabilities, Laws, and Beyond.pdf",
+      "181 - Agentic World Modeling Foundations, Capabilities, Laws, and Beyond.pdf",
+      "181 - Agentic World Modeling Foundations, Capabilities, Laws, and Beyond.pdf",
+      "181 - Agentic World Modeling Foundations, Capabilities, Laws, and Beyond.pdf"
+    ]
+  },
+  "182 - The Ethics of Advanced AI Assistants.pdf": {
+    "title": "The Ethics of Advanced AI Assistants",
+    "status": 200,
+    "latency_s": 0.507,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 5,
+    "sources": [
+      "182 - The Ethics of Advanced AI Assistants.pdf",
+      "182 - The Ethics of Advanced AI Assistants.pdf",
+      "182 - The Ethics of Advanced AI Assistants.pdf",
+      "182 - The Ethics of Advanced AI Assistants.pdf",
+      "182 - The Ethics of Advanced AI Assistants.pdf"
+    ]
+  },
+  "183 - We need a new ethics for a world of AI agents.pdf": {
+    "title": "We need a new ethics for a world of AI agents",
+    "status": 200,
+    "latency_s": 0.528,
+    "found": true,
+    "rank": 1,
+    "chunks_from_paper": 1,
+    "sources": [
+      "183 - We need a new ethics for a world of AI agents.pdf",
+      "182 - The Ethics of Advanced AI Assistants.pdf",
+      "182 - The Ethics of Advanced AI Assistants.pdf",
+      "182 - The Ethics of Advanced AI Assistants.pdf",
+      "182 - The Ethics of Advanced AI Assistants.pdf"
+    ]
+  }
+}

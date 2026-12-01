@@ -1,0 +1,70 @@
+{
+  "id": "A19",
+  "type": "single_fact",
+  "question": "Which hallucination type had the lowest detection rate for the NabaOS receipt-based verifier?",
+  "requested_at": "2026-12-01T21:19:24.832441+00:00",
+  "status": 200,
+  "latency_s": 0.839,
+  "attempts": 1,
+  "response": {
+    "id": "chatcmpl-daa2ec22-322e-468d-b3c2-586189b6da41",
+    "object": "chat.completion",
+    "created": 1796159964,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The hallucination type with the lowest detection rate for the NabaOS receipt-based verifier is \"Inference-as-Fact\" with a detection rate of 82.3%."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1508,
+      "completion_tokens": 39,
+      "total_tokens": 1547
+    },
+    "contexts": [
+      {
+        "text": "Hallucination Type NabaOS Self-Cons. SVIP Regex   Fabricated Tool Call 94.2% 38% 65% 20% Count Mismatch 87.6% 52% 71% 45% Fact Mismatch 89.1% 41% 68% 30% Inference-as-Fact 82.3% 55% 72% 15% False Absence 91.3% 35% 60% 25% Source Fabrication 78.4% 48% 58% 12%   NabaOS is strongest on fabricated tool calls (94.2%) and false absence claims (91.3%), both of which are deterministically verifiable through receipt lookup: a fabricated tool call references a receipt ID that does not exist, and a false absence claim contradicts a receipt with result count   > 0. Detection of count mismatches (87.6%) and fact mismatches (89.1%) is also high, relying on the result count and facts fields of the receipt respectively.   Inference-as-fact detection (82.3%) is lower because it depends partly on the LLM’s self-tagging: if the model labels an inference as tool output rather than inference, the verification engine must rely on heuristic comparison between the claim and the receipt facts, which is less reliable.",
+        "score": 0.6352052115764195,
+        "source": "174 - Tool Receipts, Not Zero-Knowledge Proofs Practical Hallucination Detection for AI Agents.pdf",
+        "page": 10
+      },
+      {
+        "text": "RAG-Grounding achieves moderate detection (52%) but suffers from a high FPR (18%) because semantic similarity thresholds are difficult to calibrate—paraphrased correct claims are often flagged as mismatches.   NabaOS’s advantage stems from operating on structured execution evidence (receipts) rather than on the text of the response. Receipt verification is deterministic for fabricated tool calls, count mismatches, and false absences, eliminating the ambiguity inherent in text-based comparison.   5.3 Detection by Hallucination Type   Table 4 disaggregates detection rates by hallucination type.   Table 4: Detection rate by hallucination type across methods.   Hallucination Type NabaOS Self-Cons.",
+        "score": 0.6292574426447121,
+        "source": "174 - Tool Receipts, Not Zero-Knowledge Proofs Practical Hallucination Detection for AI Agents.pdf",
+        "page": 10
+      },
+      {
+        "text": "Latency is the additional time per response. Cost is the additional monetary cost per request.   Method Detection Rate FPR Latency Cost/req   No Verification 0% 0% 0ms $0 Self-Consistency 45% 12% +3–5 s +$0.03 RAG-Grounding 52% 18% +1–2 s +$0.01 Output Regex 35% 8% +2ms $0 SVIP-style 68% 10% +50ms $0 NabaOS (ours) 91% 4% +12ms $0   5.2 Main Results   Table 3 presents the aggregate results across all 1,800 scenarios. NabaOS achieves the highest detection rate at 91% while maintaining the lowest false positive   rate at 4%. The only method with lower latency is Output Regex (2ms), but Regex detects only 35% of hallucinations. The self-consistency baseline has a higher false positive rate (12%) because natural response variation between two LLM calls can introduce spurious differences, and its latency of 3–5 seconds makes it impractical for interactive use. RAG-Grounding achieves moderate detection (52%) but suffers from a high FPR (18%) because semantic similarity thresholds are difficult to calibrate—paraphrased correct claims are often flagged as mismatches.",
+        "score": 0.608063844105702,
+        "source": "174 - Tool Receipts, Not Zero-Knowledge Proofs Practical Hallucination Detection for AI Agents.pdf",
+        "page": 10
+      },
+      {
+        "text": "Claims with similarity below a tuned threshold are flagged (Lewis et al., 2020).   4. Output Regex. Pattern-matching rules detect common hallucination signals: number mis- matches between tool output and response, fabricated citation patterns, and hedging language inconsistent with reported certainty.   5. SVIP-style. A lightweight classifier trained on response features (token-level entropy, claim density, tool reference density) to predict hallucination, inspired by Sun et al. (2025).   6. NabaOS (ours). Full epistemic verification with HMAC-signed receipts, self-tagging, and claim-level pramān. a classification.   All methods except Self-Consistency are evaluated without additional LLM calls, ensuring fair latency comparison.   9Table 3: Main results on NyayaVerifyBench. Detection Rate is the percentage of injected hallucinations correctly identified. FPR is the false positive rate on clean control scenarios. Latency is the additional time per response. Cost is the additional monetary cost per request.",
+        "score": 0.5779306765628859,
+        "source": "174 - Tool Receipts, Not Zero-Knowledge Proofs Practical Hallucination Detection for AI Agents.pdf",
+        "page": 9
+      },
+      {
+        "text": "NabaOS is complementary—it could in principle be composed with ZK proofs to achieve both computational and semantic verification.   2.2 Hallucination Detection   Hallucination detection in LLMs has been extensively studied (Ji et al., 2023). VerifierQ (Qi et al., 2025) trains Q-learning-based verifiers that learn to assess factual correctness through reward sig- nals. SVIP (Sun et al., 2025) trains a learned inspector model to detect tampering and hallucination in LLM outputs. Self-consistency checking (Wang et al., 2023) samples multiple responses from the LLM and flags claims that are not stable across samples, achieving moderate detection rates but doubling or tripling inference cost. Chain-of-verification (Dhuliawala et al., 2023) prompts the   3model to generate its own verification questions and answer them, relying on the model’s abil- ity to detect its own errors. Retrieval-augmented generation (RAG) (Lewis et al., 2020) grounds generation in retrieved documents, reducing but not eliminating hallucination.   These methods operate at the linguistic or statistical level: they analyze the text of the response. NabaOS operates at the execution level: it analyzes the tool execution trace.",
+        "score": 0.5601166865249518,
+        "source": "174 - Tool Receipts, Not Zero-Knowledge Proofs Practical Hallucination Detection for AI Agents.pdf",
+        "page": 3
+      }
+    ],
+    "sources": [
+      "174 - Tool Receipts, Not Zero-Knowledge Proofs Practical Hallucination Detection for AI Agents.pdf",
+      "174 - Tool Receipts, Not Zero-Knowledge Proofs Practical Hallucination Detection for AI Agents.pdf",
+      "174 - Tool Receipts, Not Zero-Knowledge Proofs Practical Hallucination Detection for AI Agents.pdf",
+      "174 - Tool Receipts, Not Zero-Knowledge Proofs Practical Hallucination Detection for AI Agents.pdf",
+      "174 - Tool Receipts, Not Zero-Knowledge Proofs Practical Hallucination Detection for AI Agents.pdf"
+    ]
+  },
+  "error": null
+}

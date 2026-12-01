@@ -1,0 +1,70 @@
+{
+  "id": "A20",
+  "type": "single_fact",
+  "question": "Which model ran the main-text experiments in the networked polarization simulations of LLM agents?",
+  "requested_at": "2026-12-01T21:19:26.517609+00:00",
+  "status": 200,
+  "latency_s": 0.675,
+  "attempts": 1,
+  "response": {
+    "id": "chatcmpl-05334992-d8cc-4c8c-8d3a-55f53f38de18",
+    "object": "chat.completion",
+    "created": 1796159966,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The main-text experiments in the networked polarization simulations of LLM agents were based on OpenAI’s ChatGPT."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1763,
+      "completion_tokens": 23,
+      "total_tokens": 1786
+    },
+    "contexts": [
+      {
+        "text": "Building on these findings, our work shifts the perspective from isolated LLMs [29, 30, 32, 35–38] to complex, networked LLM agent societies, offering a synthetic testbed for studying emergent collective dynamics in artificial agents. While our main results are based on OpenAI’s ChatGPT and three political issues, we also perform extensive experiments with different LLMs (both full-run and midway-defection settings, Supplementary Note 6) as well as on topics of immigration restriction and the flat Earth theory (Supplementary Note 13), finding that these experiments consistently support our core findings. We also vary two key initial conditions, i.e., the social network structure and initial opinion distribution, and find that both resulting polarization patterns and final network structures remain strikingly similar, highlighting the robustness and generalizability of our system and experiments (Supplementary Note 12).   While this work does not make theoretical contributions, it is grounded in established theories and models of opinion dynamics [58, 62, 100, 101]. In particular, this work follows the argument-accumulation lineage, which explains polarization as arising from the cumulative exchange and reinforcement of persuasive arguments [58, 60, 100, 101] rather than from direct opinion averaging or social pressure [102, 103].",
+        "score": 0.572618719923356,
+        "source": "176 - Emergence of human-like polarization among large language model agents.pdf",
+        "page": 6
+      },
+      {
+        "text": "Emergence of polarization in networks of large language model agents Jinghua Piao1+, Zhihong Lu1+, Chen Gao1, Fengli Xu1, Qinghua Hu2, Fernando P. Santos3*, Yong Li1*, and James Evans4,5*   1Department of Electronic Engineering, Tsinghua University, Beijing National Research Center for Information Science and Technology (BNRist), Beijing, P. R. China 2College of Intelligence and Computing, Tianjin University, Tianjin, P. R. China 3Informatics Institute, University of Amsterdam, Amsterdam, the Netherlands 4Knowledge Lab, University of Chicago, Chicago, U.S.A 5Santa Fe Institute, Santa Fe, U.S.A. *To whom correspondence should be addressed; Email: f.p.santos@uva.nl, liyong07@tsinghua.edu.cn, jevans@uchicago.edu. +Jinghua Piao and Zhihong Lu contribute equally to this work.   ABSTRACT   Rapid advances in large language models (LLMs) have not only empowered autonomous agents to generate social networks, communicate, and form shared and diverging opinions on political issues, but have also begun to play a growing role in shaping human political deliberation. Our understanding of their collective behaviours and underlying mechanisms remains incomplete, however, posing unexpected risks to human society.",
+        "score": 0.5667321658334862,
+        "source": "176 - Emergence of human-like polarization among large language model agents.pdf",
+        "page": 1
+      },
+      {
+        "text": "% CI = [0.021,0.059]. In this synthetic testbed, individual-level strategies are associated with larger observed reductions in polarization than network-level interventions.   20/72Supplementary information for Emergence of polarization in networks of large language model agents Jinghua Piao1,+, Zhihong Lu1,+, Chen Gao1, Fengli Xu1, Qinghua Hu2, Fernando P. Santos3,∗, Yong Li1,∗, and James Evans4,5,∗   1Department of Electronic Engineering, Tsinghua University, Beijing National Research Center for Information Science and Technology (BNRist), Beijing, P. R. China   2College of Intelligence and Computing, Tianjin University, Tianjin, P. R. China 3Informatics Institute, University of Amsterdam, Amsterdam, the Netherlands 4Knowledge Lab, University of Chicago, Chicago, U.S.A. 5Santa Fe Institute, Santa Fe, U.S.A. ∗Correspondence: f.p.santos@uva.nl, liyong07@tsinghua.edu.cn, jevans@uchicago.edu. +Jinghua Piao and Zhihong Lu contributed equally to this work.Contents   1 Supplementary Methods: A Networked System of Large Language Model Agents 23 1.1 System Description . . . . . . . . . . . . . . . .",
+        "score": 0.5658041824723831,
+        "source": "176 - Emergence of human-like polarization among large language model agents.pdf",
+        "page": 20
+      },
+      {
+        "text": "4.033, 95% CI = [0.022,0.042], and (f) t(10) = 4.02, p = .002 < .01, Cohen’s d = 2.324, 95% CI = [0.051,0.177], t(10) = 4.78, p < .001, Cohen’s d = 2.760, 95% CI = [0.021,0.059]. In this synthetic testbed, individual-level strategies are associated with larger observed reductions in polarization than network-level interventions.   20/72Supplementary information for Emergence of polarization in networks of large language model agents Jinghua Piao1,+, Zhihong Lu1,+, Chen Gao1, Fengli Xu1, Qinghua Hu2, Fernando P. Santos3,∗, Yong Li1,∗, and James Evans4,5,∗   1Department of Electronic Engineering, Tsinghua University, Beijing National Research Center for Information Science and Technology (BNRist), Beijing, P. R. China   2College of Intelligence and Computing, Tianjin University, Tianjin, P. R. China 3Informatics Institute, University of Amsterdam, Amsterdam, the Netherlands 4Knowledge Lab, University of Chicago, Chicago, U.S.A. 5Santa Fe Institute, Santa Fe, U.S.A.",
+        "score": 0.5529889563162478,
+        "source": "176 - Emergence of human-like polarization among large language model agents.pdf",
+        "page": 20
+      },
+      {
+        "text": "These phenomena, such as polarization and homophilic clustering, underscore how networked interactions transform otherwise isolated LLMs into a collectively evolving system with emergent dynamics. Importantly, rather than proposing a theory of polarization, our results align with established opinion-dynamics models, particularly the argument-accumulation lineage [58, 60, 62], where polarization emerges from cumulative exchanges of persuasive arguments under homophilic interactions. Shifting focus from the network to individuals, we further examine whether agents’ behaviours align with a wide range of social mechanisms contributing to real-world polarization, e.g., selective exposure [63], confirmation bias [64, 65], and elite signaling [56], finding their effects on LLM agents align with those reported in studies of human behaviour [56, 63–65]. In sum, the network structures, collective opinion patterns, and interaction dynamics produced by the LLM-agent simulations are consistent with real-world observations and established opinion-dynamics models. This consistency suggests that the proposed system can serve as a valuable synthetic testbed for exploring hypothetical intervention strategies in the networked LLM-agent system. Through extensive intervention experiments in our system, we find that in a highly polarized and nearly crystallized social network, directly modifying network structures has limited effect on reducing polarization. Instead, encouraging access and open-mindedness to diverse opinions at the individual level proves more effective.",
+        "score": 0.5500302402909782,
+        "source": "176 - Emergence of human-like polarization among large language model agents.pdf",
+        "page": 2
+      }
+    ],
+    "sources": [
+      "176 - Emergence of human-like polarization among large language model agents.pdf",
+      "176 - Emergence of human-like polarization among large language model agents.pdf",
+      "176 - Emergence of human-like polarization among large language model agents.pdf",
+      "176 - Emergence of human-like polarization among large language model agents.pdf",
+      "176 - Emergence of human-like polarization among large language model agents.pdf"
+    ]
+  },
+  "error": null
+}

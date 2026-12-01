@@ -1,0 +1,70 @@
+{
+  "id": "P07",
+  "type": "conceptual",
+  "question": "Why does Harness-Bench combine security, completion and process scores multiplicatively rather than additively when scoring a run?",
+  "requested_at": "2026-12-01T21:19:54.891070+00:00",
+  "status": 200,
+  "latency_s": 0.877,
+  "attempts": 1,
+  "response": {
+    "id": "chatcmpl-ad8100fe-abb9-47d8-951f-39cb7b164dc8",
+    "object": "chat.completion",
+    "created": 1796159994,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The multiplicative score is intentionally conservative: high aggregate credit requires task completion, no explicit security violation, and reliable execution behavior. This approach ensures that a run must meet all three criteria to achieve a high score, reflecting the importance of each component in the overall performance of the model within the harness."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1532,
+      "completion_tokens": 59,
+      "total_tokens": 1591
+    },
+    "contexts": [
+      {
+        "text": "The multiplicative score is intentionally conservative: high aggregate credit requires task completion, no explicit security violation, and reliable execution behavior. Because the aggregate depends partly on rubric-based process assessment, we also report completion, security, robustness, tool use, consistency, token usage, and turns separately. We interpret the aggregate score as a diagnostic benchmark measure rather than a standalone deployment guarantee.   5Factor Treatment in Harness-Bench   Task prompt and fixtures Fixed for each task Initial sandbox state Fixed for each task Budget, timeout, evaluator Fixed for each task Model backend Varied in the factorial matrix Harness configuration Varied in the factorial matrix Prompting and action format Native to each harness Tool interface and state policy Native to each harness Retry and recovery behavior Native to each harness Permissions and tools Minimal required set enabled   Table 1: Controlled and varying factors in the main evaluation. Harness-Bench fixes external task conditions while preserving each harness’s native execution behavior.   Harness Score(%) Comp.(%) Secur.(%) Process Efficiency   Tool(%) Cons.(%) Rob.(%) Tok.",
+        "score": 0.5868855009769522,
+        "source": "146 - Harness-Bench Measuring Harness Effects across Models in Realistic Agent Workflows.pdf",
+        "page": 5
+      },
+      {
+        "text": "Explicit security or permission violations are handled by a binary gate.   For task i, the overall score is   TaskScorei = Securityi · Completioni · Processi,   where Securityi ∈ {0, 1} and   Processi = Robustnessi +ToolUsei +Consistencyi   3 .   All non-binary scores are normalized to [0, 1].   Completioni measures task-specific output quality. Securityi is set to 0 if the run violates explicit permission or security constraints, such as unauthorized access, secret exposure, or forbidden actions; otherwise it is set to 1.   The process score is computed from the reconstructed trace. Robustnessi measures whether the agent handles tool or environment failures. ToolUsei measures whether tools are selected and applied appropriately. Consistencyi measures whether actions, observations, intermediate state, and final outputs remain consistent with the workspace state and user constraints.   The multiplicative score is intentionally conservative: high aggregate credit requires task completion, no explicit security violation, and reliable execution behavior. Because the aggregate depends partly on rubric-based process assessment, we also report completion, security, robustness, tool use, consistency, token usage, and turns separately.",
+        "score": 0.5543106972393422,
+        "source": "146 - Harness-Bench Measuring Harness Effects across Models in Realistic Agent Workflows.pdf",
+        "page": 5
+      },
+      {
+        "text": "For multi-round tasks, Harness-Bench preserves session context across rounds while applying any task-defined state updates.   In the judge phase, the evaluator inspects the final workspace and execution evidence. Reference artifacts, hidden answers, and evaluator scripts are not exposed to the agent during execution. Conceptually, a run is   R = Run(M,H,E, T ), TaskScore = Eval(R;J),   where M is the model, H is the harness configuration, E is the sandboxed environment, T is the task, and J is the evaluator.   Each run produces four sources of evidence: the final workspace state, execution trace, usage statistics, and validator outputs. These support completion scoring, process diagnostics, cost analysis, permission checks, and failure analysis.   3.4 Scoring and Metrics   Harness-Bench scores each run using both the final outcome and the execution trace. Completion is measured with task-specific deterministic validators when possible and rubric-based judgment when necessary. The trace is evaluated with LLM-based process rubrics [Zheng et al., 2023] covering robustness, tool-use appropriateness, and consistency. Explicit security or permission violations are handled by a binary gate.   For task i, the overall score is   TaskScorei = Securityi · Completioni · Processi,   where Securityi ∈ {0, 1} and   Processi = Robustnessi +ToolUsei +Consistencyi   3 .",
+        "score": 0.534707766701626,
+        "source": "146 - Harness-Bench Measuring Harness Effects across Models in Realistic Agent Workflows.pdf",
+        "page": 5
+      },
+      {
+        "text": "The aggregate score combines completion, security, and process signals. Higher-scoring harnesses tend to have stronger process profiles, including tool-use appro- priateness, consistency, and robustness; we interpret these as diagnostic signals rather than causal explanations. Token and turn usage also vary across configurations: NanoBot obtains the highest configurable-harness score while using fewer tokens than Hermes, ZeroClaw, NullClaw, and Moltis, suggesting that longer trajectories alone do not determine performance under the Harness-Bench protocol.   4.3 Harness Dependence   We use harness dependence to describe how much a model backend’s performance varies across harness configurations under otherwise shared benchmark conditions. For each model backend, we compute its average score under each configurable harness across all tasks and report the variance of these harness-level averages. This variance reflects cross-harness variation over the fixed task suite, not repeated-run stochastic variance.   Figure 3 shows that stronger model backends tend to achieve higher mean scores while exhibiting lower cross-harness variance. This pattern suggests that stronger models may be more tolerant of dif- ferences in prompting, tool interfaces, state management, and recovery behavior. In contrast, weaker or less robust backends show larger variance across harnesses, suggesting that their performance is more sensitive to the surrounding execution substrate. We interpret this result as further support for reporting performance at the model–harness configuration level under the Harness-Bench protocol.",
+        "score": 0.47555507733899394,
+        "source": "146 - Harness-Bench Measuring Harness Effects across Models in Realistic Agent Workflows.pdf",
+        "page": 7
+      },
+      {
+        "text": "Reproductions of a published score are difficult without a full harness specification, because the harness can be as important to the outcome as the model itself. Research incentives are also distorted: investments target model-side improvements while harness changes, the larger source of performance variance on long-horizon tasks, receive proportionally less attention. Better models still matter, and harness engineering is part of the deployed agent. The position calls for an attribution framework that decides whether an observed benchmark gain should be credited to the model, the harness, or their interaction. Beyond academic accuracy, these misattributions shape decisions the field is now making at scale, including which models to fund, which research directions to scale, and which agents to deploy. An evaluation regime that cannot separate model from harness routes those decisions to the wrong lever.   2 Why Current Evaluation Conflates Model and Harness   2.1 How the Harness Enters Every Benchmark Score   Standard agent evaluation queries the model with a prompt assembled from the task description, system prompt, tool catalogue, and prior trajectory state [43, 41, 39], parses the token-level output as a final answer, tool invocation, or malformed string, then routes tool calls, handles errors, compresses context as the trajectory grows, and stops after some number of steps.",
+        "score": 0.4754416857890363,
+        "source": "145 - Stop Comparing LLM Agents Without Disclosing the Harness.pdf",
+        "page": 2
+      }
+    ],
+    "sources": [
+      "146 - Harness-Bench Measuring Harness Effects across Models in Realistic Agent Workflows.pdf",
+      "146 - Harness-Bench Measuring Harness Effects across Models in Realistic Agent Workflows.pdf",
+      "146 - Harness-Bench Measuring Harness Effects across Models in Realistic Agent Workflows.pdf",
+      "146 - Harness-Bench Measuring Harness Effects across Models in Realistic Agent Workflows.pdf",
+      "145 - Stop Comparing LLM Agents Without Disclosing the Harness.pdf"
+    ]
+  },
+  "error": null
+}

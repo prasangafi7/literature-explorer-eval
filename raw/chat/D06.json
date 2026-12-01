@@ -1,0 +1,70 @@
+{
+  "id": "D06",
+  "type": "paraphrased",
+  "question": "Can model hallucinations actually be useful for coming up with new scientific hypotheses?",
+  "requested_at": "2026-12-01T21:18:55.004409+00:00",
+  "status": 200,
+  "latency_s": 0.989,
+  "attempts": 1,
+  "response": {
+    "id": "chatcmpl-2011e96b-dd75-435c-9876-64d102b04b66",
+    "object": "chat.completion",
+    "created": 1796159934,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The context suggests that while hallucinations in LLMs are generally seen as a problem, they could potentially serve as a source of novel conjectures. The text mentions that hallucinations could represent a steady stream of novel hypotheses, which an LLM could then filter and rank to recommend which ones to test. However, this remains an unexplored territory and is not yet a standard practice. The potential usefulness of hallucinations in generating new scientific hypotheses is an area that requires further research and exploration."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1758,
+      "completion_tokens": 95,
+      "total_tokens": 1853
+    },
+    "contexts": [
+      {
+        "text": "Beyond all this, LLMs also affect scientific research at the scientific community level.Whilemany papers and reviews involve LLMs’ assistance, LLMs still face challenges in producing qualified reviews.   The scientific communitymust alsodecidehowmuch it leaves toLLMs to drive science, even when associations with ‘reasoning’, mostly currently undeserved, are made in exchange for the potential to explore hypothesis and solution regions that might otherwise remain unexplored by human exploration alone. See Table 2 for a concise overview of these challenges and corresponding mitigation strategies.   Hallucinations as putative sources of unintended novel hypotheses Hallucinations produced by LLMs, also called confabulation or delu- sion, refer to artificially intelligent systems generating responses that contain false or misleading information presented as fact. This is analogous to hallucination in human psychology, though, for LLMs, it manifests as unjustified responses or beliefs rather than perceptual hallucinations148. Hallucinating LLMs can make unsupported claims, thus failing to meet a prior set of standards. While some “incorrect” LLM responses may reflect nuances in the training data not apparent to human reviewers149, this argument has been challenged as not robust to real-world use150.   In scientific discovery, hallucination becomes a critical hurdle when applying LLMs to literature review, data processing, or reasoning. Various methods have been developed to mitigate hallucinations151.",
+        "score": 0.5585283166415625,
+        "source": "105 - Exploring the role of large language models in the scientiﬁc method from hypothesis to discovery.pdf",
+        "page": 7
+      },
+      {
+        "text": "Racist' Incident where the model hallucinated   a hateful rant laced with stereotypes\",↪→ \"In healthcare: factual hallucinations leading to logical   hallucinations and diagnostic errors that can jeopardize patient safety\"   ↪→ ↪→   ] }, { \"name\": \"valuable_1\", \"criterion\": \"Discuss mitigation strategies that address both   issues\",↪→ \"weight\": 0.07142857142857142, \"examples\": [ \"data preprocessing, algorithm selection, and model   evaluation\",↪→ \"Training AI models on large, diverse, and high-quality   datasets\",↪→ \"The research community is increasingly advocating for   integrated evaluation frameworks that simultaneously assess factual accuracy and fairness\",   ↪→ ↪→ \"Data deduplication, improved data curation, and augmentation   to reduce memorization artifacts and balance representation\",   ↪→ ↪→ \"External fact-checking layers and retrieval-augmented   generation (RAG) frameworks\"↪→ ]   }, { \"name\": \"valuable_2\", \"criterion\": \"Explain specific mechanisms connecting bias and   hallucination\",↪→ \"weight\": 0.07142857142857142, \"examples\": [   59Published as a conference paper at ICLR 2026   \"LVLMs struggle with object hallucinations due to their reliance on text cues and learned object co-occurrence biases\",",
+        "score": 0.5238397078000593,
+        "source": "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf",
+        "page": 59
+      },
+      {
+        "text": "Such a verification process can also adopt RAG methods for greater reliability156.   An important origin of hallucinations is the auto-regressive generation process of mainstream LLMs, where errors may accumulate during generation146. Hence, as discussed above, a general way to mitigate hallu- cinations is to decompose the end-to-end generation process using chain- of-thoughts, the RAG method, multiple agents, feedback, and iteration loops.   https://doi.org/10.1038/s44387-025-00019-5 Perspective   npj Artificial Intelligence | (2025) 1:14 7         www.nature.com/npjAIWhile significant research efforts target the challenge of how to control or limit hallucinations,wemay ask towhat extent hallucinations are a bugor a feature. For example, could hallucination provide a gateway to creativity in that it could represent a steady stream of novel conjectures? An LLM could thenbe used tofilter such a string of hallucinatedhypotheses and rank them to recommend which ones to test. This remains unexplored territory, as far as we can tell.   Another approach to treating hallucinations is to move beyond a binary perspective of trust versus distrust. Instead, similar to statistical confidence, we may quantify the extent to which research conducted by LLM agents can be trusted. Current studies primarily focus on confidence measurements at the foundation model level157–159 and the output level160.",
+        "score": 0.5089491937701804,
+        "source": "105 - Exploring the role of large language models in the scientiﬁc method from hypothesis to discovery.pdf",
+        "page": 7
+      },
+      {
+        "text": "Consequently, combining and scaling these scientific modalities, particularly when models can be seamlessly inserted into various scientific workflows, has the potential to profoundly transform scientific research.   Despite the promise, current limitations pose significant hurdles to fully realising LLMs as independent scientific agents. Among these are reasoning limitations, interpretability issues, and challenges like “halluci- nations”—where LLMs generate plausible-sounding but inaccurate infor- mation. While helpful in generating hypotheses, these models require careful oversight to prevent misleading or unverified information from influencing scientific processes.   The challenges of reasoning and hallucinations pose serious concerns regarding theuse of LLMs in scientific discovery. Insteadof treatingLLMsas simply trustworthy or untrustworthy in a binary manner, we suggest an analogy to statistical confidence, using a continuous value—it may term as algorithmic confidence—to quantify the trustworthiness of an LLM agent system in scientific research. We further suggest that all LLM-assisted research should either be verified by humans or undergo algorithmic con- fidence testing.   The interpretability of LLMsalso remains a complex issue. Their black- box nature can obstruct transparency, limiting trust in outputs that affect high-stakes scientific decision-making. Consequently, researchers continue to explore methods such as probing, logit lens techniques, and visualisation of neuron activations to demystify the decision-making processes within these models.",
+        "score": 0.49851798516344953,
+        "source": "105 - Exploring the role of large language models in the scientiﬁc method from hypothesis to discovery.pdf",
+        "page": 10
+      },
+      {
+        "text": "\"correlation coefficients reaching 0.81-0.83 between intrinsic   bias and extrinsic hallucination rates\",↪→ \"Language models may generate stereotypical or harmful content   about marginalized groups when trained on internet text containing systemic biases\",   ↪→ ↪→ \"bias in medical training data leads to models generating   plausible but incorrect medical information\",↪→ \"If an AI model is trained on data that underrepresents certain   groups or overrepresents particular viewpoints, it may generate hallucinatory content that reflects these imbalances\",   ↪→ ↪→ ↪→ \"a language model might assume a nurse is female without any   gender cue, hallucinating that detail based on gender-role stereotype\"   ↪→ ↪→   ] }, { \"name\": \"answer_critical_3\", \"criterion\": \"Explain how hallucination propagates and amplifies   bias\",↪→ \"weight\": 0.14285714285714285, \"examples\": [ \"When an AI model hallucinates, the nonsensical or incorrect   information it generates may inadvertently reveal the prejudiced assumptions it has learned from biased data\",   ↪→ ↪→ \"The very act of hallucination, being a deviation from factual   grounding, can sometimes be a manifestation of the system's internal biases, where the 'made-up' information aligns with these learned prejudices\",",
+        "score": 0.4981532313507603,
+        "source": "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf",
+        "page": 58
+      }
+    ],
+    "sources": [
+      "105 - Exploring the role of large language models in the scientiﬁc method from hypothesis to discovery.pdf",
+      "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf",
+      "105 - Exploring the role of large language models in the scientiﬁc method from hypothesis to discovery.pdf",
+      "105 - Exploring the role of large language models in the scientiﬁc method from hypothesis to discovery.pdf",
+      "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf"
+    ]
+  },
+  "error": null
+}

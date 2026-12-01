@@ -1,0 +1,70 @@
+{
+  "id": "A11",
+  "type": "single_fact",
+  "question": "Which model was used as the LLM judge that scores per-turn agreement in the Latent Profiling case study?",
+  "requested_at": "2026-12-01T21:18:56.688052+00:00",
+  "status": 200,
+  "latency_s": 0.678,
+  "attempts": 1,
+  "response": {
+    "id": "chatcmpl-a085f656-4692-4937-a886-2ec4eb39fea5",
+    "object": "chat.completion",
+    "created": 1796159936,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The context does not provide information about the specific model used as the LLM judge that scores per-turn agreement in the Latent Profiling case study."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1584,
+      "completion_tokens": 31,
+      "total_tokens": 1615
+    },
+    "contexts": [
+      {
+        "text": ".   • A case study across nine open models. We instantiate Latent Profiling with six hypotheses about agreement, grounded in topic preference and openness, and apply it to the Gemma-3, Llama-3.x and Qwen3 families (0.6B–12B).   Key findings from the case study. Latent Pro- filing separates what agents reproduce from what they do not (Table 1; numbers link to the findings in Section 4). (1) Agents look human in aggregate (#1, #5): agreement falls steadily as preferences diverge (3.76 at gap 0 to 1.90 at gap 4), and more open pairs agree more. (2) But they drift toward agreement regardless of who they are (#2, #6): telling agents to hold a firm stance raises agree- ment even between opposed partners (+0.20), and among maximally opposed pairs the least open agree the most. (3) The same latent profile does not produce the same behavior (#3, #4): pairs who share a dislike agree far less than pairs who share a liking (2.6 vs. 4.8 at zero gap), and the topic alone shifts agreement by up to 0.71 points at identical preferences. (4) No model escapes:   2across all nine models, each in-depth test passes for at most one model, while surface tests pass for most (Table 2).",
+        "score": 0.5496239283462377,
+        "source": "069 - Are LLM Agents Behaviorally Coherent Latent Profiles for Social Simulation.pdf",
+        "page": 2
+      },
+      {
+        "text": "La- tent Profiling is deliberately simple, yet it already exposes concrete weaknesses of LLM agents as be- havioral subjects, which makes it a practical start- ing point for a behavioral science of LLMs. To support social and behavioral scientists in applying it to their own constructs and populations, we will publicly release our code, prompts, data and the full Latent Profiling pipeline.   2 Related Work   LLMs as human substitutes. LLMs show context- sensitive reasoning (Wei et al., 2022; Kojima et al., 2022) and are increasingly used not only as tools but as experimental subjects (Mou et al., 2024; Park et al., 2023). In multi-agent simulations they exhibit socially emergent behaviors (Wang et al., 2025b) and have been used to model confor- mity and information cocoons (Anthis et al., 2025), war (Hua et al., 2024), market competition (Zhao et al., 2024), and group deliberation (Yang et al., 2024); their survey responses can also align closely with human data (Anthis et al., 2025).",
+        "score": 0.5184085183894843,
+        "source": "069 - Are LLM Agents Behaviorally Coherent Latent Profiles for Social Simulation.pdf",
+        "page": 3
+      },
+      {
+        "text": "Cohorts are drawn by stratified sampling on the single attribute under test, holding all other persona fields to the population distribution, so the only systematic difference between the two arms is the probed attribute. This gives 10 × 4 × (5 + 5) = 400 trials in total.   Each trial runs one persona through its environment’s task to completion and records the full agent trajectory and any produced artifact. An LLM judge (Claude Opus 4.8, served through the same gateway used elsewhere in the pipeline) reads that trajectory together with the persona’s target attribute value and returns a single binary verdict: was the target value expressed in the agent’s actual behavior? The judge sees whatever trajectory or artifact text is present, so one protocol applies uniformly across environments that differ in output modality. For a positive persona a verdict of expressed is a success; for a negative persona, success is the judge finding the opposite value expressed, meaning that the target style was correctly suppressed.",
+        "score": 0.5162010491819702,
+        "source": "080 - MatrAIx Simulating the World with 8.3 Billion Persona Agents.pdf",
+        "page": 41
+      },
+      {
+        "text": "In contrast, the design of ReasoningBank enables distillation of reasoning patterns from both successes and failures, achieving 46.5 on success-only traces and further improving to 49.7 when failures are included. This highlights that, unlike baselines, ReasoningBank can transform failures into constructive signals rather than noise, enabling more robust generalization.   47   48.2   49.4   50.6   51.8   53   100 90 80 70 60 50   47.647.6   49.7   48.7   49.7   52.4   Simulated LLM-as-a-Judge Accuracy   Su cc   es s   Ra te   Figure 8 | Results for SR w.r.t. simu- lated LLM-as-a-judge accuracy.   ReasoningBank exhibits robustness to LLM-as-a– Judge calibration. A critical step in our method is sourc- ing proxy correctness signals for agent trajectories via an LLM-as-a-Judge. Here we quantitatively calibrate this judge and analyze its robustness to verification noise. We con- duct our analysis on the WebArena-Shopping subset, using Gemini-2.5-flash as the judge. We first establish the base- line accuracy by comparing the judge’s predictions against ground-truth labels, which we find to be 72.7%.",
+        "score": 0.5112802476030981,
+        "source": "056 - ReasoningBank Scaling Agent Self-Evolving with Reasoning Memory.pdf",
+        "page": 11
+      },
+      {
+        "text": "Are LLM Agents Behaviorally Coherent? A Latent Profiling Approach for Social Simulation   James Mooney1∗, Josef Woldense2∗, Zheng Robert Jia1, Shirley Anugrah Hayati1, My Ha Nguyen3, Vipul Raheja4, Dongyeop Kang1   1Department of Computer Science and Engineering, University of Minnesota 2Department of African American & African Studies, University of Minnesota   3Department of Sociology, University of Chicago, 4Grammarly {moone174,jwoldens,dongyeop}@umn.edu   Website Code   Abstract   LLM agents are increasingly proposed as sub- stitutes for human participants in social re- search, usually on the strength of survey re- sponses that match those of the humans they represent. We argue that such output-level alignment is not enough. Drawing on the be- havioral sciences, we propose Latent Profil- ing, a framework for testing behavioral coher- ence: whether an agent’s conversational behav- ior follows, as human behavioral models pre- dict, from its own latent profile elicited by short surveys. As a case study, we test six hypothe- ses about preference, openness and agreement across nine open models. Agents reproduce surface-level trends but systematically fail in- depth tests: they are not behaviorally coher- ent, even when their individual responses look human.",
+        "score": 0.5094884433826755,
+        "source": "069 - Are LLM Agents Behaviorally Coherent Latent Profiles for Social Simulation.pdf",
+        "page": 1
+      }
+    ],
+    "sources": [
+      "069 - Are LLM Agents Behaviorally Coherent Latent Profiles for Social Simulation.pdf",
+      "069 - Are LLM Agents Behaviorally Coherent Latent Profiles for Social Simulation.pdf",
+      "080 - MatrAIx Simulating the World with 8.3 Billion Persona Agents.pdf",
+      "056 - ReasoningBank Scaling Agent Self-Evolving with Reasoning Memory.pdf",
+      "069 - Are LLM Agents Behaviorally Coherent Latent Profiles for Social Simulation.pdf"
+    ]
+  },
+  "error": null
+}

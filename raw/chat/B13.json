@@ -1,0 +1,70 @@
+{
+  "id": "B13",
+  "type": "conceptual",
+  "question": "Why is the telecom user simulator in τ²-bench more reliable than the retail and airline ones?",
+  "requested_at": "2026-12-01T21:19:28.455570+00:00",
+  "status": 200,
+  "latency_s": 0.931,
+  "attempts": 1,
+  "response": {
+    "id": "chatcmpl-3576e409-87d3-4025-affc-c3ac00037385",
+    "object": "chat.completion",
+    "created": 1796159968,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The telecom user simulator in τ²-bench is more reliable than the retail and airline ones because the telecom domain's structured interface and clear action space naturally guide the user simulator toward correct interactions, resulting in more consistent and predictable behavior. This is in contrast to the retail and airline domains, which rely more heavily on natural language specifications to guide behavior, leading to higher error rates."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1704,
+      "completion_tokens": 77,
+      "total_tokens": 1781
+    },
+    "contexts": [
+      {
+        "text": "While for the retail and airline domains we recorded a 40% and 47% error rate for the user simulator (with 12% and 13% being critical errors that prevent task completion), this rate is much lower for the telecom domain, only 16% with 6% critical errors reported. This substantial improvement in reliability can be attributed to the domain design, which shapes and tightly constrains user behavior through its environment and available affordances. Rather than relying heavily on natural language specifications to guide behavior, the telecom domain’s structured interface and clear action space naturally guide the user simulator toward correct interactions, resulting in more consistent and predictable behavior.   105 Conclusion   We present τ2-bench that generalizes τ -bench by introducing the dual-control setting and found a substantial performance drop in LLMs due to coordination and communication requirements, highlighting these as critical bottlenecks over pure reasoning capabilities for solving user requests.   Works remains to be done to improve the user simulator. Although we have shown that augmenting users with curated tools can help avoid critical errors, we have not yet investigated how this method could be applied to the existing airline and retail domains. Doing so would pave the way towards a more generic solution to ensuring high quality user simulator.   Extending domain coverage for the benchmark still heavily relies on human experts. For benchmark- ing methods to be adopted by industry, providing much needed standards, it is critical to further investigate how to automate the domain curation process.",
+        "score": 0.6131163773967948,
+        "source": "141 - τ2-Bench Evaluating Conversational Agents in a Dual-Control Environment.pdf",
+        "page": 10
+      },
+      {
+        "text": "This method ensures provable correctness of tasks, provides complete domain coverage, allows for explicit control over task complexity (e.g., by number of solution steps or issue type), and removes the manual effort and potential brittleness associated with hand-crafted task suites.   2Reliable user simulator. We enhance the reliability of the user simulation by tightly coupling the user simulator to the environment. User behavior is constrained by the available tools and the observable state of the environment, leading to more predictable and consistent interactions. This approach significantly alleviates the need for complex natural language prompting to guide the user simulator and results in substantially higher reliability (e.g., the telecom domain’s user simulator shows a 16% error rate with 6% critical errors, compared to 40% error rate with 12% critical errors in the retail domain from τ -bench).   Fine-grained diagnosis of agent failures. τ2-bench enables a decomposed diagnosis of agent performance by evaluating task success in different modes: (i) a fully autonomous mode (“no-user mode”), where the agent controls all tools, isolating its reasoning capabilities, and (ii) the standard dual-control mode, which introduces communication and coordination requirements. Our findings reveal a substantial performance decrease (around 20% passˆ1) when agents must shift from autonomous operation to guiding a user.",
+        "score": 0.5523204733019681,
+        "source": "141 - τ2-Bench Evaluating Conversational Agents in a Dual-Control Environment.pdf",
+        "page": 2
+      },
+      {
+        "text": "Could you enable your data by toggling the data?   … User verified the mobile data is working via tool calls   Figure 2: An example agent-user interaction trajectory (Shistory) of τ2-bench in the telecom domain. By controlling the implementation of the user tools (the mocked phone), we can reliably simulate the user’s response to agent’s actionable instructions like “checking the status bar” and “toggling data” based on the underlying database state. On the right half, we show the possibility of modeling the impact of agent’s tool calls on the user’s database state, where the roaming service for the user is enabled on the agent’s end and therefore allows the user’s phone to roam.   Table 1: Key statistics for the τ2-bench domains. retail airline telecom   Agent Databases 500 users, 50 products, 1,000 orders 500 users, 300 flights, 2,000 reservations 5 plans, 9 lines, 4 customers Agent Tools 7 write, 6 read 6 write, 6 read 6 write, 7 read User Tools - - 15 write, 15 read Tasks 115 50 114 (full: 2285)   3.2 Domain and task creation   Similar to τ -bench, we adopted a multi-stage creation process to build domain-specific materials for new domains.",
+        "score": 0.5321368522783392,
+        "source": "141 - τ2-Bench Evaluating Conversational Agents in a Dual-Control Environment.pdf",
+        "page": 5
+      },
+      {
+        "text": "No   19Wi-Fi Radio: OFF Wi-Fi Connected: No   Assistant: [System toggles airplane mode]   Tool: [Tool call: toggle_airplane_mode()]   Airplane Mode is now OFF. Status Bar: [No Signal] | [Battery 80%   Assistant: [System checks SIM status]   Tool: [Tool call: get_sim_status()] The SIM card is invalid or not recognized.   Assistant: [System reseats SIM card]   Tool: [Tool call: reseat_sim_card()]   SIM card re-seated successfully. Status Bar: [Signal 4] Excellent | 5G | [Data] Enabled | [Battery 80%   Assistant: [STOP]   B Verifying Original τ 2-bench   B.1 Verifying Implementation   To minimize implementation errors, we (1) provide a unified tool formalism across all domains, ensuring consistency in how agent capabilities are represented, (2) we ensure that each domain environment specifies a data model, and (3) introduced a mock domain specifically designed for unit testing, allowing for isolated verification of core benchmark functionalities.   B.2 Verifying Tasks   Task clarity and correctness are crucial for meaningful evaluation. We improved task specifications through several measures:   • Structured Task Data: We enriched task descriptions with metadata detailing the purpose of each task (i.e., the specific capabilities being tested).",
+        "score": 0.4919953616903801,
+        "source": "141 - τ2-Bench Evaluating Conversational Agents in a Dual-Control Environment.pdf",
+        "page": 19
+      },
+      {
+        "text": "Our findings indicate that the telecom domain presents a greater challenge, exhibiting an overall lower success rate compared to other domains. gpt-4.1 passˆ1 drops from 74%/56% for retail and airline respectively to 34% for telecom. gpt-4.1-mini, o4-mini, and claude-3.7-sonnet perform better with passˆ1 of around 50% for telecom. In the case of claude-3.7-sonnet, the passˆ1 score for telecom (49%) is on par with airline. However, as k increases, the passˆk scores decline more rapidly for telecom compared to airline, suggesting less consistent performance on the telecom domain.   Ablation analysis. An agent’s success in τ2-bench depends on two things – 1) how well it can communicate and collaborate with the user at solving the issue, and 2) how well it can reason over and apply the domain guidelines specified in the policy document. In order to understand the impact of each of these components—reasoning and communication for dual control—we perform an ablation study. Specifically, we evaluate performance in the telecom domain across three distinct settings:   • Default: The default agent and user simulator configuration where the agent and user collaborate in a dual-control setup.   • No-User: The agent is provided with a ticket summarizing the user’s problem and success criteria.",
+        "score": 0.48929074549252866,
+        "source": "141 - τ2-Bench Evaluating Conversational Agents in a Dual-Control Environment.pdf",
+        "page": 7
+      }
+    ],
+    "sources": [
+      "141 - τ2-Bench Evaluating Conversational Agents in a Dual-Control Environment.pdf",
+      "141 - τ2-Bench Evaluating Conversational Agents in a Dual-Control Environment.pdf",
+      "141 - τ2-Bench Evaluating Conversational Agents in a Dual-Control Environment.pdf",
+      "141 - τ2-Bench Evaluating Conversational Agents in a Dual-Control Environment.pdf",
+      "141 - τ2-Bench Evaluating Conversational Agents in a Dual-Control Environment.pdf"
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,70 @@
+{
+  "id": "D03",
+  "type": "paraphrased",
+  "question": "Does embedding an LLM-written fake answer passage beat plain unsupervised dense retrieval and keyword search?",
+  "requested_at": "2026-12-01T21:18:30.560439+00:00",
+  "status": 200,
+  "latency_s": 0.832,
+  "attempts": 1,
+  "response": {
+    "id": "chatcmpl-8b6656a5-97dd-4d45-b8ca-83b3bc21d405",
+    "object": "chat.completion",
+    "created": 1796159910,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Sorry, I don't have information about whether embedding an LLM-written fake answer passage beats plain unsupervised dense retrieval and keyword search."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1612,
+      "completion_tokens": 29,
+      "total_tokens": 1641
+    },
+    "contexts": [
+      {
+        "text": "Generally, text embedding is used for semantically searching vector databases45,92. For example, STORM144 proposes an LLM-powered literature review agent that, for a given topic, actively searches literature on the internet from different per- spectives and automatically generates follow-up questions to improve depth and thoroughness. Another important example is Deep Research145,146, which integrates internet browsing and reasoning to deliver more in-depth and relevant literature review results. LLMs can propose novel hypotheses by retrieving related literature as inspiration, finding semantically similar content, connecting concepts, and utilising citations based on research topics andmotivation121. Alternatively, itmay require additional ingredients or experiments to extrapolate and search outside current knowledge domains.   This case also highlights the importance of the hypothesis-experiment- observation loop, where each step is critical: hypotheses rely on observa- tions, experiments require hypotheses and planning, and observations depend on experiments. Such a self-dependent loop is typical in scientific discovery and can be initiated either by starting with a tangible step in the hypothesis-experiment-observation process or by allowing human intervention.   Human scientists in the loop While we showcase the capabilities of LLMs in assisting scientific discovery, human scientists remain indispensable. During the literature review stage, with the help of LLM agents, humans can contribute by providing deeper perspectives or guiding the focus toward the needs of human scientists144.",
+        "score": 0.47948816233647684,
+        "source": "105 - Exploring the role of large language models in the scientiﬁc method from hypothesis to discovery.pdf",
+        "page": 7
+      },
+      {
+        "text": "So, is numeri- cal relevance just a statistical artifact of language understanding? Will a weak retriever theoretically suffice as the NLU & NLG models rapidly become stronger? Rushing to conclusions is not smart; more works need to be done to get answers. With this paper, we just want to raise these questions.   Concretely in this paper, we introduce a new paradigm of interactions between LLM and dense encoder/retriever. We demonstrate (part of) rel- evance modeling and instruction understanding can be delegated to the more powerful and flex- ible LLM. As a consequence, the need for rele- vance labels is removed. We are excited to see how this can be generalized further to more so- phisticated tasks like multi-hop retrieval/QA and conversational search.   We argue HyDE is also of practical use though not necessarily over the entire lifespan of a search sys- tem. At the very beginning of the life of the search system, serving queries using HyDE offers perfor- mance comparable to a fine-tuned model, which no other relevance-free model can offer. As the search log grows, a supervised dense retriever can be gradually rolled out. As the dense retriever grows stronger, more queries will be routed to it, with only less common and emerging ones going to HyDE backend.",
+        "score": 0.47285108198275966,
+        "source": "028 - Precise Zero-Shot Dense Retrieval without Relevance Labels.pdf",
+        "page": 7
+      },
+      {
+        "text": "So, is numeri- cal relevance just a statistical artifact of language understanding? Will a weak retriever theoretically suffice as the NLU & NLG models rapidly become stronger? Rushing to conclusions is not smart; more works need to be done to get answers. With this paper, we just want to raise these questions.   Concretely in this paper, we introduce a new paradigm of interactions between LLM and dense encoder/retriever. We demonstrate (part of) rel- evance modeling and instruction understanding can be delegated to the more powerful and flex- ible LLM. As a consequence, the need for rele- vance labels is removed. We are excited to see how this can be generalized further to more so- phisticated tasks like multi-hop retrieval/QA and conversational search.   We argue HyDE is also of practical use though not necessarily over the entire lifespan of a search sys- tem. At the very beginning of the life of the search system, serving queries using HyDE offers perfor- mance comparable to a fine-tuned model, which no other relevance-free model can offer. As the search log grows, a supervised dense retriever can be gradually rolled out. As the dense retriever grows stronger, more queries will be routed to it, with only less common and emerging ones going to HyDE backend.",
+        "score": 0.47285108198275966,
+        "source": "039 - Precise Zero-Shot Dense Retrieval without Relevance Labels.pdf",
+        "page": 7
+      },
+      {
+        "text": "It is commonly un- derstood that LLMs perform better which shorter prompts, or focus on a specific parts of the prompt when it is too long   Copyright © 2025, Association for the Advancement of Artificial Intelligence (www.aaai.org). All rights reserved.   (Hengle et al. 2024). That said, when inserting decimal num- bers in LLM prompts, users tend to include arbitrary num- ber of decimal places, thereby prolonging the size of length of the prompt. Knowing how well LLMs represent numbers based on their precision stands to empower both users and practitioners.   The same models are also applied in scientific domains. In some works embedding models are used as-is; Peikos, Kasela, and Pasi (2024) and Amugongo et al. (2025) use multiple models for medical document retrieval, both appli- cations that require a complex understanding of numerical values. Other works fine-tune over domain-specific data be- fore using a model’s embeddings, such as Lin et al. (2024) for geoscience applications and Choudhary (2024) for mate- rial property prediction and retrieval. Again, these works as- sume that LLMs are capable of usefully understanding con- tinuous numerical values, despite significant differences in properties or semantic meaning across a range of numerical values.",
+        "score": 0.4665992182637771,
+        "source": "030 - Language Models Do Not Embed Numbers Continuously.pdf",
+        "page": 1
+      },
+      {
+        "text": "Precise Zero-Shot Dense Retrieval without Relevance Labels   Luyu Gao∗ † Xueguang Ma∗ ‡ Jimmy Lin‡ Jamie Callan† †Language Technologies Institute, Carnegie Mellon University   ‡David R. Cheriton School of Computer Science, University of Waterloo {luyug, callan}@cs.cmu.edu, {x93ma, jimmylin}@uwaterloo.ca   Abstract   While dense retrieval has been shown effec- tive and efficient across tasks and languages, it remains difficult to create effective fully zero-shot dense retrieval systems when no rel- evance label is available. In this paper, we recognize the difficulty of zero-shot learning and encoding relevance. Instead, we pro- pose to pivot through Hypothetical Document Embeddings (HyDE). Given a query, HyDE first zero-shot instructs an instruction-following language model (e.g. InstructGPT) to gen- erate a hypothetical document. The docu- ment captures relevance patterns but is unreal and may contain false details. Then, an un- supervised contrastively learned encoder (e.g. Contriever) encodes the document into an embedding vector. This vector identifies a neighborhood in the corpus embedding space, where similar real documents are retrieved based on vector similarity. This second step ground the generated document to the actual corpus, with the encoder’s dense bottleneck filtering out the incorrect details.",
+        "score": 0.46536685536660904,
+        "source": "039 - Precise Zero-Shot Dense Retrieval without Relevance Labels.pdf",
+        "page": 1
+      }
+    ],
+    "sources": [
+      "105 - Exploring the role of large language models in the scientiﬁc method from hypothesis to discovery.pdf",
+      "028 - Precise Zero-Shot Dense Retrieval without Relevance Labels.pdf",
+      "039 - Precise Zero-Shot Dense Retrieval without Relevance Labels.pdf",
+      "030 - Language Models Do Not Embed Numbers Continuously.pdf",
+      "039 - Precise Zero-Shot Dense Retrieval without Relevance Labels.pdf"
+    ]
+  },
+  "error": null
+}

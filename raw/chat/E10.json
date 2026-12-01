@@ -1,0 +1,70 @@
+{
+  "id": "E10",
+  "type": "unanswerable",
+  "question": "How does the HNSW index in a vector database like FAISS perform approximate nearest-neighbour search?",
+  "requested_at": "2026-12-01T21:17:46.315785+00:00",
+  "status": 200,
+  "latency_s": 0.704,
+  "attempts": 1,
+  "response": {
+    "id": "chatcmpl-6bc3cfcd-92e4-47c6-ae0b-7acde2512a42",
+    "object": "chat.completion",
+    "created": 1796159866,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don't know."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1629,
+      "completion_tokens": 7,
+      "total_tokens": 1636
+    },
+    "contexts": [
+      {
+        "text": "Neo4j’s native vector index removed an earlier dependency on Qdrant and consolidated semantic retrieval and graph traversal into a single store; this is consistent with recent findings that hybrid graph+vector engines outperform either alone [21].   15parness: A Paper Harness for Automated Research A Preprint   KG retrieval _routes=[...]   Reader   Analyst   Connector   Contrarian   Synthesizer   Critic   similar   mechanism   cross-domain   opposite   counter-int.   filter   result aggregator   fan-out via _routes; parallel execution; deduplicated convergence   Figure 12: Six cognitive-role agents used in PARNESS ideation. The KG retrieval step (left) emits a _routes fan-out so the runner schedules each role in parallel; each role’s prompt is engineered for one orthogonal cognitive demand and is wired to a different scenario- typed retrieval slice (right of each role). The aggregator deduplicates and ranks the seeds before passing them to a downstream gate.",
+        "score": 0.4178556691253343,
+        "source": "109 - PARNESS A Paper Harness for End-to-End Automated Scientific Research with Dynamic Workflows, Full-Text Indexing, and Cro.pdf",
+        "page": 15
+      },
+      {
+        "text": "To further demonstrate the effectiveness of the search of AgentSquare, we compare three types of searching methods including module search, prompt search and agent search. Compared with the best agent crafted from these searching methods, AgentSquare achieves an average 8.4% per- formance improvement on Webshop, 8.1% improvement on ALFWorld, 11.0% improvement on SciWorld, 12.8% improvement on M3Tool, 2.5% improvement on Travelplanner, 1.4% improve- ment on PDDL. The comparison of search-based methods is conducted with a fixed LLM token budget to ensure fairness by maintaining the same number of search iterations. While in princi- ple ADAS has the potential to discover more sophisticated agents by searching in the entire code space, it may require more iterations (and thus higher LLM token usage) to achieve this.   Search trajectory in AgentSquare. We present the search trajectory under 15 iterations using AgentSquare based on GPT-4o and other searching methods on ALFWorld and Webhop tasks in Figure 4. Results on other tasks are presented in Figure A.13 and A.14. AgentSquare demonstrates a steady convergence trajectory, where more advanced agents are continually emerging during search. In contrast, module-level searching methods including random and Bayesian search lack a clear and insightful search direction.",
+        "score": 0.41023973762209165,
+        "source": "049 - AgentSquare Automatic LLM Agent Search in Modular Design Space.pdf",
+        "page": 8
+      },
+      {
+        "text": "However, in practice, we saw no improvement. We suspect that the interconnected nature of the requirements may have caused biases: specifically, once a prior requirement was fulfilled, it might have overly influenced positive judgments on subsequent requirements, even if they were not fully met.   K.2 SEARCH ALGORITHMS IN SEARCH MODULE   We initially hypothesized that the performance drop was due to the low precision of the search component, particularly with BM2.5. To explore this, we replaced BM2.5 with Sentence- BERT (Reimers & Gurevych, 2019) as a more advanced alternative and tested Fuzzy Search (Lev- enshtein, 1966) as a less precise option. However, neither improved the performance of the Agent- as-a-Judge.   Table 6: Comparisons on Search module with different engines.   Search Method Alignment Rate BM2.5 86.06% Sentence-BERT 87.70% Fuzzy Search 85.52% without Search Module 90.44%   hese results suggest that the performance issue is not due to BM2.5’s poor search accuracy. Instead, the workspaces gener- ated in our DevAI tasks are too simple for the search compo- nent to have a significant impact. In simpler workspaces, direct retrieval and evaluation are sufficient.",
+        "score": 0.409105078738729,
+        "source": "139 - Agent-as-a-Judge: Evaluating Agents with Agents.pdf",
+        "page": 40
+      },
+      {
+        "text": "Method Accuracy (%)   No Compaction [16k] 38.91.7   Fixed Interval Summary [44k] 41.42.1   SELFCOMPACT [48k] 45.52.8   Oracle (skip if correct) [44k] 52.91.4   Both our results on Qwen3.5, where adaptive sum- marization already outperforms fixed interval, and this oracle analysis indicate substantial headroom for adaptive policies that learn when summariza- tion is beneficial.   4.2 Agentic Search   Setup. We evaluate 3 models of different sizes and families: GLM-4.7-Flash (30B total, 3B ac- tive; [GLM Team et al., 2025]), MiniMax-M2.5 (230B total, 10B active; [MiniMax Team, 2026]) and Mimo-V2-Flash (309B total, 15B active; [MiMo Team et al., 2026]) on 3 agentic search tasks: BrowseComp [Wei et al., 2025] , BrowseComp plus [Chen et al., 2025] and DeepSearch QA [Gupta et al., 2026]. We use the exact same scaffold and evaluation settings as Lee et al. [2026]. We defer detailed sampling parameters and prompts to Appendix B.",
+        "score": 0.40893657628188645,
+        "source": "042 - Self-Compacting Language Model Agents.pdf",
+        "page": 6
+      },
+      {
+        "text": "• Search Algorithm: The search algorithm defines how ADAS algorithms explore the search space. Since the search space is often very large or even unbounded, the exploration-exploitation trade- off (Sutton & Barto, 2018) should be considered. Ideally, the algorithm can both quickly discover high-performance agentic systems and avoid remaining stuck in a local optimum. Existing ap- proaches include using Reinforcement Learning (Zhuge et al., 2024) or an FM iteratively gener- ating new solutions (Fernando et al., 2024) as search algorithms.   • Evaluation Function: Depending on the application of the ADAS algorithm, we may consider different objectives to optimize, such as performance, cost, latency, or safety of agents. An eval- uation function defines how to evaluate a candidate agent on those objectives. For example, to assess the agent’s performance on unseen future data, a simple method is to calculate the accuracy rate on the validation data for a task, which is commonly adopted in existing works (Zhuge et al., 2024; Fernando et al., 2024).   Although many search space designs are possible and some have already been explored (Section 5), there is an unexplored yet promising approach where we can define the entire agentic system in code and new agents can be automatically discovered by a meta agent programming ever better ones in code.",
+        "score": 0.40203475805377137,
+        "source": "046 - Automated Design of Agentic Systems.pdf",
+        "page": 4
+      }
+    ],
+    "sources": [
+      "109 - PARNESS A Paper Harness for End-to-End Automated Scientific Research with Dynamic Workflows, Full-Text Indexing, and Cro.pdf",
+      "049 - AgentSquare Automatic LLM Agent Search in Modular Design Space.pdf",
+      "139 - Agent-as-a-Judge: Evaluating Agents with Agents.pdf",
+      "042 - Self-Compacting Language Model Agents.pdf",
+      "046 - Automated Design of Agentic Systems.pdf"
+    ]
+  },
+  "error": null
+}

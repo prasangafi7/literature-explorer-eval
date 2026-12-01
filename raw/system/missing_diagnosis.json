@@ -1,0 +1,121 @@
+{
+  "012 - A warning about ‘model welfare’.pdf": {
+    "size_mb": 1.3,
+    "pages": 84,
+    "chars_first_2_pages": 2336,
+    "tries": [
+      {
+        "query": "Training models is a difficult task, and Claude’s behavior might not always reflect the constitution’s ideals.",
+        "found": true,
+        "sources": [
+          "012 - A warning about ‘model welfare’.pdf",
+          "012 - A warning about ‘model welfare’.pdf",
+          "012 - A warning about ‘model welfare’.pdf",
+          "012 - A warning about ‘model welfare’.pdf",
+          "012 - A warning about ‘model welfare’.pdf"
+        ]
+      }
+    ]
+  },
+  "072 - AgentSociety 2 An Integrated Research Environment for Executable Social Science.pdf": {
+    "size_mb": 21.2,
+    "pages": 85,
+    "chars_first_2_pages": 5970,
+    "tries": [
+      {
+        "query": "This dual-role design turns social-science hypotheses into auditable agent behaviors, environment rules, interventions, and measurements, thereby supporting an end-to-end social science research workflow.",
+        "found": false,
+        "sources": [
+          "107 - LLM Agents as Social Scientists A Human–AI Collaborative Platform for Social Science Automation.pdf",
+          "107 - LLM Agents as Social Scientists A Human–AI Collaborative Platform for Social Science Automation.pdf",
+          "107 - LLM Agents as Social Scientists A Human–AI Collaborative Platform for Social Science Automation.pdf",
+          "107 - LLM Agents as Social Scientists A Human–AI Collaborative Platform for Social Science Automation.pdf",
+          "107 - LLM Agents as Social Scientists A Human–AI Collaborative Platform for Social Science Automation.pdf"
+        ]
+      }
+    ]
+  },
+  "082 - The Anatomy of a Personal Health Agent.pdf": {
+    "size_mb": 93.7,
+    "pages": 148,
+    "chars_first_2_pages": 9030,
+    "tries": [
+      {
+        "query": "Corresponding author(s): { aliheydari, xliucs, dmcduff, orson } @google.com © 2025 Google.",
+        "found": false,
+        "sources": [
+          "063 - Towards a Science of Scaling Agent Systems.pdf",
+          "113 - Why LLMs Aren't Scientists Yet Lessons from Four Autonomous Research Attempts.pdf",
+          "093 - Can AI agents conduct open-ended AI research Early evidence from two case studies.pdf",
+          "086 - RhinoInsight Improving Deep Research throughControl Mechanisms for Model Behavior and Context.pdf",
+          "120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf"
+        ]
+      }
+    ]
+  },
+  "106 - SCP Accelerating Discovery with a Global Web of Autonomous Scientific Agents.pdf": {
+    "size_mb": 27.9,
+    "pages": 106,
+    "chars_first_2_pages": 8801,
+    "tries": [
+      {
+        "query": "In life sciences, platforms such as Origene [39] integrate structure prediction and sequence analysis tools to automate the design and engineering of functional proteins, accelerating the development of novel biocatalysts.",
+        "found": false,
+        "sources": [
+          "101 - SciToolAgent A Knowledge Graph-Driven Scientific Agent for Multi-Tool Integration.pdf",
+          "099 - Democratizing AI scientists using ToolUniverse.pdf",
+          "101 - SciToolAgent A Knowledge Graph-Driven Scientific Agent for Multi-Tool Integration.pdf",
+          "099 - Democratizing AI scientists using ToolUniverse.pdf",
+          "144 - Agents' Last Exam.pdf"
+        ]
+      }
+    ]
+  },
+  "114 - EduAgentQG A Multi-Agent Workflow Framework for Personalized Question Generation.pdf": {
+    "size_mb": 4.9,
+    "pages": 25,
+    "chars_first_2_pages": 9967,
+    "tries": [
+      {
+        "query": "(a) Overall scoring may obscure deficiencies in specific educational dimensions, allowing questions that fail knowledge, difficulty, or competency requirements to pass evaluation.",
+        "found": false,
+        "sources": [
+          "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf",
+          "125 - Autodata An agentic data scientist to create high quality synthetic data.pdf",
+          "093 - Can AI agents conduct open-ended AI research Early evidence from two case studies.pdf",
+          "125 - Autodata An agentic data scientist to create high quality synthetic data.pdf",
+          "093 - Can AI agents conduct open-ended AI research Early evidence from two case studies.pdf"
+        ]
+      }
+    ]
+  },
+  "122 - Cradle.pdf": {
+    "size_mb": 19.6,
+    "pages": 68,
+    "chars_first_2_pages": 7713,
+    "tries": [
+      {
+        "query": "However, current foundation agents still struggle to generalize across different scenarios, primarily due to the dramatic differences in the encapsulation of en- vironments with human-designed observation and action space.",
+        "found": false,
+        "sources": [
+          "032 - The Landscape of Emerging AI Agent Architectures for Reasoning, Planning, and Tool Calling A Survey.pdf",
+          "107 - LLM Agents as Social Scientists A Human–AI Collaborative Platform for Social Science Automation.pdf",
+          "076 - Simulating Teams with LLM Agents Interactive 2D Environments for Studying Human-AI Dynamics.pdf",
+          "087 - What Does It Take to Be a Good AI Research Agent Studying the Role of Ideation Diversity.pdf",
+          "054 - Lumine An Open Recipe for Building Generalist Agents in 3D Open Worlds.pdf"
+        ]
+      },
+      {
+        "query": "Cradle: Empowering Foundation Agents towards General Computer Control",
+        "found": false,
+        "sources": [
+          "053 - Experience-Driven Exploration for Efficient API-Free AI Agents.pdf",
+          "053 - Experience-Driven Exploration for Efficient API-Free AI Agents.pdf",
+          "053 - Experience-Driven Exploration for Efficient API-Free AI Agents.pdf",
+          "046 - Automated Design of Agentic Systems.pdf",
+          "182 - The Ethics of Advanced AI Assistants.pdf"
+        ]
+      }
+    ]
+  }
+}

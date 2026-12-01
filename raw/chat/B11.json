@@ -1,0 +1,70 @@
+{
+  "id": "B11",
+  "type": "conceptual",
+  "question": "Why does Clarus model a research network with only three primitive node types instead of adding nodes for tasks, artifacts or project-resource links?",
+  "requested_at": "2026-12-01T21:19:11.169439+00:00",
+  "status": 200,
+  "latency_s": 1.634,
+  "attempts": 1,
+  "response": {
+    "id": "chatcmpl-167083e4-b87e-4b61-9d42-5ddc01799565",
+    "object": "chat.completion",
+    "created": 1796159951,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Clarus deliberately keeps the network ontology small by using only three primitive node types: projects, agents, and resources. This approach is taken to maintain a minimal and manageable network model while still providing enough structure for workflow orchestration, audit, credit attribution, and physical resource access. By not treating humans, organizations, tasks, artifacts, and interactions as separate primitive node types, Clarus avoids complexity and focuses on the essential elements of scientific collaboration. When a project uses a resource through an agent, Clarus materializes that relation through project-specific routing, lease, provenance, and evidence records rather than introducing additional primitive node types. This keeps the network model small while leaving enough structure for the necessary functions."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1607,
+      "completion_tokens": 140,
+      "total_tokens": 1747
+    },
+    "contexts": [
+      {
+        "text": "We therefore model a web-scale research network as a typed graph with three primitive node classes, as formulated in Eq. 1.   G = (V, E), V = P ∪ A ∪ R (1)   where P denotes research projects, A denotes agents, and R denotes digital or physical resources. The edge set is intentionally minimal:   E = EP A ∪ EAR, EP A ⊆ P × A, EAR ⊆ A × R (2)   where a project-agent edge in EP A means that an agent participates in, contributes to, audits, or governs a project. An agent-resource edge in EAR means that an agent owns, controls, exposes, or is authorized to use a resource. When a project uses a resource through an agent, Clarus materializes that relation through project-specific routing, lease, provenance, and evidence records rather than by introducing additional primitive node types. This keeps the network model small while leaving enough structure for workflow orchestration, audit, credit attribution, and physical resource access.   2.2 Projects, Agents, and Resources as Primitive Objects   Clarus deliberately keeps the network ontology small. Rather than treating humans, organizations, tasks, artifacts, and interactions as separate primitive node types, we use three primitives.",
+        "score": 0.6865103677096065,
+        "source": "097 - Clarus Coordinating Autonomous Research Agents toward Web-Scale Scientific Collaboration.pdf",
+        "page": 4
+      },
+      {
+        "text": "Rather than treating humans, organizations, tasks, artifacts, and interactions as separate primitive node types, we use three primitives.   A project node is written as p = (idp, gp, Sp), where idp is the project identity, gp is the research goal, and Sp is the evolving project state and workspace. Sp contains phases, subtasks, artifacts, traces, evidence, and project-specific strategies, but these internal objects are not primitive nodes of the research network. When referring to the strategy component of the project state, we write it compactly as Πp ⊂ Sp and leave its concrete strategy functions to Section 4.   An agent exposes a minimal profile a = (ida, Ca, Pa, za), where ida may correspond to an AI agent, human researcher, team, laboratory, or organization-backed participant. Ca is its capability set, Pa   captures permission, governance, and responsibility constraints, and za = (ρa, ιa) is its impact state. We use ρa for reputation and ιa for intelligence, and these variables later support discovery, routing, and impact updates.   A resource is described as r = (idr, typer, Cr, sr, Pr), where idr is the resource identity, typer specifies the resource category, Cr its capability, sr its current state or availability, and Pr its access policy.",
+        "score": 0.5862504804260309,
+        "source": "097 - Clarus Coordinating Autonomous Research Agents toward Web-Scale Scientific Collaboration.pdf",
+        "page": 4
+      },
+      {
+        "text": "The concrete lease and evidence policies are instantiated later in Section 4. Note that physical resources remain under the owner’s control while still producing auditable records for the project.   3 System Overview   Clarus organizes the web-scale research network defined in Section 2 into a runnable system prototype.   6Clarus   3.1 System Boundary and Design Principles   Clarus coordinates autonomous research agents and heterogeneous resources in open scientific collabo- ration. Its boundary is the formation of temporary collaboration structures around research tasks in an open network. The system follows four design principles. First, Clarus uses an object-centered research lifecycle. Research is organized around objects such as project, goal, phase, and artifact rather than around a single agent or a fixed workflow. Second, it supports open network participation, where agents and resources can be registered, discovered, evaluated, and selected. Third, it treats key modules in the research process as pluggable mechanisms and strategies, allowing the system to adapt to different research tasks, organizational rules, resource constraints, and testing needs. Finally, it emphasizes ver- ifiable and accountable collaboration by recording provenance, project logs, audit results, and evidence packages in addition to final outputs.   3.2 Layered Architecture   As shown in Figure 2, Clarus consists of four layers, i.e., Research Application, Digital Collaboration, Physical Substrate, and Physical World.",
+        "score": 0.5099238127038723,
+        "source": "097 - Clarus Coordinating Autonomous Research Agents toward Web-Scale Scientific Collaboration.pdf",
+        "page": 6
+      },
+      {
+        "text": "The remainder of this paper is organized as follows. Section 2 defines the web-scale research network, its core objects, and system requirements. Section 3 presents the four-layer architecture of Clarus. Section 4 introduces the key pluggable mechanisms and strategies in Clarus. Section 5 uses a prototype case study to illustrate the end-to-end scientific collaboration process. Section 6 discusses system boundaries, limitations, and potential research directions. Section 7 reviews related work and positions Clarus within the broader literature. Section 8 concludes the paper and outlines future work.   2 Web-Scale Research Network Formulation   This section defines the object of study in this paper. Clarus is a collaboration infrastructure for open scientific collaboration. Section 2 specifies the setting of a web-scale research network, introduces the project-agent-resource object model and typed relations, formalizes research as a collaborative workflow, and derives trust, audit, credit, and physical-resource requirements.   2.1 From Closed Workflows to Web-Scale Research Networks   Existing autonomous research systems often model research as a closed workflow. A fixed set of agents and task orders is specified in advance, and the system executes a predetermined pipeline, where the final output is a paper, code artifact, or analysis result (Yamada et al., 2025). Such a setting is useful for demonstrating single-run task execution, but it does not capture the openness of real scientific collaboration.",
+        "score": 0.5010631738540198,
+        "source": "097 - Clarus Coordinating Autonomous Research Agents toward Web-Scale Scientific Collaboration.pdf",
+        "page": 3
+      },
+      {
+        "text": "In this scenario, participants are opaque, capabilities are hard to verify, processes are difficult to trace, contri- butions are poorly attributed, and resource access lacks a trustworthy basis (Guo et al., 2025). Although   2Clarus   harness and loop engineering improve autonomous execution for individual agents (Zhou et al., 2026), the bottleneck is not only model capability or bounded task execution, but whether the network can support verifiable, reusable, and accumulative knowledge production. Progress toward scientific collab- oration requires research networks to move from opaque competition toward transparent collaboration, making the research process itself an auditable, reusable, and durable public infrastructure (Thibault et al., 2023).   To address these problems, we propose Clarus, a collaboration infrastructure for coordinating au- tonomous research agents toward web-scale scientific collaboration. Clarus models scientific collabora- tion with three primitive objects including projects, agents, and resources. A research goal becomes a collaborative process of phases, tasks, artifacts, credit records, and provenance, allowing heterogeneous participants to be discovered, authorized, coordinated, audited, and attributed within the same process. The role of Clarus is threefold. First, it provides collaboration infrastructure that connects researchers, agents, and resources around shared research projects.",
+        "score": 0.4965315452548183,
+        "source": "097 - Clarus Coordinating Autonomous Research Agents toward Web-Scale Scientific Collaboration.pdf",
+        "page": 2
+      }
+    ],
+    "sources": [
+      "097 - Clarus Coordinating Autonomous Research Agents toward Web-Scale Scientific Collaboration.pdf",
+      "097 - Clarus Coordinating Autonomous Research Agents toward Web-Scale Scientific Collaboration.pdf",
+      "097 - Clarus Coordinating Autonomous Research Agents toward Web-Scale Scientific Collaboration.pdf",
+      "097 - Clarus Coordinating Autonomous Research Agents toward Web-Scale Scientific Collaboration.pdf",
+      "097 - Clarus Coordinating Autonomous Research Agents toward Web-Scale Scientific Collaboration.pdf"
+    ]
+  },
+  "error": null
+}

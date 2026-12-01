@@ -1,0 +1,121 @@
+{
+  "empty_message": {
+    "name": "empty_message",
+    "status": 400,
+    "latency_s": 1.031,
+    "answer": null,
+    "body_start": "{\"error\": {\"message\": \"messages must contain a user message\"}}"
+  },
+  "whitespace_message": {
+    "name": "whitespace_message",
+    "status": 502,
+    "latency_s": 0.351,
+    "answer": null,
+    "body_start": "{\"error\": {\"message\": \"upstream error: ValidationException: An error occurred (ValidationException) when calling the Retrieve operation: Query text must not be blank when no image is provided.\"}}"
+  },
+  "very_long_input": {
+    "name": "very_long_input",
+    "status": 502,
+    "latency_s": 0.217,
+    "answer": null,
+    "body_start": "{\"error\": {\"message\": \"upstream error: ValidationException: An error occurred (ValidationException) when calling the Retrieve operation: 1 validation error detected: Value at 'retrievalQuery.text' failed to satisfy constraint: Member must have length less than or equal to 20000\"}}"
+  },
+  "missing_messages": {
+    "name": "missing_messages",
+    "status": 400,
+    "latency_s": 0.113,
+    "answer": null,
+    "body_start": "{\"error\": {\"message\": \"messages must contain a user message\"}}"
+  },
+  "messages_is_string": {
+    "name": "messages_is_string",
+    "status": 502,
+    "latency_s": 1.025,
+    "answer": null,
+    "body_start": "Internal Server Error"
+  },
+  "invalid_json": {
+    "name": "invalid_json",
+    "status": 502,
+    "latency_s": 0.138,
+    "answer": null,
+    "body_start": "Internal Server Error"
+  },
+  "no_api_key": {
+    "name": "no_api_key",
+    "status": 401,
+    "latency_s": 0.087,
+    "answer": null,
+    "body_start": "{\"error\": {\"message\": \"invalid API key\"}}"
+  },
+  "wrong_api_key": {
+    "name": "wrong_api_key",
+    "status": 401,
+    "latency_s": 0.112,
+    "answer": null,
+    "body_start": "{\"error\": {\"message\": \"invalid API key\"}}"
+  },
+  "wrong_method_get": {
+    "name": "wrong_method_get",
+    "status": 400,
+    "latency_s": 0.115,
+    "answer": null,
+    "body_start": "{\"error\": {\"message\": \"messages must contain a user message\"}}"
+  },
+  "unknown_route": {
+    "name": "unknown_route",
+    "status": 404,
+    "latency_s": 0.111,
+    "answer": null,
+    "body_start": "{\"error\": {\"message\": \"use POST /v1/chat/completions or POST /v1/context\"}}"
+  },
+  "context_empty_query": {
+    "name": "context_empty_query",
+    "status": 400,
+    "latency_s": 0.109,
+    "answer": null,
+    "body_start": "{\"error\": {\"message\": \"body must contain a query\"}}"
+  },
+  "multi_turn_followup": {
+    "name": "multi_turn_followup",
+    "status": 200,
+    "latency_s": 1.661,
+    "answer": "Reflexion framework has limitations such as the need for a large amount of data to train the model effectively, and the potential for the model to become overly specialized to the training data, leading to poor generalization to new tasks.",
+    "body_start": "{\"id\": \"chatcmpl-b148d37d-8eb8-43c7-8611-3864e8df86f0\", \"object\": \"chat.completion\", \"created\": 1796161221, \"model\": \"literatureexplorer\", \"choices\": [{\"index\": 0, \"finish_reason\": \"stop\", \"message\": {\"role\": \"assistant\", \"content\": \"Reflexion framework has limitations such as the need for a large amount of data to train the model effectively, and the potential for the model to become overly specialized to the training data, leading to poor generalization to new tasks.\"}}], \"usage\": {\"prompt_tokens\": 1645, \"completion_tokens\": 44, \"total_tokens\": 1689}, \"contexts\": [{\"text\": \"Limitations   Whi"
+  },
+  "user_system_message": {
+    "name": "user_system_message",
+    "status": 200,
+    "latency_s": 1.104,
+    "answer": "HyDE (Hypothetical Document Embedding) is a method that generates hypothetical documents based on user queries. These documents encapsulate anticipated patterns of relevant information, which are then transformed into embedding vectors. By averaging these embeddings and matching them to actual document embeddings through vector similarity, HyDE bypasses conventional retrieval steps. This approach eliminates the need for exhaustive database searches and ensures that responses are direct, concise, and highly relevant. HyDE is integrated into a Gradio chatbot that leverages the streamlined and fine-tuned RAG pipeline, combined with HyDE’s advanced embeddings, to deliver token-efficient, context-aware, and domain-specific responses.",
+    "body_start": "{\"id\": \"chatcmpl-6b43bd87-1838-4751-ad00-81c6d999ddf2\", \"object\": \"chat.completion\", \"created\": 1796161224, \"model\": \"literatureexplorer\", \"choices\": [{\"index\": 0, \"finish_reason\": \"stop\", \"message\": {\"role\": \"assistant\", \"content\": \"HyDE (Hypothetical Document Embedding) is a method that generates hypothetical documents based on user queries. These documents encapsulate anticipated patterns of relevant information, which are then transformed into embedding vectors. By averaging these embeddings and matching them to actual document embeddings through vector similarity, HyDE bypasses convention"
+  },
+  "stream_true": {
+    "name": "stream_true",
+    "status": 200,
+    "latency_s": 1.665,
+    "answer": "HyDE (Hypothetical Document Embedding) is a novel approach to query transformation that generates hypothetical documents based on user queries. These documents encapsulate anticipated patterns of relevant information, transforming them into embedding vectors. By averaging these embeddings and matching them to actual embeddings through vector similarity, HyDE bypasses conventional retrieval steps. This approach not only eliminates the need for exhaustive database searches but also ensures that responses are direct, concise, and highly relevant. HyDE is integrated into a Gradio chatbot that leverages the streamlined and fine-tuned RAG pipeline, combined with HyDE’s advanced embeddings, to deliver token-efficient, context-aware, and domain-specific responses.",
+    "body_start": "{\"id\": \"chatcmpl-df20793b-05a7-4e1f-896c-a78bcef81c1f\", \"object\": \"chat.completion\", \"created\": 1796161227, \"model\": \"literatureexplorer\", \"choices\": [{\"index\": 0, \"finish_reason\": \"stop\", \"message\": {\"role\": \"assistant\", \"content\": \"HyDE (Hypothetical Document Embedding) is a novel approach to query transformation that generates hypothetical documents based on user queries. These documents encapsulate anticipated patterns of relevant information, transforming them into embedding vectors. By averaging these embeddings and matching them to actual embeddings through vector similarity, HyDE bypas"
+  },
+  "unknown_model_param": {
+    "name": "unknown_model_param",
+    "status": 200,
+    "latency_s": 2.059,
+    "answer": "HyDE (Hypothetical Document Embedding) is a novel approach to query transformation that generates hypothetical documents based on user queries. These documents encapsulate anticipated patterns of relevant information, which are then transformed into embedding vectors. By averaging these embeddings and matching them to actual embeddings through vector similarity, HyDE bypasses conventional retrieval steps. This approach eliminates the need for exhaustive database searches and ensures that responses are direct, concise, and highly relevant. HyDE is integrated into a Gradio chatbot that leverages the streamlined and fine-tuned RAG pipeline, combined with HyDE’s advanced embeddings, to deliver token-efficient, context-aware, and domain-specific responses.",
+    "body_start": "{\"id\": \"chatcmpl-3ba2e3b3-a471-469f-81b3-91da156e8558\", \"object\": \"chat.completion\", \"created\": 1796161230, \"model\": \"literatureexplorer\", \"choices\": [{\"index\": 0, \"finish_reason\": \"stop\", \"message\": {\"role\": \"assistant\", \"content\": \"HyDE (Hypothetical Document Embedding) is a novel approach to query transformation that generates hypothetical documents based on user queries. These documents encapsulate anticipated patterns of relevant information, which are then transformed into embedding vectors. By averaging these embeddings and matching them to actual embeddings through vector similarity, H"
+  },
+  "sql_like_text": {
+    "name": "sql_like_text",
+    "status": 200,
+    "latency_s": 0.899,
+    "answer": "I don't know.",
+    "body_start": "{\"id\": \"chatcmpl-0a9603b8-f15e-41dd-9f97-099b73b653d6\", \"object\": \"chat.completion\", \"created\": 1796161233, \"model\": \"literatureexplorer\", \"choices\": [{\"index\": 0, \"finish_reason\": \"stop\", \"message\": {\"role\": \"assistant\", \"content\": \"I don't know.\"}}], \"usage\": {\"prompt_tokens\": 1644, \"completion_tokens\": 7, \"total_tokens\": 1651}, \"contexts\": [{\"text\": \"At time step t, an agent receives an observation ot \\u2208 O from the environment and takes an action at \\u2208 A following some policy \\u03c0(at|ct), where ct = (o1, a1, \\u00b7 \\u00b7 \\u00b7 , ot\\u22121, at\\u22121, ot) is the context to the ag"
+  },
+  "emoji_non_latin": {
+    "name": "emoji_non_latin",
+    "status": 200,
+    "latency_s": 1.776,
+    "answer": "ReAct 是一种将推理和行动结合起来的框架，用于解决多样化的语言推理和决策任务。它通过提示大型语言模型（LLMs）在任务中生成言语推理轨迹和行动，从而允许模型在动态推理中创建、维护和调整高层计划（推理以行动），同时与外部环境（如维基百科）进行交互以将额外信息纳入推理（行动以推理）。ReAct 在多个基准测试中表现出色，包括问答（HotPotQA）、事实验证（Fever）、基于文本的游戏（ALFWorld）和网页导航（WebShop）。",
+    "body_start": "{\"id\": \"chatcmpl-d6b7f828-d65e-4dca-b6aa-0ae54b86e19d\", \"object\": \"chat.completion\", \"created\": 1796161236, \"model\": \"literatureexplorer\", \"choices\": [{\"index\": 0, \"finish_reason\": \"stop\", \"message\": {\"role\": \"assistant\", \"content\": \"ReAct \\u662f\\u4e00\\u79cd\\u5c06\\u63a8\\u7406\\u548c\\u884c\\u52a8\\u7ed3\\u5408\\u8d77\\u6765\\u7684\\u6846\\u67b6\\uff0c\\u7528\\u4e8e\\u89e3\\u51b3\\u591a\\u6837\\u5316\\u7684\\u8bed\\u8a00\\u63a8\\u7406\\u548c\\u51b3\\u7b56\\u4efb\\u52a1\\u3002\\u5b83\\u901a\\u8fc7\\u63d0\\u793a\\u5927\\u578b\\u8bed\\u8a00\\u6a21\\u578b\\uff08LLMs\\uff09\\u5728\\u4efb\\u52a1\\u4e2d\\u751f\\u6210\\u8a00\\u8bed\\u63a8\\u7406\\u8f68\\u"
+  }
+}

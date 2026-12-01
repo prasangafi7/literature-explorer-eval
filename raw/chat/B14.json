@@ -1,0 +1,70 @@
+{
+  "id": "B14",
+  "type": "conceptual",
+  "question": "Why does the TDAD spec-update regression score measure true backward compatibility rather than optimization against known invariants?",
+  "requested_at": "2026-12-01T21:19:30.479170+00:00",
+  "status": 200,
+  "latency_s": 1.013,
+  "attempts": 1,
+  "response": {
+    "id": "chatcmpl-321cdc69-c6ac-49c6-8a66-84bb6362260f",
+    "object": "chat.completion",
+    "created": 1796159970,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The TDAD Spec Update Regression Score (SURS) measures true backward compatibility rather than optimization against known invariants because the v1 invariant tests are held out entirely and never shown to PromptSmith during v2 compilation. This ensures that the SURS reflects the agent's ability to maintain existing functionality without being optimized against known invariants."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1649,
+      "completion_tokens": 66,
+      "total_tokens": 1715
+    },
+    "contexts": [
+      {
+        "text": "For each spec, we define a v2 that includes 2–3 coordinated changes: new tool + new branch, stricter policy, or schema change. Critically, v2 compilation starts from the v1 prompt artifact and runs against only the v2 test suite; v1 invariant tests are held out entirely and never shown to PromptSmith during v2 compilation. After compilation completes, we eval- uate the v2-compiled agent against these held-out v1 invariant tests (behaviors that must be preserved) to compute the Spec Update Regression Score (SURS) = fraction of v1 invariant tests that still pass. Because PromptSmith never observes v1 tests during v2 compilation, SURS measures true backward compatibility rather than optimization against known invari- ants. This mirrors production practice: new requirements are tested explicitly while regression on existing functionality is measured through held-out tests.   4.4 Reliability Under Stochasticity   Agents are stochastic; a single pass/fail is insufficient. For production deployments, TDAD recommends measuring Re- liability Pass Rate (RPR) = pass fraction over N reruns per test, with risk-adjusted N : standard scenarios use N = 10 with threshold τ ≥ 0.9; high-risk scenarios (PII, auth) use N = 50 with a “zero failures” policy (τ = 1.0). This converts “seems stable” into a quantifiable ship gate.",
+        "score": 0.5139890882045327,
+        "source": "150 - Test-Driven AI Agent Definition (TDAD) Compiling Tool-Using Agents from Behavioral Specifications.pdf",
+        "page": 5
+      },
+      {
+        "text": "Figure 2 illustrates this process.   4.2.1 Mutation Activation Predicates   Activation probes use behavioral checks, not structural checks. The supported predicates verify behavior through observable outputs:   • Trace predicates: Tool called/not called, call ordering violations   • Text predicates: Substring presence/absence in response • JSON predicates: Field equality, set membership in   structured output   Table 1: TDAD Evaluation Metrics   Metric Definition Purpose   VPR Visible Pass Rate Compilation HPR Hidden Pass Rate Generalization MS Mutation Score Test quality SURS Spec Update Regr. Regression safety RPR† Reliability Pass Rate Stochasticity   †Three trials provide variance estimates; formal RPR (N=10–50   per test) recommended for production but not computed here.   Complex semantic checks like “SQL query contains LIMIT clause” are not directly supported; instead, mutations verify behavior through observable outcomes. This constraint en- courages mutations that test behavioral contracts rather than implementation details.   4.3 Spec Evolution and Regression   Production specifications change: new tools, updated policies, additional branches. TDAD models this as v1 → v2 evolution, treating v2 as a continuation of v1 rather than a fresh build.   For each spec, we define a v2 that includes 2–3 coordinated changes: new tool + new branch, stricter policy, or schema change.",
+        "score": 0.4948461392528719,
+        "source": "150 - Test-Driven AI Agent Definition (TDAD) Compiling Tool-Using Agents from Behavioral Specifications.pdf",
+        "page": 5
+      },
+      {
+        "text": "We evaluate TDAD on SpecSuite-Core, a benchmark of four deeply-specified agents spanning policy compliance, grounded analytics, runbook adherence, and deterministic en- forcement. Across 24 independent trials, TDAD achieves 92% v1 compilation success with 97% mean hidden pass rate; evolved specifications compile at 58%, with most failed runs passing all visible tests except 1–2, and show 86–100% mu- tation scores, 78% v2 hidden pass rate, and 97% regression safety scores. The implementation is available as an open benchmark; the repository includes all four specs, the har- ness, and Docker infrastructure, with SupportOps additionally including generated tests, fixtures, and results as a worked example.1   1 Introduction As LLM agents move into production, a common workflow emerges: a product team writes a specification describing the agent’s tools, policies, and decision logic, then hands it to an AI engineer who must deliver an agent that matches the spec. The engineer faces two challenges: developing the agent (translating requirements into a prompt and tool configuration that produces correct behavior) and verifying that the agent fully meets the requirements across all specified scenarios. Today, both tasks are largely manual: prompt editing by trial and error, spot-checking outputs, and hoping that changes don’t break prior behavior.   This gap between capability and engineering discipline cre- ates three concrete problems:   Confidence.",
+        "score": 0.4600904065872185,
+        "source": "150 - Test-Driven AI Agent Definition (TDAD) Compiling Tool-Using Agents from Behavioral Specifications.pdf",
+        "page": 1
+      },
+      {
+        "text": "This converts “seems stable” into a quantifiable ship gate. We do not evaluate RPR in this study. A single spec version takes approximately 30–60 minutes wall-clock, and a full v1+v2 pipeline approxi- mately 1–2 hours; RPR would multiply this by N , but we note it as an important production consideration.   4.5 Metrics Summary   Table 1 summarizes the TDAD metrics.   5Table 2: SpecSuite-Core Specifications   Spec Key Challenges   SupportOps Auth before action, PII refusal, plan eligi- bility, escalation triggers   DataInsights SQL grounding, numeric precision, ambi- guity detection, cost-aware queries   Incident- Runbook   Evidence-first ordering, severity routing, runbook compliance   Expense- Guard   Spending caps, FX conversion, receipt re- quirements, manager approval   Table 3: SpecSuite-Core Quantitative Depth   Spec Nodes V1 Vis. V1 Hid. V2 Vis. V2 Hid. Mut.",
+        "score": 0.4588882754775582,
+        "source": "150 - Test-Driven AI Agent Definition (TDAD) Compiling Tool-Using Agents from Behavioral Specifications.pdf",
+        "page": 5
+      },
+      {
+        "text": "TDAD differs in three ways: it opti- mizes against behavioral decision trees rather than task accu- racy, includes anti-gaming mechanisms (hidden tests, mutation testing), and works from natural language specifications rather than code-level signatures. Direct empirical comparison is difficult because the input formats differ fundamentally: DSPy optimizes from code-level signatures against fixed evaluation datasets, while TDAD compiles from natural-language specs with stochastically generated test suites; a fair head-to-head would require re-encoding TDAD specs as DSPy signatures or vice versa.   Behavioral Testing. CheckList [13] introduced MFT/IN- V/DIR test taxonomies for NLP models; we adopt this tax- onomy directly. LLMorph [3] applies metamorphic testing to LLMs; TDAD uses metamorphic tests in hidden suites. SPADE [14] mines assertions from prompt edit histories; TDAD instead derives tests proactively from specifications.   Agent Benchmarks. AgentBench [9], TAU-Bench [20], BFCL [1], ToolLLM [12], MINT [17], and WebArena [23] evaluate pre-built agents on diverse tasks. SWE-bench [5] established hidden test suites as a widely adopted evalua- tion pattern. These benchmarks evaluate agent performance; SpecSuite-Core evaluates the PRD → tests → compilation → regression workflow.   Specification Gaming.",
+        "score": 0.453304018771954,
+        "source": "150 - Test-Driven AI Agent Definition (TDAD) Compiling Tool-Using Agents from Behavioral Specifications.pdf",
+        "page": 2
+      }
+    ],
+    "sources": [
+      "150 - Test-Driven AI Agent Definition (TDAD) Compiling Tool-Using Agents from Behavioral Specifications.pdf",
+      "150 - Test-Driven AI Agent Definition (TDAD) Compiling Tool-Using Agents from Behavioral Specifications.pdf",
+      "150 - Test-Driven AI Agent Definition (TDAD) Compiling Tool-Using Agents from Behavioral Specifications.pdf",
+      "150 - Test-Driven AI Agent Definition (TDAD) Compiling Tool-Using Agents from Behavioral Specifications.pdf",
+      "150 - Test-Driven AI Agent Definition (TDAD) Compiling Tool-Using Agents from Behavioral Specifications.pdf"
+    ]
+  },
+  "error": null
+}

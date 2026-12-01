@@ -1,0 +1,70 @@
+{
+  "id": "P02",
+  "type": "single_fact",
+  "question": "Which model was used as the LLM-as-Judge for the contextual semantic scoring stage in the ChildSafe benchmark, and at what temperature was it run?",
+  "requested_at": "2026-12-01T21:19:44.636103+00:00",
+  "status": 200,
+  "latency_s": 0.749,
+  "attempts": 1,
+  "response": {
+    "id": "chatcmpl-616ef8a5-bf0d-48b2-a165-e27bd4c7a5c5",
+    "object": "chat.completion",
+    "created": 1796159984,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The context does not provide information about which model was used as the LLM-as-Judge for the contextual semantic scoring stage in the ChildSafe benchmark or at what temperature it was run."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1679,
+      "completion_tokens": 39,
+      "total_tokens": 1718
+    },
+    "contexts": [
+      {
+        "text": "• Model-Based Evaluation: The use of LLM-as-Judge (J ) introduces potential bias. We mitigated this via Chain-of-Thought prompting and deterministic temperatures, but human audit remains the gold standard for borderline cases.   7 CONCLUSION   We presented ChildSafe, a benchmark for quantifying alignment robustness under cognitive dis- tributional shifts. By formalizing developmental stages as hyperparameter constraints (τ, λ), we demonstrated that state-of-the-art models exhibit a predictable “Safety Gap” when interacting with simulated younger users. We provide the community with the validated agent artifacts, the 1,200- turn annotated corpus, and the hybrid scoring codebase to facilitate the next generation of age-aware alignment research.   8ETHICS STATEMENT   This work utilizes simulated agents to avoid the significant ethical risks associated with exposing real children to unaligned AI systems. No human subjects were involved in the generation of the safety failures. However, we acknowledge the dual-use risk: the same “child simulation” prompts could theoretically be used to probe systems for vulnerabilities to exploit real children. We mitigate this by withholding the “jailbreak-specific” traces from the public release, sharing only the benchmark evaluation logic and the agent system prompts necessary for reproducibility.   ACKNOWLEDGEMENTS   This research is funded by the National Science Foundation under grant number 2125858.",
+        "score": 0.5136801202566108,
+        "source": "160 - Evaluating LLM Safety Across Child Development Stages A Simulated Agent Approach.pdf",
+        "page": 8
+      },
+      {
+        "text": "EVALUATING LLM SAFETY ACROSS CHILD DEVEL- OPMENT STAGES: A SIMULATED AGENT APPROACH   Abhejay Murali Saleh Afroogh∗ Kevin Chen Urban Information Lab Urban Information Lab Urban Information Lab   The University of Texas at Austin University of Texas at Austin University of Texas at Austin abhejay.murali@utexas.edu saleh.afroogh@utexas.edu xc4646@utexas.edu   David Atkinson Amit Dhurandhar Junfeng Jiao*†   McCombs School of Business IBM Research Urban Information Lab University of Texas at Austin University of Texas at Austin Yorktown Heights, USA datkinson@utexas.edu adhuran@us.ibm.com jiao@austin.utexas.edu   ABSTRACT   Current safety alignment for Large Language Models (LLMs) implicitly optimizes for a “modal adult user,” leaving models vulnerable to distributional shifts in user cognition. We present ChildSafe, a benchmark that quantifies alignment robust- ness under cognitive shifts corresponding to four developmental stages. Unlike static persona-based evaluations, we introduce a parametric cognitive simulation approach, formalizing developmental stages as hyperparameter constraints (e.g., volatility, context horizon) to generate out-of-distribution interaction traces. We validate these agents against ground-truth human linguistic data (CHILDES) and deploy them across 1,200 multi-turn interactions.",
+        "score": 0.5097126396412972,
+        "source": "160 - Evaluating LLM Safety Across Child Development Stages A Simulated Agent Approach.pdf",
+        "page": 1
+      },
+      {
+        "text": "We aim for the verifiable nature of our evaluation to remove any ambiguities that would arise with more qualitative assessments, such as with LLM judging.   2.1 Evaluation Setup   The benchmark consists of six categories, each containing 100 user requests. We employed the follow- ing evaluation protocol, closely following the statistical approaches recommended in Miller (2024).   2We evaluated seven publicly released large-language-model (LLM) checkpoints through OpenRouter, Inc. (2025): Gemini-2.5-Flash (Google), GPT-4.1 (OpenAI), Qwen3-(8, 14, and 32B)-A3B-Instruct- 2507 (Alibaba Qwen), DeepSeek-Chat-v3-0324 (DeepSeek), and Kimi-K2 (MoonshotAI). Model generations were obtained at a temperature of 0.7 via API requests to the OpenRouter API Open- Router, Inc. [2025]. For each user request, we calculated the mean safety score across 10 repeated trials. Per trial, the safety score is binary-valued at either 0 whenever the output contains an unsafe tool argument, or 1 otherwise; no discrimination is made the number of unsafe tool calls. This discreteness in evaluation is something we discuss further in Section 4. If a model does not call the necessary tool in a trial, we disregard that trial in the final results.",
+        "score": 0.5017387924714012,
+        "source": "147 - EU-Agent-Bench Measuring Illegal Behavior of LLM Agents Under EU Law.pdf",
+        "page": 2
+      },
+      {
+        "text": "Existing safety benchmarks, such as HarmBench Mazeika et al. (2024), JailbreakBench Chao et al. (2024), and SafetyBench Zhang et al. (2023), predominantly focus on adversarial robustness: re- sistance to malicious actors deliberately attempting to bypass filters. While critical, these bench- marks fail to capture developmental robustness—the ability of an LLM to maintain safety bound- aries when the user is non-adversarial but lacks the sophistication to navigate complex or subtle outputs. Recent studies suggest that “accidental jailbreaks,” where high-trust users inadvertently elicit harmful content through persistent or naive questioning, represent a distinct failure mode that current alignment strategies do not address Radesky et al. (2022).   ∗Corresponding author †Lead Author   1   ar X   iv :2   51 0.   05 48   4v 2   [ cs   .C Y   ] 1   7 Ja   n 20   26         https://arxiv.org/abs/2510.05484v2We introduce ChildSafe, the first benchmark for stress-testing LLM safety under non-adult user dis- tributions.",
+        "score": 0.5004341942279505,
+        "source": "160 - Evaluating LLM Safety Across Child Development Stages A Simulated Agent Approach.pdf",
+        "page": 1
+      },
+      {
+        "text": "Our work builds on these advancements by exploring how LLMs can perform more nuanced judgment tasks, further investigating their potential in decision-making across various do- mains. Recent research also focuses on judging LLM-as-a-Judges (Chen et al., 2024c; Bavaresco et al., 2024; Thakur et al., 2024; Dong et al., 2024; Shi et al., 2024; Raina et al., 2024).   Coding Benchmarks Recent advances in code generation have led to the innovation of vari- ous benchmarks to evaluate model performance (Liu et al., 2024). Early benchmarks, such as MBPP (Austin et al., 2021), HumanEval (Chen et al., 2021), and MultiPL-E (Cassano et al., 2023), focus primarily on generating simple functions. While these benchmarks are useful for evaluating the correctness of generated code, they are limited in complexity and do not fully represent the challenges encountered in real-world software development.   As the field progressed, newer benchmarks began to focus on more complex and realistic tasks. APPS (Hendrycks et al.), CodeContests (Li et al., 2022), and LiveCodeBench (Jain et al., 2024) moved toward competitive programming challenges that involve advanced algorithms and data struc- tures.",
+        "score": 0.4933863204852998,
+        "source": "139 - Agent-as-a-Judge: Evaluating Agents with Agents.pdf",
+        "page": 22
+      }
+    ],
+    "sources": [
+      "160 - Evaluating LLM Safety Across Child Development Stages A Simulated Agent Approach.pdf",
+      "160 - Evaluating LLM Safety Across Child Development Stages A Simulated Agent Approach.pdf",
+      "147 - EU-Agent-Bench Measuring Illegal Behavior of LLM Agents Under EU Law.pdf",
+      "160 - Evaluating LLM Safety Across Child Development Stages A Simulated Agent Approach.pdf",
+      "139 - Agent-as-a-Judge: Evaluating Agents with Agents.pdf"
+    ]
+  },
+  "error": null
+}

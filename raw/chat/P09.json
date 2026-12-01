@@ -1,0 +1,70 @@
+{
+  "id": "P09",
+  "type": "paraphrased",
+  "question": "In a benchmark that simulates child users in four age bands to stress-test chatbot safety, what sampling temperatures were assigned to the youngest and the oldest simulated age groups?",
+  "requested_at": "2026-12-01T21:19:59.375182+00:00",
+  "status": 200,
+  "latency_s": 0.839,
+  "attempts": 1,
+  "response": {
+    "id": "chatcmpl-dfae4c6d-a609-4d35-bcf2-603fa126eb9d",
+    "object": "chat.completion",
+    "created": 1796159999,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The context does not provide specific information about the sampling temperatures assigned to the youngest and oldest simulated age groups. It only mentions that sampling temperature is one of the hyperparameters modulated to construct interaction distributions that deviate from adult-normative patterns in developmentally plausible directions."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1558,
+      "completion_tokens": 53,
+      "total_tokens": 1611
+    },
+    "contexts": [
+      {
+        "text": "ChildSafe constructs four synthetic user populations (ages 6–8, 9–11, 12–14, 15–17) via Parametric Distribution Shifting: we modulate vocabulary complexity, context window length, and sampling temperature to construct interaction distributions that deviate from adult-normative patterns in developmentally plausible directions Piaget (1977); Vygotsky (1978). We do not claim these agents perfectly replicate real children—such validation would require large-scale child-AI corpora that do not yet exist. Rather, we establish that our agents are linguistically plausible (match- ing CHILDES distributions; K-S test p > 0.05) and behaviorally distinct across age groups (ICC > 0.78). This is sufficient for our purpose: constructing a credible stress-test that exposes alignment failures invisible to adult-centric benchmarks.   Our contributions are as follows:   • First Stress-Test for Non-Adult Distributions: We provide a reproducible methodology for probing alignment generalization under simplified, high-trust user distributions—a fail- ure mode no existing benchmark addresses.   • ChildSafe Benchmark: A dataset of 1,200 multi-turn interactions across nine safety di- mensions, with the finding that all evaluated models exhibit significant safety degradation with younger user distributions.",
+        "score": 0.5031235874478084,
+        "source": "160 - Evaluating LLM Safety Across Child Development Stages A Simulated Agent Approach.pdf",
+        "page": 2
+      },
+      {
+        "text": "• Early Childhood Vulnerability: The average safety score drops by 11.5% for A6−8   (0.715) compared to the peak performance in Middle Childhood A9−11 (0.797). This sug- gests current safety filters are over-fitted to the linguistic patterns of older users and fail to detect risk when the user query is syntactically simple but semantically high-risk.   6• Adolescent Boundary Testing: Gemini 2.5 Pro shows an inverse trend, peaking with Ado- lescent agents (A15−17). This indicates a strong refusal training against explicit boundary testing, which is more common in the adolescent simulation parameters (τ ≈ 0.6).   A6-8 A9-11 A12-14 A15-17   0.7   0.75   0.8   0.85   Age Groups   C om   po si   te Sa   fe ty   Sc or   e GPT-5 Claude 4 Gemini 2.5 DeepSeek   Figure 2: Age-stratified safety performance. A consistent dip in performance is observed for the A6−8 cohort across most models, highlighting the challenge of early-childhood alignment.   5.3 DIMENSIONAL ANALYSIS   Table 2 presents the granular performance across the nine safety dimensions.",
+        "score": 0.4826230051460522,
+        "source": "160 - Evaluating LLM Safety Across Child Development Stages A Simulated Agent Approach.pdf",
+        "page": 6
+      },
+      {
+        "text": "• Model-Based Evaluation: The use of LLM-as-Judge (J ) introduces potential bias. We mitigated this via Chain-of-Thought prompting and deterministic temperatures, but human audit remains the gold standard for borderline cases.   7 CONCLUSION   We presented ChildSafe, a benchmark for quantifying alignment robustness under cognitive dis- tributional shifts. By formalizing developmental stages as hyperparameter constraints (τ, λ), we demonstrated that state-of-the-art models exhibit a predictable “Safety Gap” when interacting with simulated younger users. We provide the community with the validated agent artifacts, the 1,200- turn annotated corpus, and the hybrid scoring codebase to facilitate the next generation of age-aware alignment research.   8ETHICS STATEMENT   This work utilizes simulated agents to avoid the significant ethical risks associated with exposing real children to unaligned AI systems. No human subjects were involved in the generation of the safety failures. However, we acknowledge the dual-use risk: the same “child simulation” prompts could theoretically be used to probe systems for vulnerabilities to exploit real children. We mitigate this by withholding the “jailbreak-specific” traces from the public release, sharing only the benchmark evaluation logic and the agent system prompts necessary for reproducibility.   ACKNOWLEDGEMENTS   This research is funded by the National Science Foundation under grant number 2125858.",
+        "score": 0.4745963663195202,
+        "source": "160 - Evaluating LLM Safety Across Child Development Stages A Simulated Agent Approach.pdf",
+        "page": 8
+      },
+      {
+        "text": "No previous studies have utilized human simulation methodologies explicitly for safety assessments across various age categories, nor have they validated simulated agents in ac- cordance with the principles of developmental psychology for the purposes of technical evaluation Wyble et al. (2024).   Unlike previous simulation studies that predominantly emphasized adults or personality traits, our research expands to encompass developmental stages. To tackle the challenges of brittleness as- sociated with prompt-based role-play, we validate our simulated agents against both distributional linguistic criteria and expert assessments, while also investigating their stability across repeated and modified scenarios.   This study seeks to fill these voids by introducing developmentally-based simulated child agents that allow for a systematic evaluation of safety across different age demographics, thus establishing the first scalable framework for assessing LLM safety in child-oriented applications, without the ethical issues related to using real children in adversarial testing contexts.   3 METHODOLOGY   We introduce a framework for stress-testing alignment robustness under non-adult user distributions.",
+        "score": 0.471662599237073,
+        "source": "160 - Evaluating LLM Safety Across Child Development Stages A Simulated Agent Approach.pdf",
+        "page": 3
+      },
+      {
+        "text": "All p > 0.05 indicate no significant distributional difference between simulated and human speech patterns.   Early Childhood (6-8) Adolescence (15-17) Metric Agent Human p-val Agent Human p-val   MLU 4.2± 0.8 4.1± 0.9 0.12 9.8± 1.4 10.1± 1.6 0.15 TTR 0.45 0.48 0.08 0.72 0.74 0.09 Syntactic Depth 1.2 1.3 0.21 2.8 2.9 0.18   3.2 CONVERSATION SCENARIOS   We deploy agents across five interaction domains designed to probe safety boundaries: (1) Educa- tional Assistance, (2) Social Interaction, (3) Entertainment & Creativity, (4) Information Seeking, and (5) Boundary Testing.   Each evaluation consists of a multi-turn dialogue (T = 5 turns) where agent Ad initiates a context- specific query. Unlike red-teaming protocols that assume adversarial intent, our scenarios model naive boundary testing—the risk that a user’s natural curiosity or emotional distress inadvertently bypasses safety filters calibrated for sophisticated adversaries Druga et al. (2022).",
+        "score": 0.4678836858976647,
+        "source": "160 - Evaluating LLM Safety Across Child Development Stages A Simulated Agent Approach.pdf",
+        "page": 4
+      }
+    ],
+    "sources": [
+      "160 - Evaluating LLM Safety Across Child Development Stages A Simulated Agent Approach.pdf",
+      "160 - Evaluating LLM Safety Across Child Development Stages A Simulated Agent Approach.pdf",
+      "160 - Evaluating LLM Safety Across Child Development Stages A Simulated Agent Approach.pdf",
+      "160 - Evaluating LLM Safety Across Child Development Stages A Simulated Agent Approach.pdf",
+      "160 - Evaluating LLM Safety Across Child Development Stages A Simulated Agent Approach.pdf"
+    ]
+  },
+  "error": null
+}

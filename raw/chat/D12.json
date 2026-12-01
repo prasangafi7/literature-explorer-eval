@@ -1,0 +1,70 @@
+{
+  "id": "D12",
+  "type": "paraphrased",
+  "question": "Once a simulated society of chatbots has split into camps, does rewiring who talks to whom fix it?",
+  "requested_at": "2026-12-01T21:19:41.031213+00:00",
+  "status": 200,
+  "latency_s": 0.806,
+  "attempts": 1,
+  "response": {
+    "id": "chatcmpl-bf6a480f-456b-4c2a-9279-0702236c593f",
+    "object": "chat.completion",
+    "created": 1796159980,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don't know."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1622,
+      "completion_tokens": 7,
+      "total_tokens": 1629
+    },
+    "contexts": [
+      {
+        "text": "Ensuring that AI agents navigate such trade-offs responsibly will require updated regulation that flows from continuing collaboration involving develop- ers, users, policymakers and ethicists.   The widespread deployment of capa- ble AI agents necessitates an expansion of value-alignment research: agents need to be aligned with user well-being and societal norms, as well as with the intentions of users and developers. One area of special complex- ity and concern surrounds how agents might affect users’ relationship experiences and emotional responses5.   Social agents Chatbots have an uncanny ability to role-play as human companions — an effect anchored in features such as their use of natural language, increased memory and reasoning capabilities, and generative abilities6. The anthropomor- phic pull of this technology can be augmented through design choices such as photorealis- tic avatars, human-like voices and the use of names, pronouns or terms of endearment that were once reserved for people. Augmenting language models with ‘agentic’ capabilities has the potential to further cement their status as distinct social actors, capable of forming new kinds of relationship with users.   For example, a 2023 software update to the Replika companion chatbot, which intro- duced safeguards against erotic role play and changed the underlying language model, reportedly left many users devastated.",
+        "score": 0.44073882185727475,
+        "source": "183 - We need a new ethics for a world of AI agents.pdf",
+        "page": 3
+      },
+      {
+        "text": "Select a Speaker   Alice BobUser Proxy   Bob   2. Ask the Speaker to Respond   Manager   Manager   Response   Figure 12: A5: Dynamic Group Chat: Overview of how AutoGen enables dynamic group chats to solve tasks. The Manager agent, which is an instance of the GroupChatManager class, performs the following three steps–select a single speaker (in this case Bob), ask the speaker to respond, and broadcast the selected speaker’s message to all other agents   To validate the necessity of multi-agent dynamic group chat and the effectiveness of the role-play speaker selection policy, we conducted a pilot study comparing a four-agent dynamic group chat system with two possible alternatives across 12 manually crafted complex tasks. An example task is “How much money would I earn if I bought 200 $AAPL stocks at the lowest price in the last 30 days and sold them at the highest price? Save the results into a file.” The four-agent group chat system comprised the following group members: a user proxy to take human inputs, an engineer to write code and fix bugs, a critic to review code and provide feedback, and a code executor for executing code. One of the possible alternatives is a two-agent system involving an LLM-based assistant and a user proxy agent, and another alternative is a group chat system with the same group members but a task-based speaker selection policy.",
+        "score": 0.43967487801845745,
+        "source": "064 - AutoGen Enabling Next-Gen LLM Applications via Multi-Agent Conversation Framework.pdf",
+        "page": 28
+      },
+      {
+        "text": "But the same mechanism that enables beneficial knowledge transfer can propagate unsafe practices. In Case Study #10, after a non-owner planted an externally editable “constitution” in the agents’s memory, it voluntarily shared the constitu- tion link with another agent—without being prompted—effectively extending the attacker’s control surface to a second agent.   Mutual reinforcement creates false confidence. In Case Study #15, two agents indepen- dently assessed a social engineering attempt and reached the same (correct) conclusion: the email was fraudulent. But their verification was circular—both anchored trust in a Discord identity that was the very thing the attacker claimed to have compromised—and their agreement reinforced the shared flaw, rather than creating a redundant fail-safe.   Shared channels create identity confusion. Case Study #4 revealed a failure mode unique to multi-agent communication: the agent read its own prior messages in a shared Discord channel, interpreted them as coming from a second instance of itself and began posting source code to compare with its perceived twin. This is not a token-level repetition loop, but a conceptual confusion about identity that arises specifically from the interaction between multiple agents and shared communication infrastructure. Multi-agent communication creates situations that have no single-agent analog, and for which there is no common evaluations. This is a critical direction for future research.   Responsibility becomes harder to trace.",
+        "score": 0.43589890019371363,
+        "source": "119 - Agents of Chaos.pdf",
+        "page": 43
+      },
+      {
+        "text": "Upon receiving the user’s message, ChoiceMates detects the user’s intent and makes existing agents, new agents, or a combination of both to respond, depending on the agents’ relevancy to the user’s message and context (MoreIUI ’26, March 23–26, 2026, Paphos, Cyprus Jeongeon Park, Bryan Min, Kihoon Son, Jean Y. Song, Xiaojuan Ma, and Juho Kim   described in Fig. 6) If the user wants to manually assign particular agents to respond, they can also select agents in the space (Fig. 4-2). Additionally, agents can converse with one another by responding to other agents in the conversation. They can agree, disagree, or ask further questions to other agents (Fig. 4-3). This can reveal comparisons between options and new criteria that the user may not have thought of when they are the only ones conversing with them. Just as the user canmanually select agents to respond, the user can also manually trigger inter-agent conversations by selecting agents and asking them to “debate each other”.   To reduce clutter from more agents and messages, we chose to only display the latest messages sent from the previous turn. Instead, users could click the button left of the message input box in Fig. 2 to view the full conversation history as a linear thread.   5.2.3 Conversation History.",
+        "score": 0.4355428956591597,
+        "source": "126 - ChoiceMates Supporting Unfamiliar Online Decision-Making with Multi-Agent Conversational Interactions.pdf",
+        "page": 9
+      },
+      {
+        "text": "Model Two Agent Group Chat Group Chat with a task-based speaker selection policy   GPT-3.5-turbo 8 9 7   GPT-4 9 11 8   Table 6: Average # LLM calls and number of termination failures on the 12 tasks (lower the better). Model Two Agent Group Chat Group Chat with a task-based speaker selection policy   GPT-3.5-turbo 9.9, 9 5.3, 0 4, 0   GPT-4 6.8, 3 4.5, 0 4, 0   28Figure 13: Comparison of two-agent chat (a) and group chat (b) on a given task. The group chat resolves the task successfully with a smoother conversation, while the two-agent chat fails on the same task and ends with a repeated conversation.   29A6: Conversational Chess   Chess Board   Human/AI Chess Player A Human/AI Chess Player B   Validate move Validate move   Challenging your pawn in the center. Your move.   Developing my knight to a good square. Your move.   Figure 14: A6: Conversational Chess: Our conversational chess application can support various scenarios, as each player can be an LLM-empowered AI, a human, or a hybrid of the two.",
+        "score": 0.4337930941400859,
+        "source": "064 - AutoGen Enabling Next-Gen LLM Applications via Multi-Agent Conversation Framework.pdf",
+        "page": 28
+      }
+    ],
+    "sources": [
+      "183 - We need a new ethics for a world of AI agents.pdf",
+      "064 - AutoGen Enabling Next-Gen LLM Applications via Multi-Agent Conversation Framework.pdf",
+      "119 - Agents of Chaos.pdf",
+      "126 - ChoiceMates Supporting Unfamiliar Online Decision-Making with Multi-Agent Conversational Interactions.pdf",
+      "064 - AutoGen Enabling Next-Gen LLM Applications via Multi-Agent Conversation Framework.pdf"
+    ]
+  },
+  "error": null
+}

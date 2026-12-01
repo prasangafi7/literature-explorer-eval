@@ -1,0 +1,70 @@
+{
+  "id": "A14",
+  "type": "single_fact",
+  "question": "Which acquisition function does DeepScientist use to pick which Idea Finding gets implemented and tested?",
+  "requested_at": "2026-12-01T21:19:02.150669+00:00",
+  "status": 200,
+  "latency_s": 0.645,
+  "attempts": 1,
+  "response": {
+    "id": "chatcmpl-27464ac9-2da4-4ffb-9879-931c36a73eb5",
+    "object": "chat.completion",
+    "created": 1796159942,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don't know."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1454,
+      "completion_tokens": 7,
+      "total_tokens": 1461
+    },
+    "contexts": [
+      {
+        "text": "Any single evaluation, f(I),   3WestlakeNLP   Strategize & Hypothesize Implement & Verify Analyze & Report   Paper Repositories   Human Findings DeepScientist Findings Memory   |--- TODO.md |--- Result.md |--- USAGDP.csv |--- plot_gdp.py   Exploration Effectiveness Feasibility   Motivation   Surrogate Model Outline   Exp Environment Success   Failed   Ite rat   ion   Human Findings   DeepScientist Findings   Search Papers   Evidence Hypothesis   Failed   Success   Executable Code   - plan.md - main.py - run.sh - src - logs - latex.tex   FILES main.py   from models import TDT model = Model if use_TDT: model = TDT   Code Repositories   - ADD   - Delete   - Replace   Hyper- parameters   Ablation   Code Experiments   Figure   Compile PDF   Self Review   Open Source   Create Demo   ...   Idea Findings   Implement Findings   Progress Findings   + 1   Experiment Log   ... ...   Figure 2: The autonomous, closed-loop discovery process of DeepScientist. The system iterates through a three-stage cycle, learning from both human knowledge and its own experiments.",
+        "score": 0.5807894279614539,
+        "source": "085 - DeepScientist Advancing Frontier-Pushing Scientific Findings Progressively.pdf",
+        "page": 3
+      },
+      {
+        "text": "We detail our solution to this problem in the following subsections.   3.2 THE DEEPSCIENTIST FRAMEWORK   The architecture of DeepScientist actualizes the Bayesian Optimization loop through a multi-agent system equipped with an open-knowledge system and a continuously accumulating Findings Memory. This memory is composed of both frontier human knowledge (e.g., papers and codes) and the system’s own historical findings, and it intelligently guides subsequent explorations. The entire discovery process is structured as a hierarchical and iterative three-stage exploration cycle. In this hierarchical scheme, only research ideas that exhibit promise are advanced to more expensive evaluations, while others are retained in the Findings Memory to inform subsequent ex- plorations. This design ensures the computational resources are dynamically and precisely allocated to the most promising scientific trajectories, thereby maximizing discovery efficiency under con- strained budgets. Specifically, each stage within the three-stage exploration cycle is associated with a distinct fidelity–cost tradeoff (Figure 2):   Strategize & Hypothesize. Each research cycle begins by analyzing the Findings Memory (Mt), a list-style database containing thousands of structured records. Each record represents a unique sci- entific finding, which is categorized according to its stage of development. To overcome the LLM’s context length constraints, we use a separate retrieval model (Wolters et al., 2024) when needed to select the Top-K Findings as input.",
+        "score": 0.5415453057967907,
+        "source": "085 - DeepScientist Advancing Frontier-Pushing Scientific Findings Progressively.pdf",
+        "page": 4
+      },
+      {
+        "text": "WestlakeNLP   DEEPSCIENTIST: ADVANCING FRONTIER-PUSHING SCIENTIFIC FINDINGS PROGRESSIVELY   Yixuan Weng*, Minjun Zhu*, Qiujie Xie, Qiyao Sun, Zhen Lin, Sifan Liu, Yue ZhangB Engineering School, Westlake University wengsyx@gmail.com; {zhu.minjun,zhangyue}@westlake.edu.cn   Project: https://ai-researcher.net Code: https://github.com/ResearAI/DeepScientist   ABSTRACT   While previous AI Scientist systems can generate novel findings, they often lack the focus to produce scientifically valuable contributions that address pressing human-defined challenges. We introduce DeepScientist, a system designed to overcome this by conducting goal-oriented, fully autonomous scientific discovery over month-long timelines. It formalizes discovery as a Bayesian Optimization problem, operationalized through a hierarchical evaluation process consisting of \"hypothesize, verify, and analyze\". Leveraging a cumulative Findings Memory, this loop intelligently balances the exploration of novel hypotheses with exploita- tion, selectively promoting the most promising findings to higher-fidelity levels of validation.",
+        "score": 0.5361558430966853,
+        "source": "085 - DeepScientist Advancing Frontier-Pushing Scientific Findings Progressively.pdf",
+        "page": 1
+      },
+      {
+        "text": "Pioneer- ing efforts, such as the AI Scientist systems (Lu et al., 2024; Yamada et al., 2025) and subsequent work (Intology, 2025; Jiabin et al., 2025), successfully demonstrate that an AI system could man- age the full research cycle and produce novel findings. However, their primary limitation often lies in their exploratory strategy, which lacks a specific scientific goal rooted in a field’s grand chal- lenges, resulting undirected discoveries that may be perceived as lacking genuine scientific value. Instead, DeepScientist is thus the first automated scientific discovery system that leverages a closed- loop, iterative process to discover methods surpassing the human state-of-the-art. The exploration of DeepScientist is goal-oriented and insight-driven, beginning by identifying a recognized limita- tion in the human SOTA and then using failure attribution to ensure discoveries are both novel and scientifically meaningful.   3 DEEPSCIENTIST: A PROGRESSIVE SYSTEM FOR DISCOVERING SOTA-SURPASSING FINDINGS   3.1 MODELING SCIENTIFIC DISCOVERY AS AN OPTIMIZATION PROBLEM   The fundamental goal of automated scientific discovery is to autonomously identify novel methods that yield significant advancements in a given scientific domain. This process can be formally con- ceptualized as a search for an optimal solution within a vast and unstructured space of possibilities.",
+        "score": 0.5332710677899681,
+        "source": "085 - DeepScientist Advancing Frontier-Pushing Scientific Findings Progressively.pdf",
+        "page": 3
+      },
+      {
+        "text": "The autonomous research process is characterized by a vast ex- ploratory funnel where promising ideas are exceptionally rare. Across the three tasks, DeepScientist generate over 5,000 unique ideas, yet only about 1,100 are deemed worthy of experimental valida- tion by the system’s selection mechanism, and a mere 21 ultimately result in scientific progress. An ablation study underscores the criticality of this selection process: without it, randomly sampling 100 ideas for each task and testing them yields a success rate of effectively zero. With our selection strategy, the success rate rises to approximately 1-3%, demonstrating that while still low, intelligent filtering is essential. The low success rate is not merely a matter of failed hypotheses; analysis by human experts on a sample of failed trials reveals that approximately 60% were terminated prema- turely due to implementation errors, while the vast majority of the remaining 40% simply offered no performance improvement or caused a regression.",
+        "score": 0.5332109181324401,
+        "source": "085 - DeepScientist Advancing Frontier-Pushing Scientific Findings Progressively.pdf",
+        "page": 8
+      }
+    ],
+    "sources": [
+      "085 - DeepScientist Advancing Frontier-Pushing Scientific Findings Progressively.pdf",
+      "085 - DeepScientist Advancing Frontier-Pushing Scientific Findings Progressively.pdf",
+      "085 - DeepScientist Advancing Frontier-Pushing Scientific Findings Progressively.pdf",
+      "085 - DeepScientist Advancing Frontier-Pushing Scientific Findings Progressively.pdf",
+      "085 - DeepScientist Advancing Frontier-Pushing Scientific Findings Progressively.pdf"
+    ]
+  },
+  "error": null
+}

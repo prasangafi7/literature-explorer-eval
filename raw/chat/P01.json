@@ -1,0 +1,70 @@
+{
+  "id": "P01",
+  "type": "single_fact",
+  "question": "When ShadAR streams object segmentation results from the desktop to the Quest 3 headset, into how many vertices is each segmented object's contour converted before transmission?",
+  "requested_at": "2026-12-01T21:19:42.876253+00:00",
+  "status": 200,
+  "latency_s": 0.836,
+  "attempts": 1,
+  "response": {
+    "id": "chatcmpl-f0fe6307-5512-451c-ae84-d740ebc7589a",
+    "object": "chat.completion",
+    "created": 1796159982,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Each segmented object's contour is converted into a 64-vertex polygon before transmission."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1567,
+      "completion_tokens": 20,
+      "total_tokens": 1587
+    },
+    "contexts": [
+      {
+        "text": "This reduces data size while preserving shape fidelity.   4.2 Detection Results Translator When the headset receives recognition and segmentation results, the system must convert this data into a format which the shaders can read and use.   4.2.1 Convert Object Recognition Data to Struct Buffer. The object recognition data (e.g., LabelID, Confidence Score, Bounding Box Coordinates) is sent to the Quest in JSON format, but shaders cannot directly read JSON. Therefore, we parse the data into a custom C# struct called Detection for each detected object, and store it in a Structured Buffer called Detections that shaders can read.   4.2.2 Convert Segmentation Polygon Coordinates to Mask Atlas. On the headset, segmentation contour coordinates are rasterized back into a 2D binary mask texture. To improve rendering efficiency when handling multiple objects in one frame, all individual masks of each detected object are packed into a single mask atlas – a 2D texture organized as a 4 × 4 grid, where each cell stores one mask.",
+        "score": 0.5510980414016887,
+        "source": "132 - ShadAR Real-time Prompting On-demand Visual Augmentation in Augmented Reality.pdf",
+        "page": 4
+      },
+      {
+        "text": "ShadAR runs on the Quest 3 with a connected desktop server and can render and graphically manipulate the AR passthrough feed via shader injection. When receiving user prompts, the system transcribes audio viaWhisper, uses an LLM (GPT-5.2) to interpret user intent and generate pixel shader code, and segments relevant objects in the user’s view using YOLOv26. It then compiles the shader code at runtime and applies it to the targeted region of the AR passthrough feed, modifying the user’s view as requested. Therefore, the system enables users to create visual augmentations without writing shader code themselves.   First, we conducted a technical evaluation of ShadAR using 30 prompts under low and high reasoning settings of GPT-5.2. The overall duration from speech completion to shader deployment was 32.67± 10.13 seconds with low reasoning and 42.66± 13.80 seconds with high reasoning. Once generated, the shaders ran at 44.1 FPS and 45.5 FPS, respectively. Of the 30 generated shaders, 26 were syntactically correct after a single prompt with low reasoning, and 28 with high reasoning.   Next, to understand the application and usage patterns of ShadAR, we conducted an ideation workshop with HCI researchers (N = 21) to identify potential application scenarios and to analyze how users phrase requests for on-demand visual augmentation.",
+        "score": 0.5064469807219365,
+        "source": "132 - ShadAR Real-time Prompting On-demand Visual Augmentation in Augmented Reality.pdf",
+        "page": 2
+      },
+      {
+        "text": "The renderer ap- plies the shader in real time to targeted regions (e.g., a book) in the AR passthrough texture, so as to modify the user’s view.   Next, we will elaborate on the key technical components.   4.1 Real World Detection Real-world detection runs a YOLO26 segmentation model4 on the desktop throughout the AR experience, identifying and segmenting objects in the user’s AR view in real time. Each frame of the AR passthrough video is streamed from the Quest 3 to the desktop for analysis, and the detection results are sent back to the headset, com- prising (1) object recognition data in JSON format (e.g., object ID, confidence score) and (2) segmentation binary masks. Challenge: Because detection results are streamed every frame, the payload must be kept small for efficient transmission. Segmentation masks, however, are images and are correspondingly large. Solution: In- stead of streaming the full mask image, we convert the contour of each segmented object into a 64-vertex polygon and transmit only the normalized 2D coordinates of its vertices. This reduces data size while preserving shape fidelity.   4.2 Detection Results Translator When the headset receives recognition and segmentation results, the system must convert this data into a format which the shaders can read and use.   4.2.1 Convert Object Recognition Data to Struct Buffer.",
+        "score": 0.5051722808910815,
+        "source": "132 - ShadAR Real-time Prompting On-demand Visual Augmentation in Augmented Reality.pdf",
+        "page": 4
+      },
+      {
+        "text": "This transcript, along with a frame of the user’s current AR view, is sent to the Shader Generator (via an OpenAI API call with a specifically designed system prompt allowing the LLM to reference detected objects), which interprets the user’s intent and generates a pixel shader. The generated shader script is sent to the Shader Compiler (a running-in-parallel Unity Instance) on the desktop, which com- piles it at runtime and then sends it to the Quest. To handle prompts referencing real-world objects (e.g., a book), ShadAR streams each AR passthrough frame to the Object Detection, which is running YOLOv26 on the desktop, to recognize and segment objects in the user’s AR view. The results are streamed back to the Quest 3, where the Detection Result Translator converts them into structured buffers and mask atlases that the shader can read and use. Finally, the compiled shader and detection results are passed to the Re- programmable AR Renderer, a spatial canvas that renders AR passthrough outside the Quest’s default pipeline. The renderer ap- plies the shader in real time to targeted regions (e.g., a book) in the AR passthrough texture, so as to modify the user’s view.",
+        "score": 0.49594736670030487,
+        "source": "132 - ShadAR Real-time Prompting On-demand Visual Augmentation in Augmented Reality.pdf",
+        "page": 4
+      },
+      {
+        "text": "To note, in (1) white circles were added by authors for anonymity, and were not generated by ShadAR.   Step 3: Save and Retrieve Shaders She was happy with the result and stored it on the headset as a focus mode for work for future use (Fig.2-5).   4 Technical Architecture ShadAR addresses three technical challenges: translating natural- language requests into executable pixel shaders, grounding those shaders in the current physical scene through object detection and segmentation, and deploying them at runtime despite Quest passthrough and Unity compilation constraints. To solve these challenges, we partition the system across headset, desktop server (RTX 5090), and external APIs, yielding a six-stage pipeline (see Fig. 3). Below, we illustrate the workflow of the pipeline.   First, when the system receives a user’s voice prompt (e.g., “Turn the book into dark mode” ), it uses Speech Transcription (via a Whisper API call) to convert the audio into text. This transcript, along with a frame of the user’s current AR view, is sent to the Shader Generator (via an OpenAI API call with a specifically designed system prompt allowing the LLM to reference detected objects), which interprets the user’s intent and generates a pixel shader.",
+        "score": 0.48988371185806406,
+        "source": "132 - ShadAR Real-time Prompting On-demand Visual Augmentation in Augmented Reality.pdf",
+        "page": 4
+      }
+    ],
+    "sources": [
+      "132 - ShadAR Real-time Prompting On-demand Visual Augmentation in Augmented Reality.pdf",
+      "132 - ShadAR Real-time Prompting On-demand Visual Augmentation in Augmented Reality.pdf",
+      "132 - ShadAR Real-time Prompting On-demand Visual Augmentation in Augmented Reality.pdf",
+      "132 - ShadAR Real-time Prompting On-demand Visual Augmentation in Augmented Reality.pdf",
+      "132 - ShadAR Real-time Prompting On-demand Visual Augmentation in Augmented Reality.pdf"
+    ]
+  },
+  "error": null
+}

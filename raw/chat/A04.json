@@ -1,0 +1,70 @@
+{
+  "id": "A04",
+  "type": "conceptual",
+  "question": "How does the Jill Watson virtual teaching assistant produce its reply to a student's question, and can it learn from student feedback over time?",
+  "requested_at": "2026-12-01T21:18:14.791772+00:00",
+  "status": 200,
+  "latency_s": 1.771,
+  "attempts": 1,
+  "response": {
+    "id": "chatcmpl-0a733726-89e0-49ad-aca5-2dbb29daa6ea",
+    "object": "chat.completion",
+    "created": 1796159894,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The document does not provide specific details on how Jill Watson (JW) produces its replies to student questions. However, it does mention that JW was deployed in an online class discussion forum to answer students' questions for 10 weeks over the course of a semester. The document also discusses the relationship between self-reported student perceptions of JW and linguistic attributes of student-JW conversations, but it does not detail the learning mechanisms of JW.\n\nRegarding learning from student feedback over time, the document does not explicitly state whether JW can learn from student feedback. However, the context of online learning and the deployment of JW in a discussion forum suggest that there might be opportunities for JW to adapt and improve its responses based on interactions with students. The document does mention that students were encouraged to post their class-related questions on the discussion forum and that JW's working mechanism and capabilities were not specified to the students to avoid biasing their perception of JW. This suggests that JW might have the potential to learn and adapt over time, but the specific mechanisms for doing so are not detailed in the provided context."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1715,
+      "completion_tokens": 221,
+      "total_tokens": 1936
+    },
+    "contexts": [
+      {
+        "text": "Towards Mutual Theory of Mind in Human-AI Interaction: How Language Reflects What Students Perceive   About a Virtual Teaching Assistant Qiaosi Wang Koustuv Saha Eric Gregori   Georgia Institute of Technology Georgia Institute of Technology Georgia Institute of Technology Atlanta, GA, USA Atlanta, GA, USA Atlanta, GA, USA   qswang@gatech.edu koustuv.saha@gatech.edu egregori3@gatech.edu   David A. Joyner Ashok K. Goel Georgia Institute of Technology Georgia Institute of Technology   Atlanta, GA, USA Atlanta, GA, USA david.joyner@gatech.edu ashok.goel@cc.gatech.edu   ABSTRACT Building conversational agents that can conduct natural and pro- longed conversations has been a major technical and design chal- lenge, especially for community-facing conversational agents. We posit Mutual Theory of Mind as a theoretical framework to design for natural long-term human-AI interactions. From this perspective, we explore a community’s perception of a question-answering con- versational agent through self-reported surveys and computational linguistic approach in the context of online education. We frst examine long-term temporal changes in students’ perception of Jill Watson (JW), a virtual teaching assistant deployed in an online class discussion forum. We then explore the feasibility of inferring stu- dents’ perceptions of JW through linguistic features extracted from student-JW dialogues.",
+        "score": 0.46951922768005916,
+        "source": "025 - Towards Mutual Theory of Mind in Human-AI Interaction.pdf",
+        "page": 1
+      },
+      {
+        "text": "RQ 2: How do linguistic markers of human-AI interaction refect perception about the community-facing CA?   We examine these research questions within the context of online learning, where community-facing CAs are commonly seen to provide informational and social support to student com- munities [1, 92, 95]. We deployed a community-facing question- answering (QA)CA named Jill Watson [24, 34, 35] (JW for short) in an online class discussion forum to answer students’ questions for 10 weeks over the course of a semester. We collected students’ bi-weekly self-reported perceptions and conversations with JW for further analysis. We discuss changes in the student community’s long-term perception of JW and examine the relationship between self-reported student perceptions of JW and linguistic attributes of student-JW conversations such as verbosity, adaptability, diversity, and readability. Regression analyses between linguistic attributes and student perceptions of JW reveal insightful fndings such as readability, sentiment, diversity and adaptability positively vary with desirable perceptions, whereas verbosity varies negatively.   Our contributions are three-fold: First, we propose MToM as the theoretical framework to design prolonged human-AI interaction within online communities. Second, our work provides a deeper understanding of how a community’s perception of a community- facing (QA)CA fuctuates longitudinally.",
+        "score": 0.46631068860836306,
+        "source": "025 - Towards Mutual Theory of Mind in Human-AI Interaction.pdf",
+        "page": 2
+      },
+      {
+        "text": "Firstly, the agent generates an output. Then, it utilizes LLMs to pro- vide feedback on the output and offer guidance on how to refine it. At last, the output is improved by the feedback and refinement. This output-feedback- refinement process iterates until reaching some de- sired conditions. SelfCheck [64] allows agents to examine and evaluate their reasoning steps gener- ated at various stages. They can then correct any er- rors by comparing the outcomes. InterAct [65] uses different language models (such as ChatGPT and InstructGPT) as auxiliary roles, such as checkers and sorters, to help the main language model avoid erroneous and inefficient actions. ChatCoT [66] utilizes model feedback to improve the quality of its reasoning process. The model feedback is gen- erated by an evaluation module that monitors the agent reasoning steps. Reflexion [12] is developed to enhance the agent’s planning capability through detailed verbal feedback. In this model, the agent first produces an action based on its memory, and then, the evaluator generates feedback by taking the agent trajectory as input. In contrast to previ- ous studies, where the feedback is given as a scalar   value, this model leverages LLMs to provide more detailed verbal feedback, which can provide more comprehensive supports for the agent plans.   Remark. In conclusion, the implementation of plan- ning module without feedback is relatively straight- forward.",
+        "score": 0.44843029766386244,
+        "source": "008 - A Survey on Large Language Model based Autonomous Agents.pdf",
+        "page": 13
+      },
+      {
+        "text": "Students were encouraged to post their class-related questions on this thread if they wanted an answer from JW. To keep students engaged throughout the semester, we posted a new “JW thread” every week on the discussion forum and encouraged students to keep asking questions to JW. Table 1 shows a list of example question-answer pairs between the students and JW on the class discussion forum.   Throughout our study, we intentionally did not specify JW’s work- ing mechanism or capabilities to the students so that the information would not bias the students’ perception of JW. The students were only told that JW was a virtual agent who could answer their ques- tions about the class. JW’s working mechanism and implementation were only revealed after all the survey data was collected.   4 RQ1: EXAMINING CHANGES IN STUDENT PERCEPTIONS ABOUT JW   To explore changes in students’ perceptions of JW throughout the semester, we deployed six bi-weekly surveys (See Appendix Figure 3 for the adapted survey instrument) for students to self-report theirTowards Mutual Theory of Mind in Human-AI Interaction CHI ’21, May 8–13, 2021, Yokohama, Japan   Figure 1: Study design and timeline. S0-S5 represents the survey data. T1-T5 represents our division of class discussion forum data based on the survey distribution timeline.",
+        "score": 0.4479365680645764,
+        "source": "025 - Towards Mutual Theory of Mind in Human-AI Interaction.pdf",
+        "page": 4
+      },
+      {
+        "text": "O ve r t im   e G12 Remember recent interactions. Maintain short term memory and allow the user to make efcient references to that memory.   [Web Search, Product #1] “[The search engine] remembers the context of certain queries, with certain phrasing, so that it can continue the thread of the search (e.g., ‘who is he married to’ after a search that surfaces Benjamin Bratt)”   G13 Learn from user behavior. Personalize the user’s experience by learning from their actions over time.   [Music Recommenders, Product #2] “I think this is applied be- cause every action to add a song to the list triggers new recom- mendations.”   G14 Update and adapt cautiously. Limit disruptive changes when updating and adapting the AI system’s behaviors.   [Music Recommenders, Product #2] “Once we select a song they update the immediate song list below but keeps the above one constant.”   G15 Encourage granular feedback. Enable the user to provide feedback indicating their prefer- ences during regular interaction with the AI system.   [Email, Product #1] “The user can directly mark something as important, when the AI hadn’t marked it as that previously.”   G16 Convey the consequences of user actions. Immediately update or convey how user actions will impact future behaviors of the AI system.",
+        "score": 0.4466792645086756,
+        "source": "021 - Guidelines for Human-AI Interaction.pdf",
+        "page": 3
+      }
+    ],
+    "sources": [
+      "025 - Towards Mutual Theory of Mind in Human-AI Interaction.pdf",
+      "025 - Towards Mutual Theory of Mind in Human-AI Interaction.pdf",
+      "008 - A Survey on Large Language Model based Autonomous Agents.pdf",
+      "025 - Towards Mutual Theory of Mind in Human-AI Interaction.pdf",
+      "021 - Guidelines for Human-AI Interaction.pdf"
+    ]
+  },
+  "error": null
+}

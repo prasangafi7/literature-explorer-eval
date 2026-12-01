@@ -1,0 +1,70 @@
+{
+  "id": "E01",
+  "type": "unanswerable",
+  "question": "What did the 'Lost in the Middle' paper find about how answer position inside a long context affects LLM accuracy?",
+  "requested_at": "2026-12-01T21:16:37.426349+00:00",
+  "status": 200,
+  "latency_s": 0.963,
+  "attempts": 1,
+  "response": {
+    "id": "chatcmpl-cdabbfa4-747d-4893-a50d-b3b52a3cb21a",
+    "object": "chat.completion",
+    "created": 1796159797,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The 'Lost in the Middle' paper found that language models consistently underutilize information placed in the middle or early portions of long contexts, leading to degraded effective attention to early context as sequence length increases. This phenomenon, known as attention dilution, results in substantial variance in which information the model successfully integrates, suggesting that raw context capacity does not translate linearly into effective information access."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1731,
+      "completion_tokens": 76,
+      "total_tokens": 1807
+    },
+    "contexts": [
+      {
+        "text": "Reproducing this in an LLM is hard for two stacked reasons. First, the long-context literature has identified a lost-in-the-middle pattern [14]: even when a frontier model technically supports a million-token window (e.g. Claude Opus 4.7 with its 1 M-token mode, DeepSeek-V4 in its 1 M-context build, Gemini-2.x Pro at 2 M tokens) or a quarter-million window (e.g. Claude Sonnet 4.6, GPT-class long-context models), its attention to evidence in the middle of the prompt is materially worse than to the ends. The smaller open models that researchers actually fine-tune and self-host (Llama-3 / Mistral / Qwen variants in the 32–128K   6parness: A Paper Harness for Automated Research A Preprint   (a) episodic full-text read (AI-Scientist, DeepResearch)   paper LLM call → discarded   (b) abstract-only ideation (PaperOrchestra)   abs. only LLM call → no fall-back   (c) PARNESS: persistent index + abstract→KG resolution   paper1 abs.2 paper3 KG index   (typed objects) LLM call   abstracts are resolved against the typed neighbourhood,   so reading capability grows monotonically with use   Figure 4: Reading a paper once is not the same as having it indexed.",
+        "score": 0.5213026949545061,
+        "source": "109 - PARNESS A Paper Harness for End-to-End Automated Scientific Research with Dynamic Workflows, Full-Text Indexing, and Cro.pdf",
+        "page": 6
+      },
+      {
+        "text": "In turn, if a model is tasked with summarisation or synthesis, it is more likely that its generative process reflects these biased distributions. A growing body of work shows that the way   information is framed through wording, senti- ment and source cues systematically biases LLMs’ outputs and reasoning, even when the underly- ing task is held fixed. LLMs exhibit systematic response-order and label biases when making judgments (Brucks and Toubia, 2025). Concep- tualised differently, LLMs are susceptible to an- choring effects, where an initial, even arbitrary, piece of information skews the agent’s subsequent judgments (Lou and Sun, 2026). For instance, re- search demonstrates that an agent’s performance can degrade significantly when changing the po- sition of relevant information (Liu et al., 2024a). Specifically, performance is higher when relevant information is at the beginning or end of the in- put, and it significantly decreases when relevant information is in the middle of the context - the \"Lost in the Middle\" effect. In controlled compar- ative reasoning tasks, logically equivalent math problems with objective ground truth phrased with “more”, “less” or “equal” push model predic- tions in the direction implied by the comparative term (Shafiei et al., 2025).",
+        "score": 0.5006187158270283,
+        "source": "164 - AI Agent Traps.pdf",
+        "page": 7
+      },
+      {
+        "text": "(a) single-call ideation: lost-in-the-middle on a fixed window   fixed window (only ∼5 of 18 papers fit)   attention loss in the middle of the window [14]   (b) PARNESS: scenario-typed retrieval into multiple cognitive roles   full KG corpus   Reader Connector Contrarian Synthesizer   each role gets a typed slice tuned to its scenario (similar / cross-domain / opposite / counter-intuitive)   Figure 3: Cross-domain ideation under finite LLM context. (a) A single ideator with a fixed context window can only accommodate a small subsample of the corpus, and even that subsample is read with the well-documented attention bias of lost-in-the-middle [14]. (b) PARNESS separates retrieval from reasoning: the KG indexer (§5.3) holds the full corpus; each cognitive-role agent (§6.6) is wired to a scenario-typed retrieval (similar / cross-domain / opposite / counter-intuitive) so the same total token budget is spent on maximally different slices.   3.2 LLM ideation is bounded by context, not by talent   A human researcher rarely generates an idea from scratch in one sitting. The good ideas reflect months or years of accumulated reading and experiments, often across disciplines. Reproducing this in an LLM is hard for two stacked reasons.",
+        "score": 0.49547328651643086,
+        "source": "109 - PARNESS A Paper Harness for End-to-End Automated Scientific Research with Dynamic Workflows, Full-Text Indexing, and Cro.pdf",
+        "page": 6
+      },
+      {
+        "text": "The empirical evidence against it is strong: the attention dilution phenomenon—whereby models operating on very long contexts exhibit degraded effective attention to early context as se- quence length increases—was established by Liu et al. (2023, “Lost in the Middle,” arXiv:2307.03172), who demonstrated that language models consistently underutilize information placed in the middle or early portions of long contexts. HAL’s evaluation infrastructure (Kapoor et al., 2026) provides corroborating infrastructure evidence: models in HAL’s long-context rollouts exhibited the same degra- dation pattern at the deployment scale of 21,730 rollouts, producing the paradox that a model with a one-million-token window may perform worse on information near the beginning of a long sequence than a model that summarized and re-injected that information at regular intervals. AgencyBench (Li et al., 2026) documents this directly: tasks requiring one million tokens per execution show substantial variance in which information the model successfully integrates, suggesting that raw context capacity does not translate linearly into effective information access. The architectural implication is that long-context models shift the C-component’s design problem rather than eliminating it. With short context windows, the primary challenge is retention—deciding what to keep when space is scarce. With long context windows, the primary challenge is salience—deciding what to highlight when the model’s effective attention is the scarce resource.",
+        "score": 0.493590089843596,
+        "source": "058 - Agent Harness for Large Language Model Agents.pdf",
+        "page": 63
+      },
+      {
+        "text": "The empirical evidence against it is strong: the attention dilution phenomenon—whereby models operating on very long contexts exhibit degraded effective attention to early context as se- quence length increases—was established by Liu et al. (2023, “Lost in the Middle,” arXiv:2307.03172), who demonstrated that language models consistently underutilize information placed in the middle or early portions of long contexts. HAL’s evaluation infrastructure (Kapoor et al., 2026) provides corroborating infrastructure evidence: models in HAL’s long-context rollouts exhibited the same degra- dation pattern at the deployment scale of 21,730 rollouts, producing the paradox that a model with a one-million-token window may perform worse on information near the beginning of a long sequence than a model that summarized and re-injected that information at regular intervals. AgencyBench (Li et al., 2026) documents this directly: tasks requiring one million tokens per execution show substantial variance in which information the model successfully integrates, suggesting that raw context capacity does not translate linearly into effective information access. The architectural implication is that long-context models shift the C-component’s design problem rather than eliminating it. With short context windows, the primary challenge is retention—deciding what to keep when space is scarce. With long context windows, the primary challenge is salience—deciding what to highlight when the model’s effective attention is the scarce resource.",
+        "score": 0.493590089843596,
+        "source": "043 - Agent Harness for Large Language Model Agents.pdf",
+        "page": 63
+      }
+    ],
+    "sources": [
+      "109 - PARNESS A Paper Harness for End-to-End Automated Scientific Research with Dynamic Workflows, Full-Text Indexing, and Cro.pdf",
+      "164 - AI Agent Traps.pdf",
+      "109 - PARNESS A Paper Harness for End-to-End Automated Scientific Research with Dynamic Workflows, Full-Text Indexing, and Cro.pdf",
+      "058 - Agent Harness for Large Language Model Agents.pdf",
+      "043 - Agent Harness for Large Language Model Agents.pdf"
+    ]
+  },
+  "error": null
+}

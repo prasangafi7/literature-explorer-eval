@@ -1,0 +1,70 @@
+{
+  "id": "B12",
+  "type": "conceptual",
+  "question": "Why is the near-linear growth in SOTA-surpassing findings with more GPUs in DeepScientist attributed to more than parallel trial-and-error?",
+  "requested_at": "2026-12-01T21:19:13.151959+00:00",
+  "status": 200,
+  "latency_s": 0.972,
+  "attempts": 1,
+  "response": {
+    "id": "chatcmpl-9b1fa4f2-cd24-471c-8c4b-22503f66fcfe",
+    "object": "chat.completion",
+    "created": 1796159953,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The near-linear growth in SOTA-surpassing findings with more GPUs in DeepScientist is attributed to more than just parallel trial-and-error because of the shared knowledge architecture. As each parallel path explores, it enriches the shared Findings Memory, creating a synergistic effect where the collective intelligence of the system grows. This allows each independent path to benefit from the successes and failures of others, suggesting that scaling autonomous science is not just about increasing brute-force computation, but about fostering a richer, interconnected knowledge base that accelerates discovery across all concurrent efforts."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1664,
+      "completion_tokens": 111,
+      "total_tokens": 1775
+    },
+    "contexts": [
+      {
+        "text": "The plot shows a t-SNE visualization of the semantic embeddings for all 2,472 generated ideas. Markers identify the initial SOTA method (Initial Idea) and the three final SOTA-surpassing methods (Progress Ideas).   1 2 4 8 16 Computational Resources (Each GPU = 1.2 × 10¹ FLOP)   0 2 4 6 8   10 12 14   N um   be r   of P   ro gr   es s   Id ea   s   1   4   11   1 GPU 2 GPUs 4 GPUs 8 GPUs 16 GPUs   AI Text Detection Agents Failure Attribution LLM Inference Acceleration Overall   Figure 6: Scaling analysis of autonomous scientific discovery. The plot illustrates the relationship between parallel computational resources (number of GPUs) and the number of SOTA-surpassing \"Progress Findings\" found by DeepScientist across all tasks within a one-week period.   low. The success of this work, therefore, is not a product of brute-force computation but of search efficiency. A naive approach of fully testing all 5000 promising candidates would have required over 100,000 GPU hours, whereas our targeted exploration achieved its breakthroughs using only 20,000.   DeepScientist’s discovery process follows a purposeful and progressive trajectory.",
+        "score": 0.5539449854558709,
+        "source": "085 - DeepScientist Advancing Frontier-Pushing Scientific Findings Progressively.pdf",
+        "page": 9
+      },
+      {
+        "text": "We select three frontier scientific tasks (Agent Failure Attribution, LLM Inference Accel- eration, and AI Text Detection ), take their state-of-the-art methods (ICML 2025 Spotlight, ACL 2025 Outstanding, ICLR 2024) as starting points, and ask DeepScientist to conduct contin- uous research. As shown in Figures 1 and 3, within a month-long cycle of exploration, validation, and iteration on 16 H800 GPUs, DeepScientist exceeds their respective human SOTA methods by 183.7% (Accuracy), 1.9% (Tokens/second), and 7.9% (AUROC) through autonomously re- designing core methodologies, rather than simply combining existing techniques (Section 4.1). To understand how such progress emerged, we analyze DeepScientist’s discovery logs, and formed a small program committee to review the generated papers (Section 4.2). These logs show that the system generated over 5,000 unique ideas, of which only 1,100 are selected for experimental val- idation, and just 21 ultimately lead to scientific innovations (Section 4.3). Moreover, through the scaling experiment on computational resource, we discover a near-linear relationship between the resources allocated and the output of valuable scientific discoveries.",
+        "score": 0.5467357749342945,
+        "source": "085 - DeepScientist Advancing Frontier-Pushing Scientific Findings Progressively.pdf",
+        "page": 2
+      },
+      {
+        "text": "To assess scalability (Figure 6), we conduct a dedicated one-week experiment where N identified limitations of a single SOTA method are assigned to N parallel GPU instances. These instances explore solutions independently but share their findings to a central database, which are synchro- nized globally every five cycles to accommodate the asynchronous nature of the discovery process. Finally, to better understand the low success rate, our program committee experts perform a detailed causal attribution analysis on a sample of 300 failed implementations.   Our analysis of DeepScientist’s experimental logs reveals the sheer scale of the trial-and-error process inherent in autonomous scientific discovery. Even in our relatively fast-executing do- mains, achieving progress required hundreds of trials per task. As show in Figure 4, the execution time distributions show that while individual experiments may be quick, the sheer volume of trial- and-error necessary to uncover a successful idea is substantial. This suggests a clear application boundary for current autonomous science: for tasks with rapid feedback loops, such as knowledge editing or aspects of chip design, delegating massive-scale experimentation to AI is a powerful strategy. However, for high-cost endeavors like pre-training foundation models or pharmaceutical synthesis, the low success rate makes such an approach currently impractical, mandating continued reliance on human-led ideation. The autonomous research process is characterized by a vast ex- ploratory funnel where promising ideas are exceptionally rare.",
+        "score": 0.5431855438939067,
+        "source": "085 - DeepScientist Advancing Frontier-Pushing Scientific Findings Progressively.pdf",
+        "page": 8
+      },
+      {
+        "text": "In this setup, the system first identified a set of limitations in the baseline method, and each parallel exploration path was tasked with resolving a distinct limitation, with all paths periodically synchronizing their results into a shared Findings Memory. Our results indicate a promising scaling trend. While minimal resources yielded no breakthroughs, the rate of discov- ery began to increase effectively as we scaled to 4 GPUs and beyond, growing from one SOTA- surpassing finding with 4 GPUs to eleven with 16 GPUs. This appears to establish a near-linear   9WestlakeNLP   relationship between the resources allocated and the output of valuable scientific discoveries. We hypothesize this efficiency stems from more than just parallel trial-and-error; it is a direct result of the shared knowledge architecture. As each parallel path explores, it enriches the shared Findings Memory. This creates a synergistic effect where the collective intelligence of the system grows (Schmidgall & Moor, 2025; Zhang et al., 2025b), allowing each independent path to benefit from the successes and, just as importantly, the failures of others. This suggests that effectively scaling autonomous science is not just a matter of increasing brute-force computation, but of fostering a richer, interconnected knowledge base that accelerates discovery across all concurrent efforts.   4.4 DISCUSSION   The results from DeepScientist suggest a new paradigm in scientific exploration.",
+        "score": 0.528435608523235,
+        "source": "085 - DeepScientist Advancing Frontier-Pushing Scientific Findings Progressively.pdf",
+        "page": 9
+      },
+      {
+        "text": "Subsequently, a synthesis agent employs the same toolset to collate all experimental re- sults, analytical insights, and generated artifacts into a coherent, reproducible research paper. This deeply validated record becomes a new record in the system’s knowledge base, thus influencing the decision-making process in all subsequent cycles.   4 EXPERIMENTS   As detailed in Table 1, we select three distinct SOTA methods (published in 2024 and 2025) as starting points, chosen for their frontier status, community interest, and human supervisability. Each SOTA method is manually reproduced, and we preserve execution logs and test scripts to allow DeepScientist to focus on research advancement. DeepScientist is provided with two servers, each with 8 Nvidia H800 GPUs. To maximize utilization, we launch a separate system instance for each GPU, employing the Gemini-2.5-Pro model for core logic and the Claude-4-Opus model for its robust code-generation capabilities. Three human experts supervise the process to verify outputs and filter out hallucinations. For more implementation details, please see Appendix C.   5WestlakeNLP   Method Agent Failure Attribution LLM Inference Acceleration AI Text Detection Handcraft (Acc.) Algorithm-Gen (Acc.) Tokens/second AUROC Latency   Human SoTA method 12.07% (All at Once) 16.67% (All at Once) 190.25 (Token Recycling)",
+        "score": 0.5163837939509605,
+        "source": "085 - DeepScientist Advancing Frontier-Pushing Scientific Findings Progressively.pdf",
+        "page": 5
+      }
+    ],
+    "sources": [
+      "085 - DeepScientist Advancing Frontier-Pushing Scientific Findings Progressively.pdf",
+      "085 - DeepScientist Advancing Frontier-Pushing Scientific Findings Progressively.pdf",
+      "085 - DeepScientist Advancing Frontier-Pushing Scientific Findings Progressively.pdf",
+      "085 - DeepScientist Advancing Frontier-Pushing Scientific Findings Progressively.pdf",
+      "085 - DeepScientist Advancing Frontier-Pushing Scientific Findings Progressively.pdf"
+    ]
+  },
+  "error": null
+}

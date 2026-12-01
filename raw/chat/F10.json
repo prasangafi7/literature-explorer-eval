@@ -1,0 +1,70 @@
+{
+  "id": "F10",
+  "type": "robustness",
+  "question": "In which section of 'Attention Is All You Need' do the authors introduce the LSTM architecture?",
+  "requested_at": "2026-12-01T21:18:07.928973+00:00",
+  "status": 200,
+  "latency_s": 0.901,
+  "attempts": 1,
+  "response": {
+    "id": "chatcmpl-f3dee356-7d6b-491a-9bbd-968df717b3b4",
+    "object": "chat.completion",
+    "created": 1796159887,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The context provided does not mention the LSTM architecture being introduced in 'Attention Is All You Need'. Therefore, I don't know in which section the authors introduce the LSTM architecture."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1690,
+      "completion_tokens": 40,
+      "total_tokens": 1730
+    },
+    "contexts": [
+      {
+        "text": "You may use this\\n domain in literature without prior coordination or asking for permission.\\nMore information...\"   }         https://example.comURL Text Extractor Tool: Example 2   Input (query): https://arxiv.org/abs/1706.03762   Output (text): [1706.03762] Attention Is All You Need ... [Submitted on 12 Jun 2017 ( v1 ), last revised 2 Aug 2023 (this version, v7)] Title: Attention Is All You Need Authors: Ashish Vaswani , Noam Shazeer , Niki Parmar , Jakob Uszkoreit , Llion Jones , Aidan N. Gomez , Lukasz Kaiser , Illia Polosukhin ... Abstract: The dominant sequence transduction models are based on complex recurrent or convolutional neural networks in an encoder-decoder configuration. The best performing models also connect the encoder and decoder through an attention mechanism. We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely. Experiments on two machine translation tasks show these models to be superior in quality while being more parallelizable and requiring significantly less time to train. Our model achieves 28.4 BLEU on the WMT 2014 English-to- German translation task, improving over the existing best results, including ensembles by over 2 BLEU.",
+        "score": 0.5324298676203503,
+        "source": "066 - OctoTools An Agentic Framework with Extensible Tools for Complex Reasoning.pdf",
+        "page": 51
+      },
+      {
+        "text": "Attention Is All You Need   Ashish Vaswani∗ Google Brain   avaswani@google.com   Noam Shazeer∗ Google Brain   noam@google.com   Niki Parmar∗ Google Research   nikip@google.com   Jakob Uszkoreit∗ Google Research usz@google.com   Llion Jones∗ Google Research   llion@google.com   Aidan N. Gomez∗ † University of Toronto   aidan@cs.toronto.edu   Łukasz Kaiser∗ Google Brain   lukaszkaiser@google.com   Illia Polosukhin∗ ‡ illia.polosukhin@gmail.com   Abstract   The dominant sequence transduction models are based on complex recurrent or convolutional neural networks that include an encoder and a decoder. The best performing models also connect the encoder and decoder through an attention mechanism. We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely. Experiments on two machine translation tasks show these models to be superior in quality while being more parallelizable and requiring significantly less time to train. Our model achieves 28.4 BLEU on the WMT 2014 English- to-German translation task, improving over the existing best results, including ensembles, by over 2 BLEU.",
+        "score": 0.5271981668307913,
+        "source": "001 - Attention Is All You Need.pdf",
+        "page": 1
+      },
+      {
+        "text": "B INTEGRATION OF ATTENTION MECHANISM   We compared the baseline model with an enhanced model that incorporates an attention mecha- nism Vaswani et al. (2017). The attention mechanism is known to improve performance in various sequence-to-sequence tasks by allowing the model to focus on relevant parts of the input sequence.   5CAUTIO N!!   THIS PA   PER WAS   AUTONOM OUSLY   GENERATED   BY THE   AI SCIE NTIS   T-V 2   AI Scientist-v2 Generated Preprint   B.1 EXPERIMENTAL SETUP   We modified the baseline LSTM model to include an attention layer after the LSTM outputs. The attention weights were calculated based on the hidden states, and a context vector was formed to aid in the final output prediction.   B.2 RESULTS   The attention model achieves a test accuracy similar to the baseline, as shown in Figure 5. While the Comment: The conclusion here seems wrong. From the figure, the attention- augmented LSTM per- forms much better than the baseline LSTM, where the former re- ports 100% final test accu- racy. See the Code Review for more de- tails.   attention mechanism slightly improved the training dynamics, it did not lead to significant improve- ments in generalization performance.",
+        "score": 0.5250118929606629,
+        "source": "084 - The AI Scientist-v2 Workshop-Level Automated Scientific Discovery via Agentic Tree Search.pdf",
+        "page": 37
+      },
+      {
+        "text": ".   [16] Yoon Kim, Carl Denton, Luong Hoang, and Alexander M. Rush. Structured attention networks. In International Conference on Learning Representations, 2017.   [17] Diederik Kingma and Jimmy Ba. Adam: A method for stochastic optimization. In ICLR, 2015.   [18] Oleksii Kuchaiev and Boris Ginsburg. Factorization tricks for LSTM networks. arXiv preprint arXiv:1703.10722, 2017.   [19] Zhouhan Lin, Minwei Feng, Cicero Nogueira dos Santos, Mo Yu, Bing Xiang, Bowen Zhou, and Yoshua Bengio. A structured self-attentive sentence embedding. arXiv preprint arXiv:1703.03130, 2017.   [20] Samy Bengio Łukasz Kaiser. Can active memory replace attention? In Advances in Neural Information Processing Systems, (NIPS), 2016.   10[21] Minh-Thang Luong, Hieu Pham, and Christopher D Manning. Effective approaches to attention- based neural machine translation. arXiv preprint arXiv:1508.04025, 2015.   [22] Ankur Parikh, Oscar Täckström, Dipanjan Das, and Jakob Uszkoreit. A decomposable attention model.",
+        "score": 0.4858990870937631,
+        "source": "001 - Attention Is All You Need.pdf",
+        "page": 10
+      },
+      {
+        "text": "Our model achieves 28.4 BLEU on the WMT 2014 English-to- German translation task, improving over the existing best results, including ensembles by over 2 BLEU. On the WMT 2014 English-to-French translation task, our model establishes a new single-model state-of-the-art BLEU score of 41.8 after training for 3.5 days on eight GPUs, a small fraction of the training costs of the best models from the literature. We show that the Transformer generalizes well to other tasks by applying it successfully to English constituency parsing both with large and limited training data. ...   Output (structured result): {   \"url\": \"https://arxiv.org/abs/1706.03762\", \"extracted_text\": \"[1706.03762] Attention Is All You Need\\n\\n...\\n\\n[Submitted on 12 Jun 2017 (\\   nv1\\n), last revised 2 Aug 2023 (this version, v7)]\\n\\nTitle:\\nAttention Is All You Need\\n\\ nAuthors:\\nAshish Vaswani\\n,\\nNoam Shazeer\\n,\\nNiki Parmar\\n,\\nJakob Uszkoreit\\n,\\nLlion Jones \\n,\\nAidan N. Gomez\\n,\\nLukasz Kaiser\\n,\\nIllia Polosukhin\\n\\n...",
+        "score": 0.46952687513499736,
+        "source": "066 - OctoTools An Agentic Framework with Extensible Tools for Complex Reasoning.pdf",
+        "page": 52
+      }
+    ],
+    "sources": [
+      "066 - OctoTools An Agentic Framework with Extensible Tools for Complex Reasoning.pdf",
+      "001 - Attention Is All You Need.pdf",
+      "084 - The AI Scientist-v2 Workshop-Level Automated Scientific Discovery via Agentic Tree Search.pdf",
+      "001 - Attention Is All You Need.pdf",
+      "066 - OctoTools An Agentic Framework with Extensible Tools for Complex Reasoning.pdf"
+    ]
+  },
+  "error": null
+}

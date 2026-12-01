@@ -1,0 +1,70 @@
+{
+  "id": "A10",
+  "type": "single_fact",
+  "question": "When does asking an LLM to self-correct its answer degrade performance, and what prompting practice is suggested instead?",
+  "requested_at": "2026-12-01T21:18:40.557574+00:00",
+  "status": 200,
+  "latency_s": 0.93,
+  "attempts": 1,
+  "response": {
+    "id": "chatcmpl-a3652bc7-5d86-4a19-b7e2-f647f8988e01",
+    "object": "chat.completion",
+    "created": 1796159920,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "When LLMs receive feedback without new information or correct labels, self-correction can often lead to compromised performance. Such self-correction prompts may even bias the LLMs, causing them to turn correct answers into incorrect ones. To mitigate this problem, directly including all requirements and criteria in the query prompt is suggested instead of providing them as feedback. This result also indicates that to make corrections, effective feedback needs to include external information, such as experimental results and trustworthy sources."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1750,
+      "completion_tokens": 96,
+      "total_tokens": 1846
+    },
+    "contexts": [
+      {
+        "text": "Users might overlook this, which poses an additional challenge in the use of LLMs. This challenge is compounded by the users’ concurrent adoption of conflicting roles, serving both as the processor and the supervisor of the task because ChatGPT does not indicate how certain it is about the given answer or whether the prompt needs to provide more information. The amalgamation of these dual responsibilities contributes to the heightened complexity and intricacy of the communication process within the context of utilizing LLMs, and ipso facto requires meta-awareness and ambiguity tolerance on the users’ part.   Additionally, some research has suggested that the correct prompting of an LLM can enhance its performance to the point that special fine-tuning of a foundational model (trained on a generic corpus of texts without any particular specialization) might be unnecessary. For example, Nori et al. (2023) and Maharajan et al. (2024) have shown that the correct prompting technique can improve LLM performance to the extent that that foundational models outperform specially fine-tuned LLMs in medical knowledge. This demonstrates that prompting is an immensely powerful phenomenon that holds a dramatic influence on LLM performance.   Recently, Microsoft has released BingGPT and Google introduced Gemini as the preliminary merged search engines with LLM capabilities. LLMs with increased capabilities have been continuously released over the past months.",
+        "score": 0.5276327796096159,
+        "source": "006 - Prompt engineering as a new 21st century skill.pdf",
+        "page": 2
+      },
+      {
+        "text": "LLMs with increased capabilities have been continuously released over the past months. This wild universality of LLMs and their capacity to quickly work with unstructured information renders their application increasingly and continuously important and popular across many fields. Hence, the necessity of exact prompting skills may vary by application and are expected to change, however, the general insights on LLMs apply, as long as the types of interfaces, training, and output quality prevail.   While some AI tools themselves can help to reformulate and improve the prompts (Zhou et al., 2022) via dialoguing with a user, it takes time and still does not guarantee the desired result. Moreover, some tools (i.e., Text-to-Image models) might experience difficulties in improving the prompt in the situations where users apply too many constraints on the desired solution. These constraints might mislead the model, forcing it to focus on the insufficient details. In the end, the only way left to communicate with the tool is through trial-and-error until the user is satisfied with the solution. The iterative nature of trial- and-error can be  time-consuming, inefficient, economically burdensome, fallible, and may introduce security risks into critical decision-making processes, potentially leaving errors unobserved and further impacting corporate success and the well-being of users.   Thus, being able to concisely communicate the nature of the problem to the AI tool is as valuable as the tool itself.",
+        "score": 0.49826762385564305,
+        "source": "006 - Prompt engineering as a new 21st century skill.pdf",
+        "page": 2
+      },
+      {
+        "text": "Consequently, caution is advisedwhen   applying LLMs to novel reasoning tasks, and incorporating human over- sight into the process is recommended170,171. Another crucial aspect of rea- soning is planning capability. As discussed earlier, planning is essential for implementing experiments.While techniques such as ReAct and Reflection demonstrate some planning capabilities in LLMs, their effectiveness remains questionable. Current state-of-the-art LLMs often fail at simple planning tasks172, such as Blocksword, and are unable to verify the cor- rectness of their plans172. In contrast, humans generally excel at creating effective plans for such tasks. However, studies also indicate that integrating LLMs with traditional methods or solvers can enhance planning success rates, reduce research time172, and provide more flexible ways to interact when developing plans173.   Some reasoning improvement methods, such as self-correction, can also fail. When LLMs receive feedback without new information or correct labels, self-correction can often lead to compromised performance174. Such self-correction prompts may even bias the LLMs, causing them to turn correct answers into incorrect ones. To mitigate this problem, directly including all requirements and criteria in the query prompt is suggested insteadof providing themas feedback.This result also indicates that tomake corrections, effective feedback needs to include external information, such as experimental results and trustworthy sources174.   While some progress has been made, more advanced methods are needed to address these reasoning-related challenges.",
+        "score": 0.4974073306525804,
+        "source": "105 - Exploring the role of large language models in the scientiﬁc method from hypothesis to discovery.pdf",
+        "page": 8
+      },
+      {
+        "text": "Inspired by human iterative refinement, Self-Refine en- ables LLMs to improve their outputs through a structured three- step process: generating an initial response, prompting the model to critique its own output, and refining the response based on this feedback. This cycle continues until predefined stopping criteria are met, allowing the model to produce more accurate and contextually relevant results. Unlike traditional prompting methods, which rely solely on a single-step response, Self-Refine fosters incremental improvement, making it par- ticularly effective for tasks requiring nuanced reasoning. Ex- perimental results demonstrate significant performance gains, with GPT-4 improving by 8.7 points in code optimization, 13.9 points in code readability, and 21.6 points in sentiment reversal tasks, showcasing its potential to enhance the reasoning and adaptability of LLMs across various domains.   Code Prompting Pre-training on code enhances the reasoning capabilities of LLMs, yet the underlying mechanisms driving this improve- ment remain poorly understood. To investigate this, Puerto et al. [2024] examines the impact of input representation on LLM reasoning, specifically exploring whether reformulating natural language (NL) problems into code can trigger conditional rea- soning abilities. This led to the introduction of Code Prompting, a technique that reformulates NL tasks into structured code, en- abling direct prompting of text+code LLMs without relying on external code execution.",
+        "score": 0.4973727660240046,
+        "source": "016 - A Systematic Survey of Prompt Engineering in Large Language Models Techniques and Applications.pdf",
+        "page": 5
+      },
+      {
+        "text": "From a technical standpoint, the importance of prompt accuracy is not particularly surprising, since LLMs (the engine of tools such as ChatGPT) are focused on predicting the next language token. Tokens are essentially building blocks of written language–punctuation, specific forms of words, word endings (such as-s or-ed), and so on. They combine in a sequence to produce the written text. Correspondingly, the fundamental task of such LLMs is just to use probability to predict the next token conditional on the previous tokens. Given this, it is expected that the model performance will depend on the quality of the prompt. Typically, the more detailed and explicit the prompt is, the more precise the model is in its response.   Moreover, users might experience difficulties evaluating the quality of LLM output. Recent research has already registered that LLMs (including ChatGPT) can hallucinate (Alkaissi and McFarlane, 2023). LLMs can invent facts and references that are non-existent or factually   incorrect. This degrades the quality of model output even to a degree of rendering it unusable. Users might overlook this, which poses an additional challenge in the use of LLMs. This challenge is compounded by the users’ concurrent adoption of conflicting roles, serving both as the processor and the supervisor of the task because ChatGPT does not indicate how certain it is about the given answer or whether the prompt needs to provide more information.",
+        "score": 0.49562718113624166,
+        "source": "006 - Prompt engineering as a new 21st century skill.pdf",
+        "page": 2
+      }
+    ],
+    "sources": [
+      "006 - Prompt engineering as a new 21st century skill.pdf",
+      "006 - Prompt engineering as a new 21st century skill.pdf",
+      "105 - Exploring the role of large language models in the scientiﬁc method from hypothesis to discovery.pdf",
+      "016 - A Systematic Survey of Prompt Engineering in Large Language Models Techniques and Applications.pdf",
+      "006 - Prompt engineering as a new 21st century skill.pdf"
+    ]
+  },
+  "error": null
+}

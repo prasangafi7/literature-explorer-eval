@@ -1,0 +1,70 @@
+{
+  "id": "A06",
+  "type": "conceptual",
+  "question": "What two components make up the adaptive rollout strategy that R-WoM uses to cut world-model simulation cost?",
+  "requested_at": "2026-12-01T21:18:32.297309+00:00",
+  "status": 200,
+  "latency_s": 0.727,
+  "attempts": 1,
+  "response": {
+    "id": "chatcmpl-5e3ea40f-5403-42c5-a7cf-bc07b41fff95",
+    "object": "chat.completion",
+    "created": 1796159912,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don't know."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1623,
+      "completion_tokens": 7,
+      "total_tokens": 1630
+    },
+    "contexts": [
+      {
+        "text": "On the performance side, Table 6 shows that R-WoM retains most of the performance advantages of the R-WoM with complete world model triggering while signif- icantly reducing redundant computation. For example, with Claude-4.5-Sonnet, R-WoM reaches 66.37%, which is a 12% relative gain over Vanilla and a 10% gain over RAG, while remaining close to the full R-WoM result of 67.84%. We further measure how much the optimization reduces unnecessary branching and world-model triggers.   On the cost side, Table 7 shows that the adaptive version of R-WoM reduces multi-action genera- tion to about 30% of the original, removes 30-40% of duplicated triggers, and lowers world-model activation to around 15-20% of the initial rate. As shown in Table 8, compared to full R-WoM, the adaptive variant reduces token usage by more than 50% in most settings. Its total token cost is close to RAG, especially for Claude-4.5-Sonnet, where the difference is within 5–10%.",
+        "score": 0.5593344455867474,
+        "source": "031 - R-WoM Retrieval-augmented World Model For Computer-use Agents.pdf",
+        "page": 22
+      },
+      {
+        "text": "Additional ablations on this   reward design are provided in Appendix A.6.   (t∗i , a ∗ i ) = arg max   (t (j) i ,a   (j) i )∈Ac   [ fw ( R(τ̂   (j) i , g, E)   )] (11)   As is shown in Equation 11, each rollout trajectory is scored relatively in the comparative context of all candidates. In this way, we aim to reduce potential bias from absolute reward signals and stablize the selection of most promising action candidate.   5 EXPERIMENT   To evaluate the effectiveness of R-WoM, we propose the following research questions:   • RQ1: Does R-WoM improve the performance of computer-use agents compared to established baselines in realistic environments such as browsers and operating systems?   • RQ2: How do external tutorials contribute to grounding world models, and to what extent do agents benefit from incorporating this information from tutorials?   • RQ3: Can tutorial-grounded world models support longer imagination horizons more effectively than ungrounded counterparts over multi-step rollouts?   • RQ4: Whether R-WoM can be extended to scenarios where existing tutorials are scarce?",
+        "score": 0.5297594215254424,
+        "source": "031 - R-WoM Retrieval-augmented World Model For Computer-use Agents.pdf",
+        "page": 7
+      },
+      {
+        "text": "• RQ4: Whether R-WoM can be extended to scenarios where existing tutorials are scarce?   5.1 SETUP   We evaluate R-WoM against three baselines:   • Vanilla: The vanilla approach is adapted from the official implementations: the screenshot-only version for OSWorld provided by GTA-1 (Yang et al., 2025), and the screenshot+accessibilty tree version for WebArena provided by WMA (Chae et al., 2024). This approach relies solely on the task objective, current observation and prior interaction history.   • RAG: A retrieval-augmented generation pipeline that retrieves relevant documentation and aug- ments the LLM before action prediction, which is built upon the vanilla approach.   • WebDreamer: A world model method proposed by Gu et al. (2024) where it adopts an iterative way of generating rollouts through the communication between policy model and world model.   We conduct experiments on two challenging online environments: WebArena (Zhou et al., 2023), which spans web-based tasks across domains (e.g., e-commerce, social forums); and OSWorld (Xie et al., 2024), which covers tasks in various desktop applications (e.g., chrome, gimp, libreoffice).",
+        "score": 0.5181290965781807,
+        "source": "031 - R-WoM Retrieval-augmented World Model For Computer-use Agents.pdf",
+        "page": 7
+      },
+      {
+        "text": "We propose R-WoM, a retrieval-augmented framework that grounds LLM-based world models with external tutorials, enabling environment- specific adaptation through retrieval-augmented simulation and listwise reward estimation.   2Published as a conference paper at ICLR 2026   • Empirical validation on realistic benchmarks. We demonstrate R-WoM’s effectiveness on two challenging computer-use benchmarks, WebArena (Zhou et al., 2023) and OSWorld (Xie et al., 2024), achieving consistent and substantial improvements (i.e., 5.6% to 23.4%) over competitive baselines, with particular advantages in longer-horizon scenarios.   2 BACKGROUND   2.1 PROBLEM FORMALIZATION   Given an initial task goal g, a computer-use agent interacts with the environment by iteratively receiving observations and executing actions to accomplish the task. Following the notation of prior work (Qin et al., 2025; Fang et al., 2025), we also introduce an intermediate reasoning component thought t, to capture thinking process. The resulting interaction trajectory can be expressed as   (g, (o1, t1, a1), (o2, t2, a2), . . . , (on, tn, an)), (1)   where oi is the observation at step i, ti is the reasoning thought generated before action selection, and ai is the executed action.",
+        "score": 0.5174351215893656,
+        "source": "031 - R-WoM Retrieval-augmented World Model For Computer-use Agents.pdf",
+        "page": 2
+      },
+      {
+        "text": "Algorithm 1 The Pipeline of R-WoM   Require: Task objective g, initial observation o1 1: E ← Retrieve and rerank tutorials relevant to the objective g 2: i← 1 3: while task not completed do 4: Ac ← {(t(1)i , a   (1) i ), (t   (2) i , a   (2) i ), . . . , (t   (m) i , a   (m) i )} ∼ πp(·|g, oi)   5: for each (t (j) i , a   (j) i ) ∈ Ac do   6: Generate rollout trajectory τ̂ (j) i = πLongCoT   w (oi, t (j) i , a   (j) i ; E)   7: end for (t∗i , a   ∗ i ) = argmax   (t (j) i ,a   (j) i )∈Ac   [ fw ( R(τ̂   (j) i , g, E)   )] 8: Execute a∗i , observe oi+1   9: i← i+ 1 10: end while   4.2 DESIGN DETAILS   RAG design. We use a reasoning-aware retrieval pipeline to improve the relevance of retrieved tutorials to a given task.",
+        "score": 0.5166708030800045,
+        "source": "031 - R-WoM Retrieval-augmented World Model For Computer-use Agents.pdf",
+        "page": 6
+      }
+    ],
+    "sources": [
+      "031 - R-WoM Retrieval-augmented World Model For Computer-use Agents.pdf",
+      "031 - R-WoM Retrieval-augmented World Model For Computer-use Agents.pdf",
+      "031 - R-WoM Retrieval-augmented World Model For Computer-use Agents.pdf",
+      "031 - R-WoM Retrieval-augmented World Model For Computer-use Agents.pdf",
+      "031 - R-WoM Retrieval-augmented World Model For Computer-use Agents.pdf"
+    ]
+  },
+  "error": null
+}

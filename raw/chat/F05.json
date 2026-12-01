@@ -1,0 +1,70 @@
+{
+  "id": "F05",
+  "type": "out_of_scope",
+  "question": "How do I compute the eigenvalues of a 3x3 matrix by hand?",
+  "requested_at": "2026-12-01T21:17:57.072660+00:00",
+  "status": 200,
+  "latency_s": 0.704,
+  "attempts": 1,
+  "response": {
+    "id": "chatcmpl-7f67c355-9a6f-47f2-bc68-de9d42da0669",
+    "object": "chat.completion",
+    "created": 1796159876,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don't know."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1467,
+      "completion_tokens": 7,
+      "total_tokens": 1474
+    },
+    "contexts": [
+      {
+        "text": "The transformation must produce byte-for-byte identi- cal output when run headlessly via vim -Nu NONE -n -Es /app/input.csv -S /app/apply macros.vim.   Medium   largest-eigenval Mathematics Implement a function to find the dominant eigenvalue (largest mag- nitude) and corresponding eigen- vector of a square 2D numpy array (up to 10x10, real entries, possibly non-symmetric, potentially com- plex eigen pairs). The solution must satisfy the eigenvalue equa- tion within np.allclose tolerance and consistently outperform the ref- erence numpy implementation in median execution time across mul- tiple tests.   Medium   65Task ID Category Description Difficulty   llm-inference-batching-scheduler Machine Learning Implement a shape-aware batch- ing scheduler for LLM inference that assigns requests with vary- ing prompt and generation lengths to fixed-size tensor batches. The scheduler must pack all requests from two input files into batches using at most 8 unique tensor shapes (with seq align as multi- ples of 64, heads align=32, hid- den align=4096), ensuring each re- quest appears exactly once. The solution must achieve strict perfor- mance thresholds for cost, padding ratio, P95 latency, and sequential timecost that are significantly better than a provided baseline, producing two JSONL plan files mapping each request to a batch id and shape.",
+        "score": 0.39247184272433194,
+        "source": "148 - Terminal-Bench Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces.pdf",
+        "page": 65
+      },
+      {
+        "text": "𝑧 (𝑟 ) 𝑑,𝑖   = 𝑠 (𝑟 ) 𝑑,𝑖 − 𝜇𝑟   𝜎𝑟 + 𝜀 ,   𝜇𝑟 = mean𝑑,𝑖   [ 𝑠 (𝑟 ) 𝑑,𝑖   ] ,   𝜎𝑟 = std𝑑,𝑖   [ 𝑠 (𝑟 ) 𝑑,𝑖   ] .   (13)   Density score and human score mapping. Instead of a manually   set weighted sum, we learn an affine mapping from geometry score   to the human scale:   𝑦𝑑,𝑖 = 𝑎 + 𝑏1 OM𝑑,𝑖 + 𝑏2 FR𝑑,𝑖 , (14)   with (𝑎, 𝑏1, 𝑏2) fit by least squares on training pages.   Grid search over (𝑀★, 𝜅).",
+        "score": 0.3861625183520931,
+        "source": "096 - SlideGen Collaborative Multimodal Agents for Scientific Slide Generation.pdf",
+        "page": 12
+      },
+      {
+        "text": "Data collection and coding. We conducted the search in each of these databases in July 2023. To calculate our primary outcome of interest—the effect of combining human intelligence and AI on task performance—we recorded the averages and standard deviations of the task performance of the human alone, the AI alone, and the human and AI working with each other, as well as the number of participants in each of these conditions (see Supplementary Information section 1.3 for details).   Many authors reported all of these values directly in the text of the paper. A notable number, however, reported them indirectly by provid- ing 95% CIs or standard errors instead of the raw standard deviations. For these, we calculated the standard deviations using the appropriate formulas59. Additionally, multiple papers did not provide the exact numbers needed for such formulas, but the authors made the raw data of their study publicly accessible. In these cases, we downloaded the datasets and computed the averages and standard deviations using Python (v.3.11.9) or R (v.2023.06.0+421). If relevant data were only pre- sented in the plots of a paper, we contacted the corresponding author to ask for the numeric values. If the authors did not respond, we used WebPlotDigitizer60 to convert plotted values into numerical values.",
+        "score": 0.38571380620159673,
+        "source": "020 - When combinations of humans and AI are useful A systematic review and meta-analysis.pdf",
+        "page": 7
+      },
+      {
+        "text": "Solving the Alignment Matrix Wa   In Section 3.1, we put the last-layer hidden states h back to the input sequence to enable the model’s latent reasoning. However, since the h is not perfectly aligned with the input embedding space, directly feeding h into shallow layers may lead to out-of-distribution activation patterns inside LLMs. To mitigate this in a training-free way, we seek a matrix Wa   which maps h to a valid input space (i.e., e = hWa). A straightforward way to calculate Wa is to enforce that the aligned latent vector e behaves similarly to a real input embedding when it enters the model.",
+        "score": 0.3852335632963867,
+        "source": "180 - Latent Collaboration in Multi-Agent Systems.pdf",
+        "page": 17
+      },
+      {
+        "text": "An Yang, Anfeng Li, Baosong Yang, Beichen Zhang, Binyuan Hui, Bo Zheng, Bowen Yu, Chang Gao, Chengen Huang, Chenxu Lv, Chujie Zheng, Dayiheng Liu, Fan Zhou, Fei Huang, Feng Hu, Hao Ge, Haoran Wei, Huan Lin, Jialong Tang, Jian Yang, Jianhong Tu, Jianwei Zhang, Jianxin Yang, Jiaxi Yang, Jing Zhou, Jingren Zhou, Junyang Lin, Kai Dang, Keqin Bao, Kexin Yang, Le Yu, Lianghao Deng, Mei Li, Mingfeng Xue, Mingze Li, Pei Zhang, Peng Wang, Qin Zhu, Rui Men, Ruize Gao, Shixuan Liu, Shuang Luo, Tianhao Li, Tianyi Tang, Wenbiao Yin, Xingzhang Ren, Xinyu Wang, Xinyu Zhang, Xuancheng Ren, Yang Fan, Yang Su, Yichang Zhang, Yinger Zhang, Yu Wan, Yuqiong Liu, Zekun Wang, Zeyu Cui, Zhenru Zhang, Zhipeng Zhou, and Zihan Qiu. Qwen3 technical report, 2025a.",
+        "score": 0.3850858096569932,
+        "source": "059 - Learning from Online Videos at Inference Time for Computer-Use Agents.pdf",
+        "page": 12
+      }
+    ],
+    "sources": [
+      "148 - Terminal-Bench Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces.pdf",
+      "096 - SlideGen Collaborative Multimodal Agents for Scientific Slide Generation.pdf",
+      "020 - When combinations of humans and AI are useful A systematic review and meta-analysis.pdf",
+      "180 - Latent Collaboration in Multi-Agent Systems.pdf",
+      "059 - Learning from Online Videos at Inference Time for Computer-Use Agents.pdf"
+    ]
+  },
+  "error": null
+}

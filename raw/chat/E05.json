@@ -1,0 +1,70 @@
+{
+  "id": "E05",
+  "type": "cross_paper",
+  "question": "What accuracy does ReAct prompting reach on the GSM8K math word-problem benchmark?",
+  "requested_at": "2026-12-01T21:17:38.997526+00:00",
+  "status": 200,
+  "latency_s": 0.634,
+  "attempts": 1,
+  "response": {
+    "id": "chatcmpl-0e29d25a-1c91-4fe8-b4c3-a10bd9910636",
+    "object": "chat.completion",
+    "created": 1796159858,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don't know."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1524,
+      "completion_tokens": 7,
+      "total_tokens": 1531
+    },
+    "contexts": [
+      {
+        "text": ": MATH WORD PROBLEMS   We evaluate on the popular GSM8K dataset with grade school math questions (Cobbe et al., 2021). We sample 200 and 300 question–answer pairs from the official training set for training and develop- ment, respectively. Our final evaluations use the 1.3k official test set examples. We report extensive comparisons on the development set to avoid overfitting on test. Following prior work on GSM8K, we evaluate the accuracy of the final numerical value that appears in the LM output.   Programs Considered For this task, we consider three simple DSPy programs: a one-step Pre- dict module (vanilla), a two-step ChainOfThought module (CoT), and finally a multi-stage Com- parerOfThoughts module (ThoughtReflection).",
+        "score": 0.5346080913009769,
+        "source": "065 - DSPy Compiling Declarative Language Model Calls into Self-Improving Pipelines.pdf",
+        "page": 8
+      },
+      {
+        "text": "RAG’s agility overcomes static limitations, making it a game-changer for tasks requiring up- to-date knowledge. RAG outperformed seq2seq models and task-specific architectures on ODQA benchmarks, achieving exact match scores, reaching up to 56.8% on TriviaQA and 44.5% on Natural Questions.   ReAct Prompting Unlike previous studies that treated reasoning and action sep- arately, ReAct [Yao et al., 2022] enables LLMs to generate reasoning traces and task-specific actions concurrently. This interleaved process enhances synergy between reasoning and action, facilitating the model in inducing, tracking, and updat- ing action plans while handling exceptions. ReAct is applied to diverse language and decision-making tasks, showcasing its effectiveness over state-of-the-art baselines. Notably, in question answering (HotpotQA) and fact verification (Fever), ReAct addresses hallucination and error propagation issues by interacting with a simple Wikipedia API, producing more inter- pretable task-solving trajectories. Additionally, in interactive decision-making benchmarks like ALFWorld and WebShop, ReAct surpasses both imitation and reinforcement learning approaches, achieving notable success rates of 34% and 10%, respectively, with minimal in-context examples.",
+        "score": 0.5143379081441173,
+        "source": "016 - A Systematic Survey of Prompt Engineering in Large Language Models Techniques and Applications.pdf",
+        "page": 7
+      },
+      {
+        "text": "To prompt ReAct, we randomly annotate three trajectories from the training set for each task type, where each trajectory includes sparse thoughts that (1) decompose the goal, (2) track subgoal completion, (3) determine the next subgoal, and (4) reason via commonsense where to find an object and what to do with it. We show prompts used for ALFWorld in Appendix C.4. Following Shridhar et al. (2020b), we evaluate on 134 unseen evaluation games in a task-specific setup. For robustness, we construct 6 prompts for each task type through each permutation of 2 annotated trajectories from the 3 we annotate. Act prompts are constructed using the same trajectories, but without thoughts — since task instances are randomly chosen from the training set, it favors neither ReAct nor Act and provides a fair and controlled comparison to test the importance of sparse thoughts. For baselines, we use BUTLER (Shridhar et al., 2020b), an imitation learning agent trained on 105 expert trajectories for each task type5.   WebShop Can ReAct also interact with noisy real-world language environments for practical applications? We investigate WebShop (Yao et al., 2022), a recently proposed online shopping website environment with 1.18M real-world products and 12k human instructions.",
+        "score": 0.5133576216056244,
+        "source": "017 - ReAct Synergizing Reasoning and Acting in Language Models.pdf",
+        "page": 7
+      },
+      {
+        "text": "To prompt ReAct, we randomly annotate three trajectories from the training set for each task type, where each trajectory includes sparse thoughts that (1) decompose the goal, (2) track subgoal completion, (3) determine the next subgoal, and (4) reason via commonsense where to find an object and what to do with it. We show prompts used for ALFWorld in Appendix C.4. Following Shridhar et al. (2020b), we evaluate on 134 unseen evaluation games in a task-specific setup. For robustness, we construct 6 prompts for each task type through each permutation of 2 annotated trajectories from the 3 we annotate. Act prompts are constructed using the same trajectories, but without thoughts — since task instances are randomly chosen from the training set, it favors neither ReAct nor Act and provides a fair and controlled comparison to test the importance of sparse thoughts. For baselines, we use BUTLER (Shridhar et al., 2020b), an imitation learning agent trained on 105 expert trajectories for each task type5.   WebShop Can ReAct also interact with noisy real-world language environments for practical applications? We investigate WebShop (Yao et al., 2022), a recently proposed online shopping website environment with 1.18M real-world products and 12k human instructions.",
+        "score": 0.5133576216056244,
+        "source": "037 - ReAct Synergizing Reasoning and Acting in Language Models.pdf",
+        "page": 7
+      },
+      {
+        "text": "Higher values / Larger shaded region indicate worse performance.   0   25   50   75   100   0   25   50   75   100   0   25   50   75   100   0   25   50   75   100   GPT 3.5 Turbo GPT 3.5 Instruct GPT 4 Claude Opus Put   Clean   HeatExamine   PutTwo   Cool   Put Clean   HeatExamine   PutTwo   Cool   Put Clean   HeatExamine   PutTwo   Cool   Put Clean   HeatExamine   PutTwo   Cool   Figure 4: The radar chart shows the failure rates of various LLMs with different ReAct-based prompt settings for RQ2 (Base React, Magic, Failure, Failure+Explanation, Ordering) across six Alfworld tasks (hexagon vertices). Higher values / Larger shaded region indicate worse performance.   and the similarity between exemplars and queried problems. All the variations modify the base ReAct prompts and we do not present a cross between variations unless otherwise noted. We use GPT-3.5-Turbo, GPT-3.5-Instruct, GPT-4, and Claude-Opus which are all newer models than those benchmarked in ReAct [Yao et al., 2022].",
+        "score": 0.5103040736809127,
+        "source": "019 - On the Brittle Foundations of ReAct Prompting for Agentic Large Language Models.pdf",
+        "page": 7
+      }
+    ],
+    "sources": [
+      "065 - DSPy Compiling Declarative Language Model Calls into Self-Improving Pipelines.pdf",
+      "016 - A Systematic Survey of Prompt Engineering in Large Language Models Techniques and Applications.pdf",
+      "017 - ReAct Synergizing Reasoning and Acting in Language Models.pdf",
+      "037 - ReAct Synergizing Reasoning and Acting in Language Models.pdf",
+      "019 - On the Brittle Foundations of ReAct Prompting for Agentic Large Language Models.pdf"
+    ]
+  },
+  "error": null
+}

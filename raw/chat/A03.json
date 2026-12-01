@@ -1,0 +1,70 @@
+{
+  "id": "A03",
+  "type": "single_fact",
+  "question": "What characterizes a 'level four' AI system in the AI design complexity map, and which everyday systems are given as examples?",
+  "requested_at": "2026-12-01T21:18:12.009360+00:00",
+  "status": 200,
+  "latency_s": 0.825,
+  "attempts": 1,
+  "response": {
+    "id": "chatcmpl-3544f599-b987-4562-b28f-080173c10ab0",
+    "object": "chat.completion",
+    "created": 1796159891,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "A 'level four' AI system in the AI design complexity map is characterized by its ability to learn from new data even after deployment and its production of adaptive, open-ended outputs that resist abstraction. Everyday systems given as examples include search engines, newsfeed rankers, automated email replies, and recommender systems that suggest \"items you might like.\""
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1631,
+      "completion_tokens": 71,
+      "total_tokens": 1702
+    },
+    "contexts": [
+      {
+        "text": "For HCI researchers, the framework can help identify the unique challenges of human- AI interaction design and make a targeted contribution.   To make the framework easier to use as an analytical tool, we summarized four levels of AI systems according to their design complexity (Figure 5). We demonstrate its usefulness using Levels 1 and 4 systems as examples since they represent the two extremes of AI’s design complexity. The design chal- lenges of Level 4 are also a superset of issues encountered in Levels 2 and 3.   Level One: Designing Probabilistic Systems Level one systems learn from a self-contained dataset. They produce a small, fixed set of outputs. For example, face detec- tion in camera apps, adaptive menus that ranks which option the user is more likely to choose, text toxicity detectors that classify a sentence as profane or not. Designers can design the UX of these systems in similar ways as designing non- AI, probabilistic systems. They are unlikely to encounter the distinctive challenges of human-AI interaction design.   Consider this design situation: a design team wants to help online community moderators to more easily promote civil discourses by using a text classifier that flags toxic comments.   � No particular challenges in understanding AI capabilities: By playing with the system, the designers can develop a felt understanding of what the classifier can and cannot do. Because the system will not learn from new data, this understanding will remain valid post-deployment.",
+        "score": 0.6291460875882179,
+        "source": "022 - Re-examining Whether, Why, and How Human-AI Interaction Is Uniquely Difficult to Design.pdf",
+        "page": 8
+      },
+      {
+        "text": "Language toxicity detection is a complex technical problem at the frontier of AI research. However, because the system’s capabilities are bounded and the outputs are simple, existing HCI design methods are sufficient in supporting designers in sketching, prototyping, and assessing its interactions. Lan- guage toxicity exemplifies level one systems; They are valu- able, low-hanging fruits for HCI practitioners to integrate into today’s products and services.   Level Four: Designing Evolving, Adaptive Systems Level four systems learn from new data even after deployment. They also produce adaptive, open-ended outputs that resist abstraction. Search engines, newsfeed rankers, automated email replies, a recommender system that suggests “items you might like,\" would all fit in this category. In designing such systems, designers can encounter a full range of human-AI interaction design challenges. Consider the face recognition system within a photos app. It learns from the photos the user uploaded, clusters similar faces across photos, and automat- ically tags the face with the name inferred from the user’s previous manual tags.   � Challenges in understanding AI capabilities: The system’s performance and error modes are likely to change as it learns from new images and tags. Therefore it is difficult to anticipate what the system can reliably do, when and how it is likely to fail. This, in turn, makes it difficult to design appropriate interactions for these scenarios.",
+        "score": 0.5251950775483106,
+        "source": "022 - Re-examining Whether, Why, and How Human-AI Interaction Is Uniquely Difficult to Design.pdf",
+        "page": 9
+      },
+      {
+        "text": "We identify four levels of AI sys- tems. On each level, designers encounter a different subset of the design challenges. We demonstrate how these findings reveal new insights for designers, researchers, and design tool makers in productively addressing the challenges of human-AI interaction going forward.   Author Keywords User experience, artificial intelligence, sketching, prototyping.   CCS Concepts •Human-centered computing → Human computer inter- action (HCI); Interaction design process and methods;   INTRODUCTION Advances in Artificial Intelligence (AI) have produced exciting opportunities for human-computer interaction (HCI). From mundane spam filters to autonomous driving, AI holds many promises for improved user experiences (UX), and it enables otherwise impossible forms of interaction. This trend has led to the idea of AI as a design material in the research community, with the hope that HCI researchers and designers can effectively envision and refine new uses for AI that have yet to be imagined [13, 26, 58].   Permission to make digital or hard copies of part or all of this work for personal or classroom use is granted without fee provided that copies are not made or distributed for profit or commercial advantage and that copies bear this notice and the full citation on the first page. Copyrights for third-party components of this work must be honored. For all other uses, contact the Owner/Author(s).",
+        "score": 0.502123605036459,
+        "source": "022 - Re-examining Whether, Why, and How Human-AI Interaction Is Uniquely Difficult to Design.pdf",
+        "page": 1
+      },
+      {
+        "text": "Yet discussing AI’s design challenges without any bounding seems problematic. What makes a challenge distinctly AI and not a part of the many challenges designers regularly face in HCI and UX work? Current research does not always make this distinction. For example, Amershi et al. systemat- ically evaluated 20 popular AI products and proposed a set of guidelines for designing human-AI interactions [4]. These guidelines include “make clear what the system can do\" and “support efficient error correction\". These seem important to AI systems, but they also seem to be issues that designers must address in systems with no AI. What is less clear is if AI requires specific considerations in these areas.   What Are AI’s Capabilities and Limits? Designers need to understand the capabilities and limitations of a technology in order to know the possibilities it offers for design [17]. Engineers create new technological capabilities; designers create new, valuable products and services with existing technological capabilities and limitations [34].   Interestingly, AI’s capabilities and limitations have not been the focus of current research. Instead, most work has fo- cused on getting designers to understand how AI functions (2.1 theme 1).",
+        "score": 0.49065248424241154,
+        "source": "022 - Re-examining Whether, Why, and How Human-AI Interaction Is Uniquely Difficult to Design.pdf",
+        "page": 4
+      },
+      {
+        "text": "The other included 12 machine learning researchers. They provided additional valuable critiques and helped us refine the framework.   THE FRAMEWORK Our synthesis identified two attributes of AI that are central to the struggles of human-AI interaction design: capability uncertainty (uncertainties surrounding what the system can do and how well it performs) and output complexity (com- plexity of the outputs that the system might generate). Both dimensions function along a continuum. Together they form a valuable framework for articulating the challenges of human- AI interaction. This section describes the framework. In the next section, we demonstrate its usefulness.   Two Sources of AI Design Complexity   Capability Uncertainty When speaking of the capabilities of AI, we broadly refer to the functionality AI systems can afford (e.g. detect spam emails, rank news feeds, find optimal driving routes), how well the system performs, and the kinds of errors it produces. The capabilities of AI is highly uncertain. We illustrate this by walking through the lifetime of an AI system, moving from an emergent algorithmic capability in AI research labs to situated user experience in the wild (Figure 3, left to right).   AI’s capability uncertainty is at its peak in the early design ideation stage, when designers work to understand what de- sign possibilities AI can offer generally. This is not easy because there exists no catalog of available AI capabilities. What might seem like a blue-sky AI design idea may suddenly become possible because of a newly available dataset.",
+        "score": 0.4856037997537771,
+        "source": "022 - Re-examining Whether, Why, and How Human-AI Interaction Is Uniquely Difficult to Design.pdf",
+        "page": 6
+      }
+    ],
+    "sources": [
+      "022 - Re-examining Whether, Why, and How Human-AI Interaction Is Uniquely Difficult to Design.pdf",
+      "022 - Re-examining Whether, Why, and How Human-AI Interaction Is Uniquely Difficult to Design.pdf",
+      "022 - Re-examining Whether, Why, and How Human-AI Interaction Is Uniquely Difficult to Design.pdf",
+      "022 - Re-examining Whether, Why, and How Human-AI Interaction Is Uniquely Difficult to Design.pdf",
+      "022 - Re-examining Whether, Why, and How Human-AI Interaction Is Uniquely Difficult to Design.pdf"
+    ]
+  },
+  "error": null
+}

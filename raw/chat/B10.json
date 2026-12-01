@@ -1,0 +1,70 @@
+{
+  "id": "B10",
+  "type": "conceptual",
+  "question": "Why does removing the role descriptions from ChatDev agents' system prompts hurt the generated software so much?",
+  "requested_at": "2026-12-01T21:19:08.524487+00:00",
+  "status": 200,
+  "latency_s": 1.299,
+  "attempts": 1,
+  "response": {
+    "id": "chatcmpl-b2220418-f8f3-439d-a583-67dd8bf5c981",
+    "object": "chat.completion",
+    "created": 1796159948,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Removing the role descriptions from ChatDev agents' system prompts significantly impacts the generated software negatively. This is because role descriptions guide agents in understanding their specific responsibilities and how to interact with other agents effectively. When roles are removed, agents default to generic behaviors, leading to less specialized and less effective software solutions. For example, a programmer without a specific role might default to creating command-line-only programs instead of implementing GUI designs if instructed. Similarly, a code reviewer without a clear role might provide high-level feedback instead of detailed bug detection, resulting in limited code improvements. This highlights the importance of role definitions in ensuring that agents perform their tasks appropriately and contribute to the overall quality of the software development process."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1380,
+      "completion_tokens": 143,
+      "total_tokens": 1523
+    },
+    "contexts": [
+      {
+        "text": "Meanwhile, elim- inating communicative dehallucination results in a decrease across all metrics, indicating its effec- tiveness in addressing coding hallucinations. Most interestingly, the most substantial impact on per- formance occurs when the roles of all agents are removed from their system prompts. Detailed dia- logue analysis shows that assigning a \"prefer GUI design\" role to a programmer results in generated source code with relevant GUI implementations; in the absence of such role indications, it defaults to implement unfriend command-line-only programs only. Likewise, assigning roles such as a \"careful reviewer for bug detection\" enhances the chances of discovering code vulnerabilities; without such roles, feedback tends to be high-level, leading to limited adjustments by the programmer. This find- ing underscores the importance of assigning roles in eliciting responses from LLMs, underscoring the significant influence of multi-agent cooperation on software quality.   4.3 Communication Analysis   Our agent-driven software development paradigm promotes cooperative agents through effective com- munication for automated solution optimization.",
+        "score": 0.5406025399646649,
+        "source": "073 - ChatDev Communicative Agents for Software Development.pdf",
+        "page": 7
+      },
+      {
+        "text": "Table 5 summarizes the results. The second column of Table 5 show that with GPT-4, the improved prompt with verification significantly outperforms the baseline. However, the new topology does not yield the same improvement. A Wilcoxon test returned a p-value of 0.4, indicating the small gain is not statistically significant. With GPT-4o (the third column of Table 5), the Wilcoxon test yields a p-value of 0.03 when comparing the baseline to both the improved prompt and the new topology, indicating statistically significant improvements. These results suggest that refining prompts and defining clear   26agent roles can reduce failures. However, these strategies are not universal, and their effectiveness varies based on factors such as the underlying LLM.   H.2 Case Study 2: ChatDev   ChatDev [5] simulates a multiagent software company where different agents have different role specifications, such as a CEO, a CTO, a software engineer and a reviewer, who try to collaboratively solve a software generation task. In an attempt to address the challenges we observed frequently in the traces, we implement two different interventions. Our first solution is refining role-specific prompts to enforce hierarchy and role adherence. For instance, we observed cases where the CPO prematurely ended discussions with the CEO without fully addressing constraints. To prevent this, we ensured that only superior agents can finalize conversations.",
+        "score": 0.5261403758444809,
+        "source": "062 - Why Do Multi-Agent LLM Systems Fail.pdf",
+        "page": 26
+      },
+      {
+        "text": "[Agent Verifier] SOLUTION_FOUND \\\\boxed{17}   34M ChatDev Prompt Interventions   M.1 Initial Prompt   M.1.1 Programmer   \"{chatdev_prompt}\", \"You are Programmer. we are both working at ChatDev. We share a common interest   in collaborating to successfully complete a task assigned by a new customer .\",   \"You can write/create computer software or applications by providing a specific programming language to the computer. You have extensive computing and coding experience in many varieties of programming languages and platforms, such as Python, Java, C, C++, HTML, CSS, JavaScript, XML, SQL, PHP, etc,.\",   \"Here is a new customer’s task: {task}.\", \"To complete the task, you must write a response that appropriately solves the   requested instruction based on your expertise and customer’s needs.\"   M.1.2 Code Reviewer   \"{chatdev_prompt}\", \"You are Code Reviewer. we are both working at ChatDev.",
+        "score": 0.4858526240337371,
+        "source": "062 - Why Do Multi-Agent LLM Systems Fail.pdf",
+        "page": 34
+      },
+      {
+        "text": "This approach continues until all subtasks are com- pleted. It’s worth noting that the conceptually simple but empirically powerful chain-style struc- ture guides agents on what to communicate, foster- ing cooperation and smoothly linking natural- and programming-language subtasks. It also offers a transparent view of the entire software development process, allowing for the examination of intermedi- ate solutions and assisting in identifying possible problems.   Agentization To enhance the quality and reduce human intervention, ChatDev implements prompt engineering that only takes place at the start of each subtask round. As soon as the communica- tion phase begins, the instructor and the assistant will communicate with each other in an automated loop, continuing this exchange until the task con- cludes. However, simply exchanging responses cannot achieve effective multi-round task-oriented communication, since it inevitably faces significant challenges including role flipping, instruction re- peating, and fake replies. As a result, there is a failure to advance the progression of productive communications and hinders the achievement of meaningful solutions. ChatDev thus employs in- ception prompting mechanism (Li et al., 2023a) for initiating, sustaining, and concluding agents’ communication to guarantee a robust and efficient workflow. This mechanism is composed of the in- structor system prompt PI and the assistant system prompt PA.",
+        "score": 0.4853980030108928,
+        "source": "073 - ChatDev Communicative Agents for Software Development.pdf",
+        "page": 4
+      },
+      {
+        "text": "For instance, when ChatDev is tasked to create a Wordle game with the prompt a standard wordle game by providing a daily 5-letter... , the generated program uses a fixed word dictionary. Even with a more explicit prompt like ...without having a fixed word bank, and randomly select a new 5-letter word each day , ChatDev still produces code with a fixed list and new errors. This suggests failures stem from the MAS’s design for interpreting specifications. Our intervention studies (Appendix H) show that improving agent role specifications alone yields a +9.4% success rate increase for ChatDev with the same user prompt and LLM (GPT-4o).   FC2. Inter-Agent Misalignment. Failures arise from a breakdown in critical information flow from inter-agent interaction and coordination during execution. �. Insight 2. Solutions focused on context or communication protocols are often insufficient for FC2 failures, which demand deeper ‘social reasoning’ abilities from agents.   FC2 covers failures in agent coordination.",
+        "score": 0.4833056447540393,
+        "source": "062 - Why Do Multi-Agent LLM Systems Fail.pdf",
+        "page": 7
+      }
+    ],
+    "sources": [
+      "073 - ChatDev Communicative Agents for Software Development.pdf",
+      "062 - Why Do Multi-Agent LLM Systems Fail.pdf",
+      "062 - Why Do Multi-Agent LLM Systems Fail.pdf",
+      "073 - ChatDev Communicative Agents for Software Development.pdf",
+      "062 - Why Do Multi-Agent LLM Systems Fail.pdf"
+    ]
+  },
+  "error": null
+}
