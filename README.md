@@ -218,7 +218,7 @@ python ragas_eval.py --ids A02 D10          # smoke-test the judge on 2 question
 ## Engineering practices
 
 - **Responsible use of a shared service:** one request at a time, retries only on 429/5xx with
-  backoff (5, 10, 20 s), every request logged, about 310 requests in total (limit ~1000), no stress
+  backoff (5, 10, 20 s), every request logged, 294 logged requests in total (limit ~1000), no stress
   testing.
 - **Caching everywhere:** every service response and every judge score is stored once, so analysis
   and re-runs cost nothing. Failed judge calls are not cached, so they are retried rather than
