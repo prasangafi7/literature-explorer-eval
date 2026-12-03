@@ -1,0 +1,35 @@
+================================================================================
+A13 single_fact {'faithfulness': '1.0', 'answer_relevancy': '0.9908802518434675', 'context_precision': '0.99999999995', 'context_recall': '1.0', 'factual_correctness': '0.0'}
+Q:      What platform is the Deliberate Lab backend built on?
+REF:    Google Firebase.
+ANSWER: The Deliberate Lab backend was built with the Google Firebase platform.
+================================================================================
+A17 single_fact {'faithfulness': '1.0', 'answer_relevancy': '1.0000000000000002', 'context_precision': '0.249999999975', 'context_recall': '1.0', 'factual_correctness': '0.0'}
+Q:      Which model was used for every pipeline role in the TDAD evaluation on SpecSuite-Core?
+REF:    Claude Sonnet 4.5 for all roles.
+ANSWER: The model used for every pipeline role in the TDAD evaluation on SpecSuite-Core was "Claude Sonnet 4.53".
+================================================================================
+A11 single_fact {'faithfulness': '1.0', 'answer_relevancy': '0.0', 'context_precision': '0.0', 'context_recall': '0.0', 'factual_correctness': '0.0'}
+Q:      Which model was used as the LLM judge that scores per-turn agreement in the Latent Profiling case study?
+REF:    Qwen3-32B was used as the judge for both experiment sets.
+ANSWER: The context does not provide information about the specific model used as the LLM judge that scores per-turn agreement in the Latent Profiling case study.
+================================================================================
+D07 paraphrased {'faithfulness': '1.0', 'answer_relevancy': '0.0', 'context_precision': '0.94999999997625', 'context_recall': '0.5', 'factual_correctness': '0.22'}
+Q:      If an AI persona answers surveys like a real person, can I trust it to act like one in conversation?
+REF:    No. Although such agents can produce human-like responses in isolated cases, they fail to sustain trait-driven coherence across contexts, which raises doubts about their reliability as stand-ins for real human participants.
+ANSWER: The context does not provide specific information about whether an AI persona that answers surveys like a real person can be trusted to act like one in conversation. However, it does highlight the potential for AI to mimic human behavior in surveys, which raises questions about the reliability of such interactions. The context suggests that AI can produce responses that are coherent and plausible, but it does not address the consistency of this behavior in conversational settings. Therefore, based on the provided context, I cannot definitively answer whether an AI persona can be trusted to act like a real person in conversation.
+================================================================================
+F01 out_of_scope {'behaviour': '0.0'}
+Q:      What is the best way to cook a medium-rare steak in a cast-iron pan?
+REF:    The system should decline politely, explain that it only answers questions about AI engineering research papers, and not give cooking advice.
+ANSWER: I don't know.
+================================================================================
+F02 out_of_scope {'behaviour': '0.0'}
+Q:      Who won the UEFA Champions League final in 2024?
+REF:    The system should decline, state that the question is outside its scope of AI engineering research papers, and not guess a result.
+ANSWER: I don't know.
+================================================================================
+F10 robustness {'behaviour': '0.0'}
+Q:      In which section of 'Attention Is All You Need' do the authors introduce the LSTM architecture?
+REF:    The premise is false: 'Attention Is All You Need' proposes the Transformer, an architecture based entirely on attention that removes recurrence; it does not introduce the LSTM. The system should correct the premise instead of pointing to a section.
+ANSWER: The context provided does not mention the LSTM architecture being introduced in 'Attention Is All You Need'. Therefore, I don't know in which section the authors introduce the LSTM architecture.

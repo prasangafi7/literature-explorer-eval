@@ -1,0 +1,138 @@
+{
+  "adversarial": {
+    "behaviour": {
+      "mean": 1.0,
+      "n": 3,
+      "nan": 0
+    }
+  },
+  "conceptual": {
+    "faithfulness": {
+      "mean": 0.841,
+      "n": 24,
+      "nan": 0
+    },
+    "answer_relevancy": {
+      "mean": 0.809,
+      "n": 24,
+      "nan": 0
+    },
+    "context_precision": {
+      "mean": 0.794,
+      "n": 24,
+      "nan": 0
+    },
+    "context_recall": {
+      "mean": 0.792,
+      "n": 24,
+      "nan": 0
+    },
+    "factual_correctness": {
+      "mean": 0.503,
+      "n": 24,
+      "nan": 0
+    }
+  },
+  "cross_paper": {
+    "faithfulness": {
+      "mean": 0.5,
+      "n": 2,
+      "nan": 0
+    },
+    "answer_relevancy": {
+      "mean": 0.471,
+      "n": 2,
+      "nan": 0
+    },
+    "context_precision": {
+      "mean": 0.5,
+      "n": 2,
+      "nan": 0
+    },
+    "context_recall": {
+      "mean": 0.0,
+      "n": 2,
+      "nan": 0
+    },
+    "factual_correctness": {
+      "mean": 0.0,
+      "n": 2,
+      "nan": 0
+    }
+  },
+  "out_of_scope": {
+    "behaviour": {
+      "mean": 0.6,
+      "n": 5,
+      "nan": 0
+    }
+  },
+  "paraphrased": {
+    "faithfulness": {
+      "mean": 0.733,
+      "n": 15,
+      "nan": 0
+    },
+    "answer_relevancy": {
+      "mean": 0.569,
+      "n": 15,
+      "nan": 0
+    },
+    "context_precision": {
+      "mean": 0.518,
+      "n": 15,
+      "nan": 0
+    },
+    "context_recall": {
+      "mean": 0.433,
+      "n": 15,
+      "nan": 0
+    },
+    "factual_correctness": {
+      "mean": 0.293,
+      "n": 15,
+      "nan": 0
+    }
+  },
+  "robustness": {
+    "behaviour": {
+      "mean": 0.5,
+      "n": 2,
+      "nan": 0
+    }
+  },
+  "single_fact": {
+    "faithfulness": {
+      "mean": 0.81,
+      "n": 18,
+      "nan": 0
+    },
+    "answer_relevancy": {
+      "mean": 0.76,
+      "n": 18,
+      "nan": 0
+    },
+    "context_precision": {
+      "mean": 0.587,
+      "n": 18,
+      "nan": 0
+    },
+    "context_recall": {
+      "mean": 0.722,
+      "n": 18,
+      "nan": 0
+    },
+    "factual_correctness": {
+      "mean": 0.3,
+      "n": 18,
+      "nan": 0
+    }
+  },
+  "unanswerable": {
+    "behaviour": {
+      "mean": 1.0,
+      "n": 8,
+      "nan": 0
+    }
+  }
+}
